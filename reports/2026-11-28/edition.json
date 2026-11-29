@@ -1,0 +1,284 @@
+{
+  "alert_id": "0c284700",
+  "report_date": "2026-11-28",
+  "product_name": "Infrastructure Daily Brief",
+  "tlp": "GREEN",
+  "published_at": "2026-11-29 03:18:30",
+  "items": [
+    {
+      "item_id": "CVE-2026-138050",
+      "item_type": "cve",
+      "title": "CVE-2026-138050 (Tier 2)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138050",
+      "source": "WAVE",
+      "published": "2026-11-28",
+      "category": "cyber_news",
+      "pir": [
+        "3.k"
+      ],
+      "excerpt": "Unauthenticated SQLi in 5G core UDR exposes subscriber authentication keys, directly impacting Digital Identity and Government/Critical Infrastructure telecom networks.",
+      "signals": {
+        "tier": "2",
+        "dpi_rank": 5,
+        "dpi_fit": 0.5
+      },
+      "deep_dive_path": "TIER_2_CVE-2026-138050.md",
+      "score": 0.0
+    },
+    {
+      "item_id": "CVE-2026-138075",
+      "item_type": "cve",
+      "title": "CVE-2026-138075 (Tier 2)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138075",
+      "source": "WAVE",
+      "published": "2026-11-28",
+      "category": "cyber_news",
+      "pir": [
+        "3.k"
+      ],
+      "excerpt": "Finance sector relevance: default hardcoded JWT secret enables trivial authentication bypass, directly threatening payment integrity and transactional data in public-facing e-commerce infrastructure.",
+      "signals": {
+        "tier": "2",
+        "dpi_rank": 4,
+        "dpi_fit": 0.4
+      },
+      "deep_dive_path": "TIER_2_CVE-2026-138075.md",
+      "score": 0.0
+    },
+    {
+      "item_id": "phish-2df580214d",
+      "item_type": "campaign",
+      "title": "Russian Government Cyber Activity Targeting Energy and Other Critical Infrastructure Sectors | CISA",
+      "url": "https://purl.fdlp.gov/GPO/gpo106704",
+      "source": "ketch",
+      "published": "2026-11-28",
+      "category": "threats",
+      "pir": [
+        "1.j.3"
+      ],
+      "excerpt": "CISA warns of state-sponsored phishing operations targeting energy and critical infrastructure networks. Campaigns utilize highly tailored spear-phishing emails with malicious attachments and links to credential harvesting portals. Defenders must enforce strict email authentication, segment OT/IT networks, and maintain rigorous patch management to mitigate initial access vectors and lateral movement risks.",
+      "signals": {
+        "dpi_fit": 96.0
+      },
+      "deep_dive_path": null,
+      "score": 0.0
+    },
+    {
+      "item_id": "phish-3113bc46da",
+      "item_type": "campaign",
+      "title": "Inside an AI‑enabled device code phishing campaign | Microsoft Security Blog",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/04/06/ai-enabled-device-code-phishing-campaign-april-2026/",
+      "source": "ketch",
+      "published": "2026-11-28",
+      "category": "threats",
+      "pir": [
+        "1.g"
+      ],
+      "excerpt": "Microsoft researchers detail a sophisticated campaign leveraging AI-generated prompts to trick users into authorizing device code flows. This technique bypasses traditional password-based defenses and directly compromises OAuth tokens. Defenders should monitor for anomalous device code authorization requests, implement conditional access policies restricting device code usage, and deploy AI-aware email filtering to mitigate prompt-injection vectors.",
+      "signals": {
+        "dpi_fit": 95.0
+      },
+      "deep_dive_path": null,
+      "score": 0.0
+    },
+    {
+      "item_id": "phish-89ad4a2d52",
+      "item_type": "campaign",
+      "title": "Unmasking EvilTokens: Getting to the root of device code phishing | Microsoft Security Blog",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/09/22/unmasking-eviltokens-getting-to-the-root-of-device-code-phishing/",
+      "source": "ketch",
+      "published": "2026-11-28",
+      "category": "threats",
+      "pir": [
+        "1.e"
+      ],
+      "excerpt": "This deep dive exposes EvilTokens, a framework automating device code phishing to harvest long-lived access tokens. Attackers exploit legitimate OAuth 2.0 flows to maintain persistent access without triggering MFA alerts. Infrastructure teams must audit token lifetimes, enforce short-lived refresh tokens, and deploy identity protection rules that flag impossible travel or unusual device code approvals across tenant environments.",
+      "signals": {
+        "dpi_fit": 94.0
+      },
+      "deep_dive_path": null,
+      "score": 0.0
+    },
+    {
+      "item_id": "phish-8e88bba304",
+      "item_type": "campaign",
+      "title": "Microsoft 365 device code phishing campaign bypasses password stealing | RL Blog",
+      "url": "https://www.reversinglabs.com/blog/device-code-phishing-campaign",
+      "source": "ketch",
+      "published": "2026-11-28",
+      "category": "threats",
+      "pir": [
+        "1.h"
+      ],
+      "excerpt": "ReversingLabs analyzes a targeted campaign shifting from credential harvesting to direct device code authorization requests. By bypassing password theft, attackers evade traditional web proxy and DLP controls. Defenders should prioritize monitoring Azure AD sign-in logs for device code flow anomalies, restrict OAuth app permissions, and educate users on recognizing legitimate Microsoft authorization prompts versus spoofed interfaces.",
+      "signals": {
+        "dpi_fit": 93.0
+      },
+      "deep_dive_path": null,
+      "score": 0.0
+    },
+    {
+      "item_id": "phish-def4e0fa64",
+      "item_type": "campaign",
+      "title": "Tracking BigBear 2.0 Evilginx2 Phishing Campaign | CloudSEK",
+      "url": "https://www.cloudsek.com/blog/tracking-bigbear-2-0-evilginx2-phishing-campaign",
+      "source": "ketch",
+      "published": "2026-11-28",
+      "category": "threats",
+      "pir": [
+        "1.h"
+      ],
+      "excerpt": "CloudSEK tracks BigBear 2.0’s deployment of Evilginx2, a man-in-the-middle proxy that captures session cookies and bypasses MFA. The campaign targets enterprise cloud services, enabling seamless account takeover. Infrastructure defenders should implement certificate pinning, deploy browser isolation solutions, and configure SIEM alerts for suspicious proxy traffic patterns and anomalous session token generation.",
+      "signals": {
+        "dpi_fit": 92.0
+      },
+      "deep_dive_path": null,
+      "score": 0.0
+    },
+    {
+      "item_id": "phish-b1ba4a56b3",
+      "item_type": "campaign",
+      "title": "Device Code Phishing is an Evolution in Identity Takeover | Proofpoint US",
+      "url": "https://www.proofpoint.com/us/blog/threat-insight/device-code-phishing-evolution-identity-takeover",
+      "source": "ketch",
+      "published": "2026-11-28",
+      "category": "threats",
+      "pir": [
+        "1.e"
+      ],
+      "excerpt": "Proofpoint outlines how device code phishing has matured into a primary identity takeover vector. Attackers exploit legitimate authentication flows to obtain valid tokens, rendering traditional password resets ineffective. Security teams should implement zero-trust identity architectures, enforce strict conditional access policies, and deploy behavioral analytics to detect unauthorized token usage across cloud infrastructure.",
+      "signals": {
+        "dpi_fit": 90.0
+      },
+      "deep_dive_path": null,
+      "score": 0.0
+    },
+    {
+      "item_id": "phish-29fc1c7916",
+      "item_type": "campaign",
+      "title": "SideWinder APT: Targeted Spear- Phishing Campaign Using Government Lookalike Domains and Remote Template Injection",
+      "url": "https://cirt.gov.bd/advisories/sidewinder-apt-campaign",
+      "source": "ketch",
+      "published": "2026-11-28",
+      "category": "threats",
+      "pir": [
+        "1.b"
+      ],
+      "excerpt": "This advisory details SideWinder APT’s use of government-impersonating domains and remote template injection to deliver payloads. The campaign targets public sector and infrastructure organizations. Defenders should monitor DNS queries for lookalike domains, disable auto-loading of remote content in office applications, and implement application whitelisting to block unauthorized template execution.",
+      "signals": {
+        "dpi_fit": 89.0
+      },
+      "deep_dive_path": null,
+      "score": 0.0
+    },
+    {
+      "item_id": "phish-b71de974ad",
+      "item_type": "campaign",
+      "title": "818 Fake US Bank Sites: ICU Phishing Campaign | KELA",
+      "url": "https://www.kelacyber.com/resources/research/icu-bank-phishing-report/",
+      "source": "ketch",
+      "published": "2026-11-28",
+      "category": "threats",
+      "pir": [
+        "1.a"
+      ],
+      "excerpt": "KELA documents a massive campaign deploying 818 counterfeit banking sites to harvest credentials and financial data. While primarily targeting consumers, the infrastructure techniques pose risks to enterprise email security. Defenders should update threat intelligence feeds, block known malicious IP ranges, and enhance web filtering policies to prevent employee access to fraudulent portals.",
+      "signals": {
+        "dpi_fit": 85.0
+      },
+      "deep_dive_path": null,
+      "score": 0.0
+    },
+    {
+      "item_id": "CVE-2026-80500",
+      "item_type": "cve",
+      "title": "CVE-2026-80500",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80500",
+      "source": "vulners/duckdb",
+      "published": "2026-11-27",
+      "category": "threats",
+      "pir": [
+        "1.b"
+      ],
+      "excerpt": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Authentication vulnerability. An unauthenticated local attacker could potentially exploit this vulnerability, leading to Unauthorized access.",
+      "signals": {
+        "cvss": 7.7,
+        "epss": null,
+        "wild_exploited": false,
+        "dpi_fit": 0.5
+      },
+      "deep_dive_path": null,
+      "score": 0.0
+    },
+    {
+      "item_id": "CVE-2026-137995",
+      "item_type": "cve",
+      "title": "CVE-2026-137995",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137995",
+      "source": "vulners/duckdb",
+      "published": "2026-11-27",
+      "category": "threats",
+      "pir": [
+        "1.b"
+      ],
+      "excerpt": "FOG Project before 1.6.0.119 contains an information disclosure vulnerability that allows unauthenticated attackers to obtain host tokens from status/hostgetkey.php by supplying a host MAC address. Attackers can present the token to service/hostinfo.php to retrieve decrypted Active Directory join credentials and Windows product keys during deployment windows.",
+      "signals": {
+        "cvss": 7.0,
+        "epss": null,
+        "wild_exploited": false,
+        "dpi_fit": 0.5
+      },
+      "deep_dive_path": null,
+      "score": 0.0
+    },
+    {
+      "item_id": "CVE-2026-81047",
+      "item_type": "cve",
+      "title": "CVE-2026-81047",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81047",
+      "source": "vulners/duckdb",
+      "published": "2026-11-27",
+      "category": "threats",
+      "pir": [
+        "1.b"
+      ],
+      "excerpt": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Authentication vulnerability. An unauthenticated local attacker could potentially exploit this vulnerability, leading to Unauthorized access.",
+      "signals": {
+        "cvss": 6.8,
+        "epss": null,
+        "wild_exploited": false,
+        "dpi_fit": 0.5
+      },
+      "deep_dive_path": null,
+      "score": 0.0
+    },
+    {
+      "item_id": "CVE-2026-137686",
+      "item_type": "cve",
+      "title": "CVE-2026-137686",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137686",
+      "source": "vulners/duckdb",
+      "published": "2026-11-27",
+      "category": "threats",
+      "pir": [
+        "1.b"
+      ],
+      "excerpt": "The fix for  CVE-2014-0074 https://shiro.apache.org/security-reports.html#cve_2014_0074  was incomplete for ActiveDirectoryRealm, which still accepted an empty username and password as an anonymous LDAP bind. This allowed an unauthenticated user to log in with an empty principal.\nThis issue affects all Apache Shiro versions through 3.0.1, only when ActiveDirectoryRealm is used without principalSuffix and the directory server allows anonymous binds.\n\nMitigation: Upgrade to version 3.0.2 or later,",
+      "signals": {
+        "cvss": 6.3,
+        "epss": 0.0077,
+        "wild_exploited": false,
+        "dpi_fit": 0.5
+      },
+      "deep_dive_path": null,
+      "score": 0.0
+    }
+  ],
+  "metadata": {
+    "modules": {
+      "daily_critical_cves": 2,
+      "daily_phishing_campaigns": 8,
+      "daily_identity_threats": 4
+    }
+  }
+}
