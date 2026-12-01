@@ -1,0 +1,354 @@
+[
+  {
+    "id": "CVE-2026-129243",
+    "published": "2026-11-30 17:39:27",
+    "cvss": 8.8,
+    "epss": null,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "GeoServer is an open source server that allows users to share and edit geospatial data. Prior to \"org.geoserver:gs-ows\" versions 2.27.7, 2.28.6, and 3.0.2, a service parameter with a prefix, such as service=x/WFS, was resolved to the WFS service by the dispatcher, but service security checked the unresolved name x/WFS. No rule matched, so operations restricted in service security ran without a role check. The default configuration restricts CreateStoredQuery and DropStoredQuery to administrators, so anonymous users could create and delete WFS stored queries. This issue has been patched in versions 2.27.7, 2.28.6, and 3.0.2.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Geospatial server role-check bypass, not identity/access infrastructure or DPI sector.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-120705",
+    "published": "2026-11-30 17:39:13",
+    "cvss": 8.6,
+    "epss": null,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "GeoServer is an open source server that allows users to share and edit geospatial data. Prior to \"org.geoserver:gs-wfs-core\" versions 2.27.7, 2.28.6, and 3.0.2 and prior to \"org.geotools:gt-metadata\" versions 33.7, 34.6, and 35.2, GeoServer exposes the built-in WFS 2.0 stored query urn:ogc:def:query:OGC-WFS::GetFeatureById through the public GetFeature operation. The stored query substituted the caller's ID parameter into an XML template without escaping, then parsed the result without GeoServer's entity resolver. An unauthenticated caller could inject XML, including an xi:include, into the query. This issue has been patched in \"org.geoserver:gs-wfs-core\" versions 2.27.7, 2.28.6, and 3.0.2 and \"org.geotools:gt-metadata\" versions 33.7, 34.6, and 35.2.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Geospatial server XML injection, no identity/access or DPI sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-138407",
+    "published": "2026-11-30 09:00:22",
+    "cvss": 10.0,
+    "epss": 0.01092,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A vulnerability has been found in Beetel 777VR1 Broadband Router 01.00.09/01.00.09_55. This issue affects some unknown processing of the component Router Management Console. The manipulation leads to improper authentication. It is possible to initiate the attack remotely. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.05,
+      "primary_pir": "none",
+      "reason": "Consumer broadband router, explicitly excluded from DPI identity stream.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-138280",
+    "published": "2026-11-29 14:45:17",
+    "cvss": 10.0,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A vulnerability was found in Tenda FH1201 1.2.0.19(946). Affected by this vulnerability is the function authSecurityHandler of the file /login.asp. The manipulation results in improper authentication. The attack may be launched remotely. The exploit has been made public and could be used.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.05,
+      "primary_pir": "none",
+      "reason": "Consumer home router, explicitly excluded from DPI identity stream.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-138286",
+    "published": "2026-11-29 16:15:16",
+    "cvss": 10.0,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A vulnerability was detected in ComputerUseAgent AutoCua up to 0.1.9. The affected element is the function _is_owner_chat of the file AutoCua/mac/remote_connection/telegram/service.py of the component Telegram Remote-Control Service. The manipulation results in improper authentication. It is possible to launch the attack remotely. Upgrading to version 0.2.0 is sufficient to fix this issue. The patch is identified as c3191faadf0922f0a446196a0f4aec6877431a6f. It is advisable to upgrade the affected component.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Niche desktop utility with Telegram remote control, no DPI identity/access infrastructure role.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-138424",
+    "published": "2026-11-30 12:45:13",
+    "cvss": 10.0,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A vulnerability has been found in TOTOLINK N350RT 9.3.5u.6466/9.3.5u.6468. Affected by this vulnerability is an unknown functionality of the file cstecgi.cgi of the component Web Management Interface. The manipulation of the argument action leads to missing authentication. The attack is possible to be carried out remotely. The exploit has been disclosed to the public and may be used.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.05,
+      "primary_pir": "none",
+      "reason": "Consumer home router, explicitly excluded from DPI identity stream.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-138274",
+    "published": "2026-11-29 13:30:19",
+    "cvss": 10.0,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A weakness has been identified in Tenda W12 3.0.0.7. The affected element is the function loginCheck of the file /bin/httpd of the component Web Management Interface. This manipulation causes improper authentication. It is possible to initiate the attack remotely. The exploit has been made available to the public and could be used for attacks.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.05,
+      "primary_pir": "none",
+      "reason": "Consumer home router, explicitly excluded from DPI identity stream.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-138670",
+    "published": "2026-11-30 17:30:29",
+    "cvss": 9.8,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A weakness has been identified in TOTOLINK X6000R up to 9.4.0cu.1458_B20250708. The impacted element is the function setStaticDhcpRules/arp_bind of the file /usr/sbin/shttpd. Executing a manipulation of the argument ip can lead to authentication bypass using alternate channel. The attack can be launched remotely.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.05,
+      "primary_pir": "none",
+      "reason": "Consumer home router, explicitly excluded from DPI identity stream.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-126628",
+    "published": "2026-11-30 10:58:02",
+    "cvss": 9.3,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Missing Authentication for Critical Function vulnerability in Apache Unomi.\n\n\n\nThis issue affects Apache Unomi: from 2.0.0 before 3.1.0, from 4.0.0-rc1 before 4.0.0. Only deployments with GraphQL enabled are affected; GraphQL is disabled by default.\n\n\n\nUsers are recommended to upgrade to version 3.1.0 or 4.0.0, which fix this issue.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Marketing customer data platform, not identity/access infrastructure or DPI sector.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-137179",
+    "published": "2026-11-30 17:45:44",
+    "cvss": 9.1,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "arduino-esp32 is an Arduino core for the ESP32, ESP32-S2, ESP32-S3, ESP32-C3, ESP32-C6 and ESP32-H2 microcontrollers. Prior to 3.3.12 and in 4.0.0-alpha1, WebServer::authenticate(const char *username, const char *password) parses an arbitrary non-empty Authorization value matching the configured username as OTHER_AUTH, and the built-in plaintext authenticator returns the configured password instead of rejecting the unsupported scheme. A remote unauthenticated attacker can therefore access HTTP endpoints protected by WebServer::authenticate(username, password) or AuthenticationMiddleware with a plaintext password, potentially exposing or modifying configuration, credentials, administrative functions, or device controls. Custom authentication callbacks and authenticateBasicSHA1() are not affected. This issue is fixed in versions 3.3.12 and 4.0.0.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Consumer IoT/microcontroller firmware (Arduino ESP32) explicitly excluded despite authentication bypass.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-119226",
+    "published": "2026-11-30 14:24:46",
+    "cvss": 8.8,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Missing authentication for command in the license protocol of Reprise Software Reprise License Manager allows an unauthenticated remote attacker to create or truncate files via attacker-controlled logging directives. \nThe command overwrites the rlm.opt options file with attacker-supplied content, which the daemon immediately parses without requiring a restart.\nDirectives accept file paths and cause the daemon to open the specified files for writing. Existing writable files can be truncated immediately, and new files can be created where permitted by the daemon's privileges, regardless of whether log data is subsequently written.\nThis can cause file integrity loss and denial of service.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Commercial software license manager (RLM) lacks DPI identity/access nexus; missing auth on license protocol does not target IdP/SSO/PAM infrastructure.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-119225",
+    "published": "2026-11-30 14:24:02",
+    "cvss": 8.7,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A NULL pointer dereference in the binary command protocol handler of Reprise Software Reprise License Manager allows an unauthenticated remote attacker to cause a denial of service via a crafted network request. A single crafted binary frame causes the RLM license daemon to terminate immediately, making the license server unavailable to dependent applications. No credentials or user interaction are required.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Pure denial-of-service in commercial license manager with no authentication or access-control impact.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-119223",
+    "published": "2026-11-30 14:20:48",
+    "cvss": 8.7,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A reachable fatal-abort path in vendor license daemons (ISV servers) built with the Reprise Software RLM SDK allows an unauthenticated remote attacker to cause a denial of service by sending a crafted request to the daemon's binary license protocol interface. All software publishers (ISVs) that ship the RLM on-premises floating license server built with an RLM version earlier than 18.1 are affected.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Pure denial-of-service in commercial software licensing SDK with no identity or access-control nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-137024",
+    "published": "2026-11-30 17:19:24",
+    "cvss": 7.5,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Enclave OS Mini is a Rust-based runtime for confidential applications inside Intel SGX enclaves. Prior to enclave-os-mini-wasm version 0.54.0 and enclave-cluster version 0.8.0, Enclave OS Mini's check_configure_authz function returned success before the app_auth bearer check when a non-vault-backed WASM application was loaded without both a WasmLoad app_id and an owners team. Any caller able to reach the application's declared configuration API function could therefore invoke an owner-only configuration surface without credentials. Platform-deployed and vault-backed applications that supplied an app identity envelope were not affected. This issue is fixed in enclave-os-mini-wasm version 0.54.0 and enclave-cluster version 0.8.0.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.3,
+      "primary_pir": "none",
+      "reason": "Confidential computing enclave runtime (SGX) lacks DPI identity/access infrastructure nexus; authorization bypass is confined to niche WASM configuration surface.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-138096",
+    "published": "2026-11-29 00:00:29",
+    "cvss": 7.3,
+    "epss": 0.00566,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A vulnerability has been found in weison-tech yii2-cms up to 1.0.2. This affects an unknown function of the file protected/core/config/web.php of the component Admin Auto-Login Identity Cookie. The manipulation leads to improper authentication. The attack may be initiated remotely.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Niche CMS component (yii2-cms) falls under consumer/web-content exclusion despite authentication cookie flaw.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-138113",
+    "published": "2026-11-29 04:15:17",
+    "cvss": 7.3,
+    "epss": 0.00511,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A flaw has been found in metadist synaplan up to 5.6.6. This vulnerability affects the function getUserIdFromRequest of the file backend/src/Controller/LegacyApiController.php of the component Legacy Api PHP WordPress-compatibility Endpoint. Executing a manipulation of the argument user_id can lead to missing authentication. It is possible to launch the attack remotely. The exploit has been published and may be used. Upgrading to version 5.6.7 is able to resolve this issue. This patch is called 644267a350db537327acb719bb1e21de28d8e179. Upgrading the affected component is recommended.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "WordPress-compatible PHP endpoint in niche application lacks DPI identity nexus and falls under CMS exclusion.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-138389",
+    "published": "2026-11-30 05:30:17",
+    "cvss": 7.3,
+    "epss": 0.00499,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A vulnerability was detected in agent0ai agent-zero up to 2.16. Affected is the function requires_auth of the file helpers/api.py of the component Authentication middleware. Performing a manipulation results in missing authentication. The attack can be initiated remotely. The exploit is now public and may be used. The pull request to fix this issue awaits acceptance.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "AI agent framework (agent-zero) explicitly excluded under LLM/tooling category despite authentication middleware flaw.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-138306",
+    "published": "2026-11-29 19:00:22",
+    "cvss": 7.3,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A flaw has been found in Youzan ZanProxy up to 5.1.0. This vulnerability affects the function Add of the file src/core/manager/controller/plugin.ts of the component Plugin Installation. This manipulation of the argument registry causes missing authentication. It is possible to initiate the attack remotely. The exploit has been published and may be used. The project was informed of the problem early through an issue report but has not responded yet.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Missing authentication in a niche proxy/plugin manager tool with no DPI sector or identity infrastructure nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-138434",
+    "published": "2026-11-30 15:15:19",
+    "cvss": 7.3,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A vulnerability was found in Zylon PrivateGPT up to 1.0.1. Affected is the function authenticated of the file private_gpt/server/utils/auth.py of the component API Authentication. Performing a manipulation of the argument server.auth.enabled results in missing authentication. The attack is possible to be carried out remotely. The exploit has been made public and could be used.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Missing authentication in an open-source LLM tool (PrivateGPT), explicitly excluded from DPI identity scope.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-138429",
+    "published": "2026-11-30 14:00:24",
+    "cvss": 7.3,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A weakness has been identified in sosedoff pgweb up to 0.17.0. Impacted is the function RunQuery of the file pkg/api/routes.go of the component API. Executing a manipulation of the argument Query can lead to missing authentication. The attack can be launched remotely. The exploit has been made available to the public and could be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Missing authentication in a PostgreSQL web browser tool with no DPI sector or identity infrastructure nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2015-20131",
+    "published": "2026-11-29 16:05:19",
+    "cvss": 7.1,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "D-Link DIR-820L rev A before 1.06B02 and rev B before 2.03B01 contain a missing authentication vulnerability in the ncc2 tftpd_ready hook that lets unauthenticated attackers start a TFTP server. Attackers can request tftpd_ready.txt over HTTP, then download /var/tmp/cfg.txt via TFTP to obtain plaintext admin credentials and gain router control.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.05,
+      "primary_pir": "none",
+      "reason": "Missing authentication in a consumer home router (D-Link DIR-820L), explicitly excluded by DPI overlay rules.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-138336",
+    "published": "2026-11-30 00:00:28",
+    "cvss": 6.5,
+    "epss": 0.00623,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A vulnerability has been found in xxyopen/201206030 novel up to 3.5.0. Affected by this vulnerability is the function uploadImage of the file src/main/java/io/github/xxyopen/novel/service/impl/ResourceServiceImpl.java of the component Image Upload. Such manipulation leads to missing authentication. The attack may be performed from remote. The exploit has been disclosed to the public and may be used. The name of the patch is 119319c2101b6d157e39c0a13602a51356316145. It is advisable to implement a patch to correct this issue.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Missing authentication in a web novel platform image upload component with no DPI sector or identity nexus.",
+      "fail_open": false
+    }
+  }
+]
