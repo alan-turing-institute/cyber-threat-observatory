@@ -1,0 +1,370 @@
+[
+  {
+    "id": "CVE-2026-136988",
+    "published": "2026-12-04 04:26:58",
+    "cvss": 8.1,
+    "epss": 0.00641,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "The Extra Product Options & Add-Ons for WooCommerce plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 7.6.2 via the `upload_file()` function called through the `wc_bookings_calculate_costs` AJAX action. This is due to the plugin's extension and MIME allow-list check existing exclusively inside the `woocommerce_add_to_cart_validation()` callback, which is never triggered when EPO's `adjust_booking_cost()` method calls `tm_add_cart_item_data()` directly — a path that reaches `wp_handle_upload()` with `test_type=false` and `ALLOW_UNFILTERED_UPLOADS` defined as `true`, fully bypassing WordPress core's filetype checks. This makes it possible for unauthenticated attackers to upload files of any extension, including `.php`, to the `wp-content/uploads/extra_product_options/` directory, potentially enabling remote code execution on the server. Exploitation requires WooCommerce Bookings or Easy Booking to be active and at least one bookable product to be configured with an EPO file-upload element.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "WordPress plugin vulnerability explicitly excluded by overlay as consumer software with no DPI identity nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-87887",
+    "published": "2026-12-03 14:18:45",
+    "cvss": 7.5,
+    "epss": null,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "Sensitive information disclosure due to improper authorization. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1031, Acronis Backup plugin for cPanel & WHM (Linux) version 1.9.4 (affected users can downgrade to 1.9.3), Acronis Backup extension for Plesk (Linux) before build 1.8.12.659.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Improper authorization in a backup plugin for hosting control panels lacks a DPI identity or access infrastructure nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-125924",
+    "published": "2026-12-03 13:55:45",
+    "cvss": 7.3,
+    "epss": null,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "Unquoted search path or element vulnerability in OpenText Operations Agent OvEaAgt on Windows (installation module) allows Leveraging/Manipulating Configuration File Search Paths.\n\nThis vulnerability is associated with program file configure.sh and program routine configure.\n\n\n\nThis issue affects Operations Agent: from OA 12.30 before 12.31.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Path manipulation vulnerability in an operations agent with no authentication or identity/access nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-19215",
+    "published": "2026-12-03 06:58:33",
+    "cvss": 9.9,
+    "epss": 0.00886,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "SQL injection in a NAS management system with no authentication bypass or identity infrastructure nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-19214",
+    "published": "2026-12-03 06:58:40",
+    "cvss": 9.9,
+    "epss": 0.00886,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "SQL injection in a NAS management system with no authentication bypass or identity infrastructure nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-19216",
+    "published": "2026-12-03 06:58:26",
+    "cvss": 9.9,
+    "epss": 0.00886,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "SQL injection in a NAS management system with no authentication bypass or identity infrastructure nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-18919",
+    "published": "2026-12-03 06:58:48",
+    "cvss": 9.9,
+    "epss": 0.00779,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "SQL injection in a NAS management system with no authentication bypass or identity infrastructure nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-75119",
+    "published": "2026-12-03 01:55:58",
+    "cvss": 9.8,
+    "epss": 0.00563,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "IBM iDb2 Mirror for i 7.4, 7.5, and 7.6 could allow a remote attacker to execute arbitrary CL commands due to improper authorization using user-supplied input.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Improper authorization in a database mirroring tool lacks a DPI identity or access-control infrastructure nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-121827",
+    "published": "2026-12-04 11:37:15",
+    "cvss": 9.8,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "ZohoCorp ManageEngine Applications Manager versions 182800 and below were affected by an remote command execution vulnerability in the management socket.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Remote command execution in an application monitoring tool with no authentication or identity nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-145051",
+    "published": "2026-12-04 16:10:41",
+    "cvss": 9.8,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "WWBN AVideo before 29.9.0 contains an authentication bypass vulnerability in the LoginWordPress plugin that allows unauthenticated attackers to log in as any account by matching usernames on the configured WordPress site. Attackers holding a WordPress account with the victim's username can POST credentials to login.json.php to take over AVideo accounts, including administrators.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Authentication bypass in a WordPress-integrated plugin for a media platform falls under the consumer/media exclusion.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-13660",
+    "published": "2026-12-03 06:59:00",
+    "cvss": 9.6,
+    "epss": 0.00647,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A missing authorization vulnerability in Central Management System package in DSM before 3.2.0-1257 allows remote authenticated users to write arbitrary files and conduct denial-of-service attacks in DSM.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Consumer NAS management software (DSM), explicitly excluded from DPI identity scope.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-108144",
+    "published": "2026-12-03 18:39:09",
+    "cvss": 9.5,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A vulnerability in Veeam Backup & Replication allows an unauthenticated remote attacker to obtain Backup Administrator privileges on a Windows-based backup server while an Enterprise Manager registration is pending. The Enterprise Manager certificate update service is reachable without authentication and trusts a certificate thumbprint supplied by the caller instead of deriving it from the certificate data. An attacker can therefore register their own certificate as the Enterprise Manager signing key and request access tokens on its behalf.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.45,
+      "primary_pir": "none",
+      "reason": "Enterprise backup software auth bypass lacks direct DPI identity or sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-47677",
+    "published": "2026-12-04 17:13:32",
+    "cvss": 9.3,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "FacturaScripts is an open source accounting and invoicing software. Prior to version 2026.3, there is an authentication bypass in FacturaScripts. /login?action=two-factor-validation accepts brute-forceable TOTP without password or CSRF protection. This issue has been patched in version 2026.3.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.4,
+      "primary_pir": "none",
+      "reason": "Open-source accounting software TOTP bypass lacks core financial or identity infrastructure nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-145359",
+    "published": "2026-12-04 21:12:51",
+    "cvss": 9.2,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "MCPJungle 0.1.11 through 0.4.7 contains a missing authentication vulnerability in the POST /init endpoint that allows unauthenticated attackers to initialize uninitialized enterprise-mode servers. Attackers can obtain the admin access token or switch to development mode to disable authentication, then register STDIO MCP servers for remote code execution.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "LLM/developer tooling (MCP servers), explicitly excluded from DPI identity scope.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-115689",
+    "published": "2026-12-03 12:10:04",
+    "cvss": 9.1,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Improper Authentication vulnerability in Apache Camel Netty HTTP component.\n\n\n\nThis issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.\n\n\n\nIn Apache Camel camel-netty-http, when NettyHttpSecurityConfiguration is configured on the component, endpoints created by the component shared the same configuration instance. When an endpoint URI specified securityConfiguration.* options (such as disabling authentication for a public route), the component's shared security configuration object was mutated in place. As a result, other routes sharing the component's security configuration could have their authentication disabled or altered, allowing unauthorized callers to access protected endpoints without credentials.\n\n\n\nUpgrade to Apache Camel 4.24.0, which fixes the issue. Users on the 4.22.x LTS release stream should upgrade to 4.22.3. Users on the 4.18.x LTS release stream should upgrade to 4.18.6.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.45,
+      "primary_pir": "none",
+      "reason": "Enterprise integration framework auth configuration flaw lacks direct DPI identity or sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-145360",
+    "published": "2026-12-04 21:12:50",
+    "cvss": 9.1,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "bb-browser 0.12.0 through 0.14.2 contains a missing authentication vulnerability that allows remote attackers to invoke browser commands by reaching the Pinix hub when Hub mode registers the 'browser' clip with tokenProtected false. Attackers can invoke eval, cookies, stream.start, or open with file:// URLs to run JavaScript in logged-in tabs, steal HttpOnly session cookies, and read local files such as SSH keys.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Niche browser/hub tool with missing auth lacks DPI identity or sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-105102",
+    "published": "2026-12-04 02:30:40",
+    "cvss": 8.8,
+    "epss": 0.00972,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "An authentication bypass vulnerability in the Boa web interface of BDCOM routers allows unauthenticated attackers to download the complete device configuration file containing plaintext administrator credentials. The /boaform/admin/formSaveConfig endpoint fails to validate user authentication or session tokens. By sending a crafted POST request with save_cs=Backup and postSecurityFlag parameters, an attacker can retrieve the full XML configuration including SUSER_NAME, SUSER_PASSWORD (superadmin credentials), CWMP_ACS_PASSWORD (TR-069 credentials), and WiFi passphrases in cleartext. This enables complete device takeover, DNS hijacking, traffic interception, and unauthorized access to the internal network.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Router web interface auth bypass explicitly excluded as consumer/networking hardware.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-16549",
+    "published": "2026-12-03 06:58:53",
+    "cvss": 8.8,
+    "epss": 0.00693,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A missing authorization vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Consumer NAS management software (DSM) lacks DPI identity or sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-118966",
+    "published": "2026-12-04 08:48:11",
+    "cvss": 8.8,
+    "epss": 0.00542,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A missing authentication vulnerability in the SSH server of Nokia SR Linux allows an unauthenticated attacker with adjacent network access to execute arbitrary system commands on the affected device. This issue affects SR Linux versions earlier than 24.10.9, 25.10.7 and 26.10.1 running on 7215 IXS, 7220 IXR and 7250 IXR hardware platforms.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Network router OS (Nokia SR Linux) SSH authentication bypass lacks identity/access infrastructure nexus; core networking hardware excluded.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-47815",
+    "published": "2026-12-03 07:32:16",
+    "cvss": 8.8,
+    "epss": 0.00382,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "When SSDP master discovery is enabled, a minion accepted the first responder on the local network as its master without a mandatory fingerprint check. An attacker on the same network can pose as the master and gain command execution on the minion without any Salt credentials.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Configuration management platform (SaltStack) master discovery bypass lacks identity/access infrastructure nexus; automation software excluded.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-77417",
+    "published": "2026-12-03 22:50:29",
+    "cvss": 8.8,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Local CI is a ground-up rewrite of the GitHub Actions orchestration layer that runs entirely on a personal machine. From version 0.3.0 to before version 0.17.0, dtu-github-actions exposes DTU control endpoints for seeding jobs, registering runners, and dumping state without authentication. An attacker able to reach an active ephemeral DTU server can inject a job that a runner executes. This issue has been patched in version 0.17.0.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.05,
+      "primary_pir": "none",
+      "reason": "Local developer CI tool (dtu-github-actions) lacks identity/access infrastructure nexus; hobbyist and dev tooling excluded.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-19689",
+    "published": "2026-12-03 06:58:21",
+    "cvss": 8.7,
+    "epss": 0.00916,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "An improper limitation of a pathname to a restricted directory vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users with administrator privileges to write arbitrary files and conduct denial-of-service attacks in DSM.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "NAS management software (DSM) path restriction flaw lacks identity/access infrastructure nexus; storage appliance software excluded.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-120762",
+    "published": "2026-12-04 20:15:24",
+    "cvss": 8.7,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Improper authorization in the push-publish bundle receiver (user import handler) in dotCMS versions before 26.11.02-01, including the 25.07 LTS line, allows an authenticated back-end user who can upload a publishing bundle to overwrite the credentials and profile of any existing account, including the default administrator, and to create or delete user accounts. This leads to full takeover of the targeted account. On recent mainline releases the upload requires access to the Publishing Queue; on the 25.07 LTS line any back-end user can upload a bundle. Fixed in 26.11.02-01 and later: users that already exist on the receiving instance are no longer changed or deleted by a bundle, and new users created from a bundle receive a random password instead of the one carried in the bundle.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Commercial CMS (dotCMS) user import authorization flaw lacks identity/access infrastructure nexus; content management software excluded per base rules.",
+      "fail_open": false
+    }
+  }
+]
