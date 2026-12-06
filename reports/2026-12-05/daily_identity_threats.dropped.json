@@ -1,0 +1,338 @@
+[
+  {
+    "id": "CVE-2026-142640",
+    "published": "2026-12-05 09:28:52",
+    "cvss": 9.8,
+    "epss": 0.00743,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "The FireBox – WooCommerce Popup Builder, Exit Intent Popup, Email Optin & Cart Abandonment plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 3.1.17 This is due to the `[fboxNavigationMenu]` and `[firebox.navigationMenu]` shortcode handler, `Shortcodes::NavigationMenu()`, applying only `sanitize_text_field()` to the attacker-supplied `fallback_cb` attribute — which strips HTML tags but preserves bare WordPress function names — before passing the value directly to `wp_nav_menu()`, which invokes it via `call_user_func()` when no matching menu is found, with no capability check, allowlist, or callable validation applied at any point in the execution path. This makes it possible for unauthenticated attackers to gain control of an Administrator-level account by supplying arbitrary WordPress function names such as `wp_maybe_auto_update` or `edit_user` as the `fallback_cb` attribute value and chaining multiple shortcode invocations to load privileged administrative functions and modify account credentials. Exploitation requires `do_shortcode()` to process attacker-supplied text, which WordPress core does wherever it renders the core Search block: the search term is written into the block's markup before shortcodes in that markup are processed. Successful exploitation gives the attacker control of a distinct, already-privileged Administrator account; it does not promote the attacker's original account. Exploitation by unauthenticated attackers requires that the core Search block is displayed in a widget area (one of the default widgets on classic themes) or in post or page content. Where no such Search block is displayed, the vulnerability requires attackers with contributor-level access and above, who can place the shortcode in a post.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "WordPress plugin explicitly excluded as consumer/hobbyist software despite privilege escalation wording.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-136988",
+    "published": "2026-12-04 04:26:58",
+    "cvss": 8.1,
+    "epss": 0.00641,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "The Extra Product Options & Add-Ons for WooCommerce plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 7.6.2 via the `upload_file()` function called through the `wc_bookings_calculate_costs` AJAX action. This is due to the plugin's extension and MIME allow-list check existing exclusively inside the `woocommerce_add_to_cart_validation()` callback, which is never triggered when EPO's `adjust_booking_cost()` method calls `tm_add_cart_item_data()` directly — a path that reaches `wp_handle_upload()` with `test_type=false` and `ALLOW_UNFILTERED_UPLOADS` defined as `true`, fully bypassing WordPress core's filetype checks. This makes it possible for unauthenticated attackers to upload files of any extension, including `.php`, to the `wp-content/uploads/extra_product_options/` directory, potentially enabling remote code execution on the server. Exploitation requires WooCommerce Bookings or Easy Booking to be active and at least one bookable product to be configured with an EPO file-upload element.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "WordPress plugin explicitly excluded as consumer/hobbyist software with no DPI identity nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-138452",
+    "published": "2026-12-05 13:00:27",
+    "cvss": 7.1,
+    "epss": null,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WPClever WPC AJAX Add to Cart for WooCommerce wpc-ajax-add-to-cart allows Stored XSS.This issue affects WPC AJAX Add to Cart for WooCommerce: from n/a before 2.2.8.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "WordPress plugin explicitly excluded as consumer/hobbyist software with no identity or DPI relevance.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-144988",
+    "published": "2026-12-05 15:30:20",
+    "cvss": 10.0,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A vulnerability has been found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. This affects the function Form_Login of the file /bin/lighttpd. The manipulation of the argument authCode leads to improper authentication. Remote exploitation of the attack is possible. The exploit has been disclosed to the public and may be used.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Consumer home router explicitly excluded despite improper authentication vulnerability.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-145051",
+    "published": "2026-12-04 16:10:41",
+    "cvss": 9.8,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "WWBN AVideo before 29.9.0 contains an authentication bypass vulnerability in the LoginWordPress plugin that allows unauthenticated attackers to log in as any account by matching usernames on the configured WordPress site. Attackers holding a WordPress account with the victim's username can POST credentials to login.json.php to take over AVideo accounts, including administrators.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Self-hosted media platform plugin excluded as non-DPI consumer software despite authentication bypass.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-121827",
+    "published": "2026-12-04 11:37:15",
+    "cvss": 9.8,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "ZohoCorp ManageEngine Applications Manager versions 182800 and below were affected by an remote command execution vulnerability in the management socket.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Enterprise IT management software with RCE lacks identity/access or DPI sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-47677",
+    "published": "2026-12-04 17:13:32",
+    "cvss": 9.3,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "FacturaScripts is an open source accounting and invoicing software. Prior to version 2026.3, there is an authentication bypass in FacturaScripts. /login?action=two-factor-validation accepts brute-forceable TOTP without password or CSRF protection. This issue has been patched in version 2026.3.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.3,
+      "primary_pir": "none",
+      "reason": "Niche accounting software with auth bypass lacks core financial rail or identity infrastructure nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-145359",
+    "published": "2026-12-04 21:12:51",
+    "cvss": 9.2,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "MCPJungle 0.1.11 through 0.4.7 contains a missing authentication vulnerability in the POST /init endpoint that allows unauthenticated attackers to initialize uninitialized enterprise-mode servers. Attackers can obtain the admin access token or switch to development mode to disable authentication, then register STDIO MCP servers for remote code execution.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "AI/LLM tooling (MCP server) explicitly excluded despite missing authentication vulnerability.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-145360",
+    "published": "2026-12-04 21:12:50",
+    "cvss": 9.1,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "bb-browser 0.12.0 through 0.14.2 contains a missing authentication vulnerability that allows remote attackers to invoke browser commands by reaching the Pinix hub when Hub mode registers the 'browser' clip with tokenProtected false. Attackers can invoke eval, cookies, stream.start, or open with file:// URLs to run JavaScript in logged-in tabs, steal HttpOnly session cookies, and read local files such as SSH keys.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Browser tooling excluded as consumer software with no DPI identity or access infrastructure nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-136049",
+    "published": "2026-12-05 14:00:26",
+    "cvss": 9.1,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Weak Authentication vulnerability in ShopApper Mobile App for WooCommerce mobile-app-for-woocommerce allows Authentication Abuse.This issue affects Mobile App for WooCommerce: from n/a before 0.5.2.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "WooCommerce mobile app plugin, excluded as consumer e-commerce software per overlay hard excludes.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-105102",
+    "published": "2026-12-04 02:30:40",
+    "cvss": 8.8,
+    "epss": 0.00972,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "An authentication bypass vulnerability in the Boa web interface of BDCOM routers allows unauthenticated attackers to download the complete device configuration file containing plaintext administrator credentials. The /boaform/admin/formSaveConfig endpoint fails to validate user authentication or session tokens. By sending a crafted POST request with save_cs=Backup and postSecurityFlag parameters, an attacker can retrieve the full XML configuration including SUSER_NAME, SUSER_PASSWORD (superadmin credentials), CWMP_ACS_PASSWORD (TR-069 credentials), and WiFi passphrases in cleartext. This enables complete device takeover, DNS hijacking, traffic interception, and unauthorized access to the internal network.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Router web interface authentication bypass, excluded as consumer/networking hardware per overlay hard excludes.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-118966",
+    "published": "2026-12-04 08:48:11",
+    "cvss": 8.8,
+    "epss": 0.00542,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A missing authentication vulnerability in the SSH server of Nokia SR Linux allows an unauthenticated attacker with adjacent network access to execute arbitrary system commands on the affected device. This issue affects SR Linux versions earlier than 24.10.9, 25.10.7 and 26.10.1 running on 7215 IXS, 7220 IXR and 7250 IXR hardware platforms.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Carrier networking OS SSH missing authentication, lacks identity/access infrastructure nexus required by overlay.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-120762",
+    "published": "2026-12-04 20:15:24",
+    "cvss": 8.7,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Improper authorization in the push-publish bundle receiver (user import handler) in dotCMS versions before 26.11.02-01, including the 25.07 LTS line, allows an authenticated back-end user who can upload a publishing bundle to overwrite the credentials and profile of any existing account, including the default administrator, and to create or delete user accounts. This leads to full takeover of the targeted account. On recent mainline releases the upload requires access to the Publishing Queue; on the 25.07 LTS line any back-end user can upload a bundle. Fixed in 26.11.02-01 and later: users that already exist on the receiving instance are no longer changed or deleted by a bundle, and new users created from a bundle receive a random password instead of the one carried in the bundle.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.45,
+      "primary_pir": "none",
+      "reason": "CMS bundle handler authorization flaw affecting user accounts, but dotCMS is not identity/access infrastructure per overlay scope.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-144677",
+    "published": "2026-12-04 01:37:21",
+    "cvss": 8.3,
+    "epss": 0.0056,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Flagsmith 2.215.0 through 2.297.1 contains a credential exposure vulnerability that allows organisation members to leak the server-wide GitHub personal access token by submitting code references with attacker-controlled repository URLs. Attackers can trigger the create-cleanup-issue endpoint so the server POSTs the FEATURE_LIFECYCLE_GITHUB_PAT to their host, enabling GitHub abuse and blind server-side request forgery.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Feature flag platform credential exposure, lacks identity/access infrastructure nexus per overlay scope.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-145258",
+    "published": "2026-12-04 18:31:12",
+    "cvss": 8.2,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "ag-ui-adk 0.8.0 before 0.14.0 contains a missing authentication vulnerability because add_adk_fastapi_endpoint() does not apply caller-supplied route dependencies to the POST /agents/state route. Unauthenticated remote attackers who know threadId, appName and userId values can request the route to read existing ADK session state and conversation history.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "AI agent development kit missing authentication on session state, excluded as LLM/tooling per base rules.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-132111",
+    "published": "2026-12-04 20:17:40",
+    "cvss": 7.7,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Improper authentication in the legacy login path (LoginFactory.doLogin) in dotCMS versions before 26.11.11-01 allows any authenticated user, including a front-end user, to sign in as another account, including a CMS Administrator, with any password on installations configured with the LDAP pre-authenticator (auth.pipeline.pre). When the directory did not authenticate the account, the login accepted the pre-authenticator's fallback result without checking the password stored in dotCMS. The path was reachable through credentials supplied in the request URI to several legacy back-end AJAX actions; in releases where ALLOW_BASIC_AUTH defaults to JWT_TOKEN it additionally requires ALLOW_BASIC_AUTH=ALL. Default installations without the LDAP pre-authenticator are not affected. The REST, Basic and WebDAV logins were not affected.\n\nFixed in 26.11.11-01 and later. The legacy login now requires the password stored in dotCMS after the pre-authenticator answers, as the REST login already did, refuses inactive accounts on the directory path, and the legacy AJAX actions no longer accept user names and passwords in the request URI.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.45,
+      "primary_pir": "none",
+      "reason": "CMS login path authentication bypass affecting LDAP pre-auth flow, but dotCMS is not core identity/access infrastructure per overlay scope.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-80215",
+    "published": "2026-12-04 00:53:12",
+    "cvss": 7.4,
+    "epss": 0.00429,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Mahara before 25.04.8 and 26.04.2 has a weak password recovery mechanism for a forgotten password.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "E-portfolio/LMS weak password recovery, excluded as education software per base rules.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-144916",
+    "published": "2026-12-05 09:15:24",
+    "cvss": 7.3,
+    "epss": 0.00686,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A vulnerability was determined in eosphoros-ai DB-GPT up to 0.8.3. The impacted element is an unknown function of the file packages/dbgpt-serve/src/dbgpt_serve/connector/api/endpoints.py of the component Connector Serve API. This manipulation causes missing authentication. The attack can be initiated remotely. The exploit has been publicly disclosed and may be utilized.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "AI/LLM framework (DB-GPT) with missing authentication, excluded by LLM/tooling exclusion and lacks identity infrastructure nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-81136",
+    "published": "2026-12-04 09:11:35",
+    "cvss": 7.1,
+    "epss": 0.00247,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Missing Authentication for Critical Function vulnerability. An unauthenticated local attacker could potentially exploit this vulnerability, leading to Information disclosure.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.3,
+      "primary_pir": "none",
+      "reason": "Information disclosure in Dell Secure Connect Gateway lacks direct authentication or access-control impact, triggering the overlay hard exclude for pure info-leaks.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-145066",
+    "published": "2026-12-04 16:10:24",
+    "cvss": 6.9,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "AVideo before 29.9.0 contains a missing authentication vulnerability in the WWBNIndex plugin ajax.php handler that allows unauthenticated attackers to perform administrative actions. Attackers can send anonymous requests to de-index or re-index the platform's WWBN/SearchTube listing, reset the WWBN key exchange state, and purge the site cache.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Self-hosted media platform (AVideo) with missing authentication, excluded as consumer/media software with no DPI identity nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-132105",
+    "published": "2026-12-04 20:17:28",
+    "cvss": 6.0,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Missing authorization in the $crypt Velocity view tool (CryptWebAPI) in dotCMS versions before 26.11.17-01 allows any back-end user who can author Velocity that renders, such as widget, template, container or VTL file code, without the Scripting Developer role, to decrypt any value that dotCMS stores encrypted with the instance company key. This includes push publishing endpoint authentication keys, which give access to the receiving side of other push publishing environments. The tool could also be used as a general encryption and decryption oracle for the company key.\n\nFixed in 26.11.17-01 and later. $crypt.decrypt now only works in code last saved by a user with the Scripting Developer role, the same rule already applied to other restricted tools; Velocity with no recorded author, such as content fields rendered on a page, can no longer decrypt. Encryption with $crypt.crypt is unchanged.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Missing authorization in dotCMS (commercial CMS) templating tool, lacks identity/access infrastructure or public-sector DPI nexus.",
+      "fail_open": false
+    }
+  }
+]
