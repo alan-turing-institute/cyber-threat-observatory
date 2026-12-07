@@ -1,0 +1,162 @@
+[
+  {
+    "id": "CVE-2026-142640",
+    "published": "2026-12-05 09:28:52",
+    "cvss": 9.8,
+    "epss": 0.00743,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "The FireBox – WooCommerce Popup Builder, Exit Intent Popup, Email Optin & Cart Abandonment plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 3.1.17 This is due to the `[fboxNavigationMenu]` and `[firebox.navigationMenu]` shortcode handler, `Shortcodes::NavigationMenu()`, applying only `sanitize_text_field()` to the attacker-supplied `fallback_cb` attribute — which strips HTML tags but preserves bare WordPress function names — before passing the value directly to `wp_nav_menu()`, which invokes it via `call_user_func()` when no matching menu is found, with no capability check, allowlist, or callable validation applied at any point in the execution path. This makes it possible for unauthenticated attackers to gain control of an Administrator-level account by supplying arbitrary WordPress function names such as `wp_maybe_auto_update` or `edit_user` as the `fallback_cb` attribute value and chaining multiple shortcode invocations to load privileged administrative functions and modify account credentials. Exploitation requires `do_shortcode()` to process attacker-supplied text, which WordPress core does wherever it renders the core Search block: the search term is written into the block's markup before shortcodes in that markup are processed. Successful exploitation gives the attacker control of a distinct, already-privileged Administrator account; it does not promote the attacker's original account. Exploitation by unauthenticated attackers requires that the core Search block is displayed in a widget area (one of the default widgets on classic themes) or in post or page content. Where no such Search block is displayed, the vulnerability requires attackers with contributor-level access and above, who can place the shortcode in a post.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "WordPress plugin, explicitly excluded from DPI scope despite privilege escalation wording.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-138452",
+    "published": "2026-12-05 13:00:27",
+    "cvss": 7.1,
+    "epss": null,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WPClever WPC AJAX Add to Cart for WooCommerce wpc-ajax-add-to-cart allows Stored XSS.This issue affects WPC AJAX Add to Cart for WooCommerce: from n/a before 2.2.8.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.05,
+      "primary_pir": "none",
+      "reason": "WooCommerce plugin with stored XSS, no identity/access nexus and explicitly excluded.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-144988",
+    "published": "2026-12-05 15:30:20",
+    "cvss": 10.0,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A vulnerability has been found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. This affects the function Form_Login of the file /bin/lighttpd. The manipulation of the argument authCode leads to improper authentication. Remote exploitation of the attack is possible. The exploit has been disclosed to the public and may be used.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Consumer router firmware, explicitly excluded from DPI scope despite authentication flaw.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-145810",
+    "published": "2026-12-06 18:29:26",
+    "cvss": 9.8,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "NebulaGraph through 3.8.0 contains a missing authentication vulnerability in the metad Thrift MetaService that allows unauthenticated attackers to invoke user and role management RPCs. Attackers with network access to the metad port can list unsalted MD5 password hashes, create accounts, grant GOD roles, and reset passwords to take full control of all graph spaces.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.45,
+      "primary_pir": "none",
+      "reason": "Enterprise graph database with missing authentication on user management, software fit for identity infrastructure is weak and leans drop per precision bias.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-145811",
+    "published": "2026-12-06 18:29:25",
+    "cvss": 9.4,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Mycodo before 8.18.0 contains a missing authentication vulnerability in the Pyro5 RPC server of mycodo_daemon.py, which listens on all interfaces on TCP port 9080. Unauthenticated remote attackers can connect with a Pyro5 proxy and call exposed methods like output_on, pid_set, and terminate_daemon to switch physical relays, alter control loops, and stop the root daemon.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Environmental control system with missing authentication, lacks identity/access nexus and falls under hobbyist/IoT exclusion.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-136049",
+    "published": "2026-12-05 14:00:26",
+    "cvss": 9.1,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Weak Authentication vulnerability in ShopApper Mobile App for WooCommerce mobile-app-for-woocommerce allows Authentication Abuse.This issue affects Mobile App for WooCommerce: from n/a before 0.5.2.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "WooCommerce mobile app plugin, explicitly excluded from DPI scope despite weak authentication wording.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-145824",
+    "published": "2026-12-06 18:29:09",
+    "cvss": 8.5,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Red Star OS 3.0 contains a privilege escalation vulnerability in securityd, which listens on a world-writable Unix socket without checking callers. Local users can send an ExecuteWithPrivileges message naming a controlled script that the daemon executes as root.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Local privilege escalation in a Linux distribution daemon, lacks identity/access or DPI sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-144916",
+    "published": "2026-12-05 09:15:24",
+    "cvss": 7.3,
+    "epss": 0.00686,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A vulnerability was determined in eosphoros-ai DB-GPT up to 0.8.3. The impacted element is an unknown function of the file packages/dbgpt-serve/src/dbgpt_serve/connector/api/endpoints.py of the component Connector Serve API. This manipulation causes missing authentication. The attack can be initiated remotely. The exploit has been publicly disclosed and may be utilized.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "LLM/AI framework tooling explicitly excluded from Digital Identity sector; missing authentication in non-DPI software.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-145670",
+    "published": "2026-12-06 15:03:59",
+    "cvss": 5.1,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "MediaMTX 0.23.0 before 1.21.4 contains a credential disclosure vulnerability that allows callers with Control API access to read stored secrets through configuration responses. Attackers can retrieve hlsCDNSecret, WebRTC ICE credentials, SRT passphrases, WHEP/WHIP bearer tokens and URL-embedded credentials to access HLS streams or external services.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Media streaming server credential disclosure lacks identity/access infrastructure or DPI sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-144348",
+    "published": "2026-12-05 09:36:22",
+    "cvss": 3.7,
+    "epss": 0.00281,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "undici is an HTTP client for Node.js. In versions 5.16.0 through 6.29.1, 7.0.0 through 7.30.3, and 8.0.0 through 8.14.0, ProxyAgent adds the proxy credentials (from the auth or token options, or the username and password in the proxy URL) as a proxy-authorization entry directly on the headers object passed in its options instead of on a copy, so every other agent holding that same object sends those credentials to its own proxy. EnvHttpProxyAgent, available since 6.14.0, passes the same headers object to the agents it creates for HTTP_PROXY and HTTPS_PROXY, so when an application sets the headers option and the two variables name different proxies, one proxy receives the credentials meant for the other. The same happens when an application reuses one headers object across several ProxyAgent instances, letting the operator of one proxy capture credentials intended for another. Applications that do not set the headers option are not affected. The issue is fixed in undici 6.29.2, 7.30.4, and 8.14.1, and users should upgrade to one of those versions or later. As a workaround, give each ProxyAgent its own headers object, and with EnvHttpProxyAgent avoid the headers option when HTTP_PROXY and HTTPS_PROXY name different proxies and either one carries credentials.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "General-purpose Node.js HTTP client library credential leak lacks identity/access infrastructure or DPI sector nexus.",
+      "fail_open": false
+    }
+  }
+]
