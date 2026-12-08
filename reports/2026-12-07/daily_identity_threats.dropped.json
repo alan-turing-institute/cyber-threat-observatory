@@ -1,0 +1,274 @@
+[
+  {
+    "id": "CVE-2026-133539",
+    "published": "2026-12-07 12:35:36",
+    "cvss": 9.8,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Mogh Tech’s Komodo Periphery v1.19.5 does not require authentication on its HTTP JSON-RPC endpoint when no passkeys are configured, which is the shipped default (CWE-306). An unauthenticated remote attacker can run arbitrary commands as root inside Periphery, or open an interactive root terminal there. Where the Docker socket is mounted, the attacker may also be able to take control of the Docker host. This affects only end-of-life v1 releases. The endpoint was removed in Periphery v2.0.0. This record does not cover a separate authentication issue in v2 releases.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Consumer IoT/home automation software with missing authentication - excluded by overlay consumer/IoT rule.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-145810",
+    "published": "2026-12-06 18:29:26",
+    "cvss": 9.8,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "NebulaGraph through 3.8.0 contains a missing authentication vulnerability in the metad Thrift MetaService that allows unauthenticated attackers to invoke user and role management RPCs. Attackers with network access to the metad port can list unsalted MD5 password hashes, create accounts, grant GOD roles, and reset passwords to take full control of all graph spaces.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.45,
+      "primary_pir": "none",
+      "reason": "Graph database missing authentication on management RPCs - lacks identity/access infrastructure nexus required by overlay.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-145811",
+    "published": "2026-12-06 18:29:25",
+    "cvss": 9.4,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Mycodo before 8.18.0 contains a missing authentication vulnerability in the Pyro5 RPC server of mycodo_daemon.py, which listens on all interfaces on TCP port 9080. Unauthenticated remote attackers can connect with a Pyro5 proxy and call exposed methods like output_on, pid_set, and terminate_daemon to switch physical relays, alter control loops, and stop the root daemon.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Hobbyist environmental control system with missing authentication - excluded by consumer/IoT overlay rule.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-145693",
+    "published": "2026-12-07 18:51:33",
+    "cvss": 9.3,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Cross-site scripting in Exchange Server with no authentication or access-control impact - excluded by overlay identity nexus requirement.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-146430",
+    "published": "2026-12-07 06:48:20",
+    "cvss": 9.2,
+    "epss": 0.01053,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "The CapturePrivate resource in website/web/genericapi.py handles POST requests to make a capture private and return an access seed. Prior to this patch, the handler unconditionally called lookyloo.change_visibility(capture_uuid, visibility='private') and returned the resulting seed to the caller, regardless of whether the capture was already private or whether the caller had any legitimate relationship to it. In Lookyloo's private-capture model the seed is the sole access token: possession of a valid seed grants full read access to the capture's HAR data, page HTML, screenshot, cookies, and storage state. Because the endpoint performed no authentication or ownership check, any unauthenticated party who knew a capture's UUID could obtain a valid seed and read the entire private capture, constituting a confidentiality bypass. The patch introduces a check on the capture's current privacy state before seed generation: when the capture is already private the handler now calls lookyloo.add_seed(capture_uuid, None) rather than change_visibility, and it initialises the cache lookup using session['known_private'] so that the session context influences the code path taken. Error responses are also sanitised to avoid leaking internal exception details to the client. The patch does not add an explicit authentication decorator or ownership check to the endpoint itself; the security improvement relies on the altered seed-generation logic and session-aware cache initialisation.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Web archiving tool with missing authentication on API endpoint - lacks identity/access infrastructure nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-145814",
+    "published": "2026-12-06 18:29:21",
+    "cvss": 9.2,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "MeterSphere 3.6.4-lts through 3.6.10-lts contains an authentication bypass vulnerability in ApiKeyHandler.getUser that allows unauthenticated attackers to log in using only a valid accessKey. Attackers can send a signature header lacking the '|' separator to skip secretKey, accessKey match, and timestamp checks, gaining the key owner's privileges, including administrator control.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Continuous testing platform with API key authentication bypass - lacks identity/access infrastructure nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-146603",
+    "published": "2026-12-07 14:12:39",
+    "cvss": 8.8,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "CRMEB 4.4.2 through 6.0.0 contains an authentication bypass in the customer service login that only verifies passwords when the submitted value is truthy. Attackers can submit the password string 0 with any existing account name like the default 13000000000 to obtain a kefu token and manipulate orders.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "E-commerce platform customer service login bypass - excluded by overlay consumer/commercial software rule.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-108391",
+    "published": "2026-12-07 19:57:29",
+    "cvss": 8.7,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Mobile Next is an MCP server for mobile development and automation. Prior to 0.0.51, starting mobile-mcp in SSE mode using --port causes app.listen(port, callback) to bind to 0.0.0.0 without authentication or access controls while the log indicates localhost. An attacker on the same network can invoke the unauthenticated /mcp endpoints to access attached mobile devices, including capturing screenshots, installing apps, injecting keystrokes, and opening URLs. The default stdio transport is not affected. This issue is fixed in version 0.0.51.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Developer MCP server for mobile automation, not identity/access infrastructure or DPI-relevant software.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-145824",
+    "published": "2026-12-06 18:29:09",
+    "cvss": 8.5,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Red Star OS 3.0 contains a privilege escalation vulnerability in securityd, which listens on a world-writable Unix socket without checking callers. Local users can send an ExecuteWithPrivileges message naming a controlled script that the daemon executes as root.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Local privilege escalation in Red Star OS, no identity/access or DPI sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-124049",
+    "published": "2026-12-07 16:50:09",
+    "cvss": 8.0,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "In Progress WhatsUp Gold versions prior to 26.1.0, a missing authentication vulnerability exists in a network service. An unauthenticated remote attacker can execute arbitrary code.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Missing authentication in IT network monitoring software (WhatsUp Gold), not identity/access infrastructure or DPI-relevant.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-62375",
+    "published": "2026-12-07 20:48:48",
+    "cvss": 7.5,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "OpenDJ is an LDAPv3 compliant directory service. Prior to 5.1.2, VLVRequestControl.decode accepts unchecked VLV by-offset beforeCount, afterCount, and offset values, and VLVIndex.readRange and EntryContainer.sortByOffset allocate an array using the counts without limiting its size to the available entries. A client permitted to perform a sorted VLV search can cause excessive allocation or integer overflow, disrupting the search handler or exhausting server memory. The default in-memory sort path is affected even without a configured VLV index. This issue is fixed in version 5.1.2.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.25,
+      "primary_pir": "none",
+      "reason": "Pure denial-of-service via unchecked LDAP VLV parameters in OpenDJ, no authentication or access-control impact.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-146692",
+    "published": "2026-12-07 23:30:26",
+    "cvss": 7.3,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A vulnerability was determined in eosphoros-ai DB-GPT up to 0.8.2. This impacts the function list_tasks of the file packages/dbgpt-serve/src/dbgpt_serve/scheduled_task/api/endpoints.py of the component Scheduled Task Serve API. Executing a manipulation can lead to missing authentication. The attack may be launched remotely. The exploit has been publicly disclosed and may be utilized. Upgrading to version 0.8.3 will fix this issue. This patch is called 61a0460e363552e2e9722905605c86622a216d40. It is suggested to upgrade the affected component.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Missing authentication in an AI/LLM database tool (DB-GPT), not identity/access infrastructure or DPI-relevant.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-146595",
+    "published": "2026-12-07 14:12:49",
+    "cvss": 7.1,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Repowise 0.57.0 through 0.63.0 contains a credential disclosure vulnerability that allows repository-scoped token holders to exfiltrate server-global LLM provider API keys by setting an attacker-chosen base_url. Attackers can PATCH /api/providers/active with a repo_id to auto-trust their host, then call the validate endpoint to receive the operator's OpenAI or Anthropic key in a Bearer header.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Credential disclosure of LLM provider API keys in an AI repository tool, not identity/access infrastructure or DPI-relevant.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-146443",
+    "published": "2026-12-07 07:28:01",
+    "cvss": 6.9,
+    "epss": 0.00655,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "The Lookyloo web API endpoint POST /admin/{capture_uuid}/private (class CapturePrivate in website/web/genericapi.py) is missing the method_decorators = [api_auth_check] authorization guard that protects all sibling admin routes on the same /admin/ capture prefix (rebuild, public, remove, rebuild_all, rebuild_all_cache). The endpoint calls lookyloo.change_visibility() to flip a capture to private visibility and returns a freshly minted secrets.token_urlsafe() seed in the response body. Because capture_seed_valid() is the predicate that governs whether a private capture may be read, and the web before_request hook copies a valid ?seed= into the session, this unguarded endpoint acts as both a seed minter and an authorization oracle: any network client that knows a capture UUID can obtain a valid access credential for a private capture without any account, role, API key, or prior seed. Capture UUIDs are not secret; they appear in shared links, the /json/recent_captures feed, takedown reports, and browser history. The same unauthenticated POST also flips any public capture to private, removing it from the public index and issuing a fresh seed, which constitutes an unauthenticated denial of service against the legitimate owner. The regression was introduced in commit e1864e7e60 (first shipped in v1.41.1), which split the original class into a guarded CapturePublic, an inline-checked CaptureHide, and an unguarded CapturePrivate. The provided patch (635defdd) modifies the seed-generation logic within CapturePrivate.post() but does not add the missing method_decorators = [api_auth_check] class-level authorization guard; full remediation of the missing-authorization vulnerability requires that decorator to be applied consistently with all other /admin/ routes.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Niche web archiving tool lacking identity/access infrastructure role; auth bypass has no DPI nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-138662",
+    "published": "2026-12-07 19:50:09",
+    "cvss": 6.9,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Joomla Extension - joomboost.com - Unauthenticated access to cron URL in JoomHelpdesk extension 1.0.0-6.5.37 - The cron URL did not require a secret key, allowing unauthenticated users to trigger scheduled helpdesk tasks.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Joomla CMS extension explicitly excluded as consumer/hobbyist software with no DPI identity relevance.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-86006",
+    "published": "2026-12-07 20:43:53",
+    "cvss": 6.9,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Apollo is a reliable configuration management system suitable for microservice configuration management scenarios. Prior to 3.0.0, Apollo ConfigService's deprecated v1 /notifications endpoint is not covered by ClientAuthenticationFilter because ConfigServiceAutoConfiguration does not register the filter for that path. When an application has an AccessKey enabled in FILTER mode and the endpoint is reachable, an unauthenticated caller can invoke NotificationController.pollNotification to learn whether an appId, cluster and namespace are watchable and observe notification changes as releases occur. Configuration values are not disclosed by this issue. This issue is fixed in version 3.0.0.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Microservice configuration management system, not identity/access infrastructure; missing auth lacks DPI nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-145864",
+    "published": "2026-12-07 05:15:17",
+    "cvss": 6.5,
+    "epss": 0.00547,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A weakness has been identified in eosphoros-ai db-gpt up to 0.8.3. The impacted element is the function space_delete of the file packages/dbgpt-app/src/dbgpt_app/knowledge/api.py of the component Knowledge Module. Executing a manipulation of the argument Name can lead to missing authentication. The attack can be executed remotely. The exploit has been made available to the public and could be used for attacks.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "AI/LLM tooling platform explicitly excluded from DPI identity scope; missing authentication lacks sector nexus.",
+      "fail_open": false
+    }
+  }
+]
