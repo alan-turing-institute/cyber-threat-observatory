@@ -1,0 +1,242 @@
+[
+  {
+    "id": "CVE-2026-8322",
+    "published": "2026-12-08 05:32:40",
+    "cvss": 7.5,
+    "epss": 0.0048,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "The wpDataTables – WordPress Data Table, Dynamic Tables & Table Charts (Premium) plugin for WordPress is vulnerable to SQL Injection via the ‘table’ parameter in all versions up to, and including, 7.3.6 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query.  This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "WordPress plugin SQL injection explicitly excluded as consumer/hobbyist software with no DPI identity or access nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-129244",
+    "published": "2026-12-08 21:17:08",
+    "cvss": 6.9,
+    "epss": null,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "GeoServer is an open source server that allows users to share and edit geospatial data. Prior to versions 2.27.7, 2.28.6, and 3.0.2, a WFS stored query id longer than the file-system name limit was mapped to a file name under the GeoServer data directory and failed with a file-system error. The WFS exception report returned that error message to an unauthenticated requester, disclosing the absolute data-directory path. The path is not directly harmful by itself, but it can support other attacks that need absolute file references into the data directory. This issue is fixed in versions 2.27.7, 2.28.6, and 3.0.2.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Path disclosure info-leak in GeoServer with no authentication or access-control impact, explicitly excluded by overlay rules.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-129608",
+    "published": "2026-12-08 06:43:33",
+    "cvss": 9.8,
+    "epss": 0.00586,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Missing Authentication Vulnerability in JP1/IT Desktop Management 2.\n\nThis issue affects JP1/IT Desktop Management 2 - Manager: from 10-50 before 13-50-07; JP1/IT Desktop Management 2 - Operations Director: from 11-01 before 13-50-07; Job Management Partner 1/IT Desktop Management 2 - Manager: from 10-50 through 10-50-11; JP1/IT Desktop Management - Manager: from 10-00 through 10-10-16; Job Management Partner 1/IT Desktop Management - Manager: from 10-01 through 10-10-16.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Boilerplate description for missing authentication in enterprise IT management software with no exploitable detail or identity nexus evidence.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-129564",
+    "published": "2026-12-08 04:56:38",
+    "cvss": 9.8,
+    "epss": 0.00574,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Missing Authentication Vulnerability in JP1/IT Desktop Management 2.\n\n\nThis issue affects JP1/IT Desktop Management 2 - Manager: from 12-10 before 13-50-07; JP1/IT Desktop Management 2 - Operations Director: from 12-10 before 13-50-07.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Boilerplate description for missing authentication in enterprise IT management software with no exploitable detail or identity nexus evidence.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-133539",
+    "published": "2026-12-07 12:35:36",
+    "cvss": 9.8,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Mogh Tech’s Komodo Periphery v1.19.5 does not require authentication on its HTTP JSON-RPC endpoint when no passkeys are configured, which is the shipped default (CWE-306). An unauthenticated remote attacker can run arbitrary commands as root inside Periphery, or open an interactive root terminal there. Where the Docker socket is mounted, the attacker may also be able to take control of the Docker host. This affects only end-of-life v1 releases. The endpoint was removed in Periphery v2.0.0. This record does not cover a separate authentication issue in v2 releases.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Missing authentication in niche Docker management utility with no identity or access-control infrastructure role, explicitly excluded by overlay.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-118158",
+    "published": "2026-12-08 17:53:04",
+    "cvss": 9.8,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Use after free in Microsoft Exchange Server allows an unauthorized attacker to execute code over a network.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Memory corruption (use-after-free) RCE in Exchange Server with no explicit authentication or identity/access-control nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-132575",
+    "published": "2026-12-08 17:59:22",
+    "cvss": 9.8,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Use after free in Microsoft Exchange Server allows an unauthorized attacker to execute code over a network.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Memory corruption (use-after-free) RCE in Exchange Server with no explicit authentication or identity/access-control nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-137830",
+    "published": "2026-12-08 11:16:32",
+    "cvss": 9.8,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "HEOS (AIOS-6) firmware before 3.139.175 exposes a firmware update interface that does not require authentication. An unauthenticated attacker with network access to the device can upload a firmware package without any password, PIN, pairing step or other credential.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Consumer IoT/media device (HEOS audio system) with missing auth on firmware update, excluded by consumer software rule.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-145693",
+    "published": "2026-12-07 18:51:33",
+    "cvss": 9.3,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Cross-site scripting in Exchange Server with no authentication or identity/access-control nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-136463",
+    "published": "2026-12-08 21:25:06",
+    "cvss": 9.3,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "HP has identified potential security vulnerabilities in the HP advance software that may enable elevation of privilege, denial of service, information disclosure and/or remote code execution, under certain conditions, impacting the HP Advance server hosting the software.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Boilerplate description for HP Advance software with no explicit authentication or identity/access-control nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-136470",
+    "published": "2026-12-08 21:50:19",
+    "cvss": 9.3,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "HP has identified potential security vulnerabilities in the HP advance software that may enable elevation of privilege, denial of service, information disclosure and/or remote code execution, under certain conditions, impacting the HP Advance server hosting the software.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Generic HP enterprise software vulnerability with no identity/access nexus or DPI sector relevance; high CVSS does not confer relevance.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-136468",
+    "published": "2026-12-08 21:44:09",
+    "cvss": 9.3,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "HP has identified potential security vulnerabilities in the HP advance software that may enable elevation of privilege, denial of service, information disclosure and/or remote code execution, under certain conditions, impacting the HP Advance server hosting the software.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Generic HP enterprise software vulnerability with no identity/access nexus or DPI sector relevance; high CVSS does not confer relevance.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-136469",
+    "published": "2026-12-08 21:47:21",
+    "cvss": 9.3,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "HP has identified potential security vulnerabilities in the HP advance software that may enable elevation of privilege, denial of service, information disclosure and/or remote code execution, under certain conditions, impacting the HP Advance server hosting the software.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Generic HP enterprise software vulnerability with no identity/access nexus or DPI sector relevance; high CVSS does not confer relevance.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-136465",
+    "published": "2026-12-08 21:37:23",
+    "cvss": 9.3,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "HP has identified potential security vulnerabilities in the HP advance software that may enable elevation of privilege, denial of service, information disclosure and/or remote code execution, under certain conditions, impacting the HP Advance server hosting the software.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Generic HP enterprise software vulnerability with no identity/access nexus or DPI sector relevance; high CVSS does not confer relevance.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-136467",
+    "published": "2026-12-08 21:41:51",
+    "cvss": 9.3,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "HP has identified potential security vulnerabilities in the HP advance software that may enable elevation of privilege, denial of service, information disclosure and/or remote code execution, under certain conditions, impacting the HP Advance server hosting the software.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Generic HP enterprise software vulnerability with no identity/access nexus or DPI sector relevance; high CVSS does not confer relevance.",
+      "fail_open": false
+    }
+  }
+]
