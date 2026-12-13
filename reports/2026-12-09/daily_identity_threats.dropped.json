@@ -1,0 +1,194 @@
+[
+  {
+    "id": "CVE-2026-100284",
+    "published": "2026-12-10 17:05:06",
+    "cvss": 9.8,
+    "epss": 0.05029,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "Multiple OS command injection vulnerabilities in the SNMP management CGI (/cgi-bin/snmp_mgr.cgi) of Western Digital My Cloud OS 3 firmware allow a remote, unauthenticated attacker to execute arbitrary commands with root privileges through crafted HTTP requests to the uid parameter of the cgi_SNMPv3_delete_one_record and cgi_get_SNMPv3_one_record commands, the ip parameter of the cgi_set_SNMP_v2 command, and the data parameter of the cgi_SNMPv3_modify_one_record and cgi_set_SNMPv3_one_record commands. My Cloud OS 3 is no longer supported.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Consumer NAS firmware vulnerability with OS command injection, explicitly excluded as consumer/IoT software with no DPI identity nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-147577",
+    "published": "2026-12-09 21:57:49",
+    "cvss": 9.8,
+    "epss": 0.04002,
+    "wild": true,
+    "identity_nexus": true,
+    "description": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, FortiAnalyzer Cloud 8.0.1 through 8.0.2, FortiAnalyzer Cloud 7.6.8, FortiManager 8.0.1 through 8.0.2, FortiManager 7.6.8, FortiManager Cloud 8.0.1 through 8.0.2, FortiManager Cloud 7.6.8 may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.45,
+      "primary_pir": "none",
+      "reason": "Improper authentication in Fortinet security management platforms, but software lacks identity/access infrastructure role and DPI sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-116625",
+    "published": "2026-12-10 06:41:17",
+    "cvss": 9.8,
+    "epss": 0.01832,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "The LocateAndFilter plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 1.7.1 via the 'locate-anything-marker-symbol' parameter. This is due to missing authentication and nonce validation on both the directly accessible preview partial and the nopriv getMarkers AJAX handler, combined with unsanitized marker input written to a cache file that is subsequently executed via include. This makes it possible for unauthenticated attackers to execute code on the server. This is exploitable in two unauthenticated POST requests with no cookie or nonce required, as the only guards on both the preview partial and the getMarkers AJAX handler were commented out before release.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "WordPress plugin vulnerability with missing authentication, explicitly excluded as consumer/hobbyist software with no DPI identity nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-100285",
+    "published": "2026-12-10 17:06:42",
+    "cvss": 8.6,
+    "epss": 0.05613,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "Multiple OS command injection vulnerabilities in the USB backup page (/web/backups/usb_backup.php) of the Western Digital My Cloud OS 3 web interface allow a remote attacker with administrator access to execute arbitrary commands with root privileges through crafted HTTP POST requests to the taskname parameter of the create, modify, del, stop_jobs, go_jobs and go_restore actions, the category, backup_type and auto_start parameters of the create and modify actions, the old_taskname parameter of the modify action, and the restore_source parameter of the go_restore action. Where a separate authentication bypass is present, an unauthenticated attacker can exploit these vulnerabilities. My Cloud OS 3 is no longer supported.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Consumer NAS firmware vulnerability requiring administrator access, explicitly excluded as consumer/IoT software with no DPI identity nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-144435",
+    "published": "2026-12-09 15:39:25",
+    "cvss": 8.5,
+    "epss": 0.0249,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "Description:\nAn authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface may be able to send HTTP requests to services on the local network.\n\nImportant: We have learned that this vulnerability has been exploited.\n\nImpact: \nThis vulnerability may allow an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface to access HTTP services on the local network.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "SSRF in an AI guardrails web interface requiring high-level administrative access, lacking any identity, authentication, or DPI sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-105519",
+    "published": "2026-12-10 19:17:29",
+    "cvss": 8.1,
+    "epss": 0.09476,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Web server path equivalence/RCE vulnerability with no identity or access-control nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-8322",
+    "published": "2026-12-08 05:32:40",
+    "cvss": 7.5,
+    "epss": 0.0048,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "The wpDataTables – WordPress Data Table, Dynamic Tables & Table Charts (Premium) plugin for WordPress is vulnerable to SQL Injection via the ‘table’ parameter in all versions up to, and including, 7.3.6 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query.  This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "WordPress plugin SQL injection, explicitly excluded as consumer software with no DPI identity nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-129244",
+    "published": "2026-12-08 21:17:08",
+    "cvss": 6.9,
+    "epss": null,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "GeoServer is an open source server that allows users to share and edit geospatial data. Prior to versions 2.27.7, 2.28.6, and 3.0.2, a WFS stored query id longer than the file-system name limit was mapped to a file name under the GeoServer data directory and failed with a file-system error. The WFS exception report returned that error message to an unauthenticated requester, disclosing the absolute data-directory path. The path is not directly harmful by itself, but it can support other attacks that need absolute file references into the data directory. This issue is fixed in versions 2.27.7, 2.28.6, and 3.0.2.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Information disclosure in geospatial server with no authentication or access-control impact.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-125866",
+    "published": "2026-12-09 06:00:14",
+    "cvss": 0.0,
+    "epss": 0.00568,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "The Ultimate Member  WordPress plugin before 2.14.3 does not escape the submitted value of a Rating field before outputting it in an attribute when a registration form is redisplayed after a validation error, which could allow unauthenticated attackers to perform Reflected Cross-Site Scripting attacks against logged-out visitors.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "WordPress plugin reflected XSS, explicitly excluded as consumer software with no DPI identity nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-94302",
+    "published": "2026-12-10 09:31:50",
+    "cvss": 9.8,
+    "epss": 0.00887,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "The device processes HTTP query parameters that write configuration variables before performing authentication and request routing. Unauthenticated clients can also write configuration through Modbus/TCP and RTU-over-TCP. An unauthenticated remote attacker can alter device and network settings, initiate firmware updates or trigger a device reset.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Industrial/SCADA device (Modbus/TCP) with authentication bypass, excluded by base DPI sector rules.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-129608",
+    "published": "2026-12-08 06:43:33",
+    "cvss": 9.8,
+    "epss": 0.00586,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Missing Authentication Vulnerability in JP1/IT Desktop Management 2.\n\nThis issue affects JP1/IT Desktop Management 2 - Manager: from 10-50 before 13-50-07; JP1/IT Desktop Management 2 - Operations Director: from 11-01 before 13-50-07; Job Management Partner 1/IT Desktop Management 2 - Manager: from 10-50 through 10-50-11; JP1/IT Desktop Management - Manager: from 10-00 through 10-10-16; Job Management Partner 1/IT Desktop Management - Manager: from 10-01 through 10-10-16.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Missing authentication in enterprise IT management software (JP1), not identity/access infrastructure; excluded by overlay.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-129564",
+    "published": "2026-12-08 04:56:38",
+    "cvss": 9.8,
+    "epss": 0.00574,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Missing Authentication Vulnerability in JP1/IT Desktop Management 2.\n\n\nThis issue affects JP1/IT Desktop Management 2 - Manager: from 12-10 before 13-50-07; JP1/IT Desktop Management 2 - Operations Director: from 12-10 before 13-50-07.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Missing authentication in enterprise IT management software (JP1), not identity/access infrastructure; excluded by overlay.",
+      "fail_open": false
+    }
+  }
+]
