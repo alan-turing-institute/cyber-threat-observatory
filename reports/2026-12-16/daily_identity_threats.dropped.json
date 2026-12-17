@@ -1,0 +1,322 @@
+[
+  {
+    "id": "CVE-2026-133427",
+    "published": "2026-12-16 08:29:57",
+    "cvss": 9.8,
+    "epss": 0.00997,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "The WP Steam Auth plugin for WordPress is vulnerable to Authentication Bypass in all versions up to, and including, 0.6.4. This is due to the plugin's OpenID login callback trusting any OpenID provider named in the request's 'openid.claimed_id' parameter, and not stopping when the returned identity is not a Steam identity: the Steam ID is then empty, the user lookup drops its value filter, and the first user who has linked a Steam account is logged in. This makes it possible for unauthenticated attackers to log in as that user, which is an administrator when an administrator has linked their Steam account. The vulnerability can only be exploited if at least one user has linked a Steam account; the attacker cannot choose which account is taken over.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "WordPress plugin explicitly excluded by overlay and base Digital Identity exclusion rules.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-151293",
+    "published": "2026-12-16 20:59:52",
+    "cvss": 8.7,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Exposure of Sensitive Information to an Unauthorized Actor vulnerability in Wikimedia Foundation MediaWiki - OAuth Extension. This vulnerability is associated with program files src/Backend/MWOAuthException.php, src/Backend/MWOAuthServer.php, src/Frontend/SpecialPages/SpecialMWOAuth.php, src/Frontend/SpecialPages/SpecialOAuth.php, src/SessionProvider.php. This issue affects MediaWiki - OAuth Extension: 1.43, 1.45, 1.46, 1.47.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.3,
+      "primary_pir": "none",
+      "reason": "Information exposure in MediaWiki OAuth extension lacks explicit authentication bypass or access-control impact, triggering the info-leak exclusion.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-139946",
+    "published": "2026-12-16 16:51:21",
+    "cvss": 8.5,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A missing authentication vulnerability in WatchGuard Agent's encryption shared memory channel allows a local, unprivileged attacker to inject data that is consumed by the SYSTEM-level agent service. The shared memory channel lacks access restrictions and performs no verification of the writer's identity, allowing an unprivileged local process to craft and submit data that the privileged service treats as trusted.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.25,
+      "primary_pir": "none",
+      "reason": "Local IPC missing authentication in endpoint agent lacks network identity/access or DPI infrastructure nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-139962",
+    "published": "2026-12-16 16:51:44",
+    "cvss": 8.5,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A missing authentication vulnerability in WatchGuard Agent's drive encryption enrollment communication channel allows a local, unprivileged or low-integrity-level attacker to forge an encryption response and cause the SYSTEM-level agent service to apply an attacker-chosen BitLocker key protector, without requiring any user interaction.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.25,
+      "primary_pir": "none",
+      "reason": "Local missing authentication in endpoint encryption agent lacks identity/access or DPI infrastructure nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-151291",
+    "published": "2026-12-16 20:59:48",
+    "cvss": 8.5,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "URL Redirection to Untrusted Site ('Open Redirect') vulnerability in Wikimedia Foundation MediaWiki, MediaWiki - CampaignEvents Extension, MediaWiki - CentralAuth Extension, MediaWiki - CheckUser Extension, MediaWiki - EventBus Extension, MediaWiki - GlobalUserPage Extension, MediaWiki - OAuth Extension, MediaWiki - ReadingLists Extension, MediaWiki - SiteMatrix Extension. This vulnerability is associated with program files includes/Config/SiteConfiguration.php, includes/SpecialSiteMatrix.php, includes/config/SiteConfiguration.php. This issue affects MediaWiki, MediaWiki - CampaignEvents Extension, MediaWiki - CentralAuth Extension, MediaWiki - CheckUser Extension, MediaWiki - EventBus Extension, MediaWiki - GlobalUserPage Extension, MediaWiki - OAuth Extension, MediaWiki - ReadingLists Extension, MediaWiki - SiteMatrix Extension: 1.43, 1.45, 1.46, 1.47.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Open redirect in MediaWiki lacks authentication or access-control impact, falling outside identity/access scope.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-89226",
+    "published": "2026-12-16 09:22:24",
+    "cvss": 8.5,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "vivo Quick Apps contain an improper authentication vulnerability, allowing malicious applications to perform unauthorized, malicious actions.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Consumer mobile app ecosystem (vivo Quick Apps) with improper authentication, excluded by consumer software rule.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-152980",
+    "published": "2026-12-16 00:07:40",
+    "cvss": 8.3,
+    "epss": 0.00398,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Internxt drive-server-wip before commit cdc7271 contains an improper authentication vulnerability in UserController.createUser that allows unauthenticated attackers to claim pre-created users without email verification. Attackers can sign up with an unregistered invitee's email to receive their pending sharing and workspace invitations, with encryption keys re-encrypted to the attacker's public key.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.35,
+      "primary_pir": "none",
+      "reason": "Commercial cloud storage service (Internxt) with account creation flaw, lacks DPI identity infrastructure or public-sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-151723",
+    "published": "2026-12-16 08:54:51",
+    "cvss": 8.2,
+    "epss": 0.00834,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "HttpBrowser follows redirects itself, and sends each hop as a new request through its HTTP client. Before a redirect to another origin, it removes the Authorization and Cookie headers of the previous request. But the client then added its own default options again. These include the auth_basic, auth_bearer and auth_ntlm credentials, and the Authorization and Cookie headers it was created with. The client alone drops them when it follows the same redirect. NoPrivateNetworkHttpClient didn't help, since HttpBrowser asks it not to follow redirects.\n\nThese credentials were then sent to any origin that a visited site redirected to, for example through an open redirect on that site. A <meta http-equiv=\"refresh\"> had the same effect when followMetaRefresh() is enabled.\n\nApplications are affected when they browse sites with HttpBrowser and a client created with default credentials. A client scoped with ScopingHttpClient::forBaseUri() isn't affected.\n\nOn a redirect to another origin than the one of the main request, HttpBrowser now tells the client to skip its default credentials. The client needs symfony/http-client 5.4.57, 6.4.51, 7.4.24, 8.1.12 or higher to read this option.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.3,
+      "primary_pir": "none",
+      "reason": "Generic Java HTTP client library credential leakage on redirects, lacks specific DPI identity or public-sector infrastructure nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-151740",
+    "published": "2026-12-16 08:55:08",
+    "cvss": 8.2,
+    "epss": 0.00619,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "GuzzleHttpHandler, added in Symfony 8.1, sends Guzzle requests through a Symfony HTTP client. It maps Guzzle's allow_redirects option to max_redirects, so the Symfony client follows the first redirects itself, 5 by default. It removes the credentials when a redirect leaves the origin of the request. When the chain is longer, the client returns the next redirect to Guzzle. Guzzle's RedirectMiddleware, which HandlerStack::create() adds, then sends it through the handler as a new request. The client added its default auth_basic, auth_bearer or Authorization header again, on whatever origin the chain had reached.\n\nThese credentials were then sent to any origin that a response redirected to, for example through an open redirect on a server the application calls. Once one redirect reaches the host of the attacker, this host only has to redirect a few more times to itself.\n\nThe handler now tracks the origin of the first request of each chain of redirects. Requests that Guzzle sends to another origin get neither the default credentials of the client nor Guzzle's auth option, which Guzzle 7 keeps on redirects.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.3,
+      "primary_pir": "none",
+      "reason": "PHP web framework (Symfony) HTTP client credential leakage on redirects, generic library flaw without DPI identity nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-104654",
+    "published": "2026-12-16 15:21:21",
+    "cvss": 8.2,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "In Eclipse Grizzly AHC (Async HTTP Client, org.glassfish.grizzly:grizzly-http-client) versions before 5.0.1, when redirect following is enabled and a server redirects a request to a different origin (scheme, host, or port), the Grizzly provider sends the original request's Authorization and Proxy-Authorization headers, its cookies, and its authentication realm to the redirect target. A server that redirects to an attacker-controlled host, for example through an open redirect, can thus expose the client's credentials, such as bearer tokens, Basic credentials, or session cookies, to an untrusted third party.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.3,
+      "primary_pir": "none",
+      "reason": "Java networking framework (Eclipse Grizzly) credential leakage on redirects, generic library flaw without DPI identity nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-154433",
+    "published": "2026-12-16 18:25:34",
+    "cvss": 7.7,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "YT Zero before 2026.12.9 contains an authentication bypass vulnerability in oidcCallback that allows identity provider users to sign into other profiles by matching only a configurable claim value. Attackers can set an unverified email or preferred_username on their own identity provider account to log in as the mapped profile, including the owner profile with full owner rights.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.45,
+      "primary_pir": "none",
+      "reason": "Commercial video surveillance software (YT Zero) with OIDC callback bypass, lacks DPI identity infrastructure or public-sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-67136",
+    "published": "2026-12-16 11:03:52",
+    "cvss": 7.5,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "HCL BigFix Remote Control Server (versions 10.1.0.0630 and lower) is affected by a Missing Authentication vulnerability in its Download Agents functionality, which could allow an unauthenticated attacker to access the download endpoint without credentials, enabling the unauthorized download of application components.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.3,
+      "primary_pir": "none",
+      "reason": "Enterprise endpoint management software (HCL BigFix) with missing authentication on a file download endpoint, lacks DPI identity or access-control nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-135192",
+    "published": "2026-12-16 11:07:20",
+    "cvss": 7.4,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Session fixation in Apache Wicket.\n\norg.apache.wicket.authroles.authentication.AuthenticatedWebSession, the authentication base class of Wicket's role-based security module, provides a protected signIn(boolean) method for signing a session in without passing credentials to authenticate(String, String). Its documentation presents it as the means by which an application that implements its own persistent (\"remember me\") login signs the session in. The method only sets the session's signed-in flag. Unlike AuthenticatedWebSession#signIn(String, String), which renews the container session id on every successful authentication, it does not call org.apache.wicket.Session#changeSessionId(), so a session signed in this way keeps the id it had before it was signed in.\n\nAn application is affected where it signs sessions in through signIn(true), for example after validating a persistent login token or the result of an external single sign-on authentication, without renewing the session id in its own code. Reaching the defect also requires an attacker to place a session id of their choosing in the victim's browser. JSESSIONID is set by the servlet container rather than by Wicket, so that needs a position Wicket does not grant, such as control of a host under the same registrable domain or a container configured to carry the session id in the URL. The planted id must belong to a live session, which the attacker can obtain without an account; it does not have to be signed in. Applications that authenticate only through signIn(String, String), which includes UsernamePasswordPanel, are not affected.\n\nThis issue affects Apache Wicket: from 10.0.0 through 10.12.0, and 11.0.0. Older, unsupported releases from 1.4.6 onwards are also affected. Users are recommended to upgrade to version 10.13.0 or 11.1.0, which fix the issue.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.45,
+      "primary_pir": "none",
+      "reason": "Java web framework (Apache Wicket) session fixation in authentication module, generic framework flaw without specific DPI identity infrastructure nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-153338",
+    "published": "2026-12-16 08:00:23",
+    "cvss": 7.3,
+    "epss": 0.00569,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A security flaw has been discovered in TommyLemon APIAuto up to a61946f6e1121565261c9536fe1c9914b438a225. Affected by this issue is some unknown functionality of the file js/server.js of the component Headless Regression-Test HTTP API. Performing a manipulation results in missing authentication. The attack is possible to be carried out remotely.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Boilerplate description with unknown functionality and missing authentication in a headless testing tool, lacks exploitable detail and DPI nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-153344",
+    "published": "2026-12-16 09:30:21",
+    "cvss": 7.3,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A vulnerability was found in code-projects Hospital Management System 1.0. The impacted element is an unknown function of the file login.php of the component Login Handler. Performing a manipulation results in improper authentication. The attack may be initiated remotely. The exploit has been made public and could be used.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Educational demo hospital management project with boilerplate improper authentication description, lacks real clinical or DPI infrastructure nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-139960",
+    "published": "2026-12-16 16:51:29",
+    "cvss": 7.2,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A logic flaw in WatchGuard Agent's drive encryption response handling allows a local, unprivileged attacker to escalate privileges to SYSTEM by injecting a forged encryption response during an active encryption enrollment, causing the agent to add an attacker-chosen BitLocker protector or record a forged user consent.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Local privilege escalation in endpoint encryption agent lacks identity/access infrastructure nexus or DPI sector alignment.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-151260",
+    "published": "2026-12-16 20:58:57",
+    "cvss": 6.9,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Improper Authorization vulnerability in Wikimedia Foundation MediaWiki - AntiSpoof Extension, MediaWiki - CentralAuth Extension. This vulnerability is associated with program files extension.json, i18n/en.json, i18n/qqq.json, includes/AntiSpoofPreAuthenticationProvider.php, includes/User/CentralAuthAntiSpoofManager.php. This issue affects MediaWiki - AntiSpoof Extension, MediaWiki - CentralAuth Extension: 1.43, 1.45, 1.46, 1.47.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.3,
+      "primary_pir": "none",
+      "reason": "Authorization flaw in MediaWiki wiki platform extensions lacks public-sector identity infrastructure or DPI sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-151257",
+    "published": "2026-12-16 20:58:51",
+    "cvss": 6.9,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Exposure of Sensitive Information to an Unauthorized Actor vulnerability in Wikimedia Foundation MediaWiki - CentralAuth Extension. This vulnerability is associated with program files extension.json, includes/Hooks/Handlers/BlockHookHandler.php. This issue affects MediaWiki - CentralAuth Extension: 1.43, 1.45, 1.46, 1.47.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.25,
+      "primary_pir": "none",
+      "reason": "Information exposure in MediaWiki wiki platform extension lacks DPI identity or sector relevance.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-149631",
+    "published": "2026-12-16 08:54:30",
+    "cvss": 6.3,
+    "epss": 0.0064,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "For GET, HEAD and OPTIONS requests without a body, CachingHttpClient sends the request through HttpCache and HttpClientKernel. To do so, it creates a Request object from the URL. When the URL contains user info, like https://user:pass@api.example.com/, HttpFoundation puts the credentials in PHP_AUTH_USER and PHP_AUTH_PW. HttpClientKernel then sends every header of this Request, including php-auth-user and php-auth-pw, with the password in clear text.\n\nOn a redirect to another origin, the HTTP clients remove the Authorization and Cookie headers, but not these two. So the user name and the password are sent to any origin that the server redirects to. For example, an open redirect on the server that the application calls is enough. Credentials in the base_uri option are affected the same way.\n\nApplications are affected when they create a CachingHttpClient with a StoreInterface themselves and put credentials in URLs. FrameworkBundle doesn't create such a CachingHttpClient. Since Symfony 8.0, CachingHttpClient doesn't use HttpCache anymore.\n\nThe HTTP clients now send the user info of a URL as an Authorization: Basic header. They remove it from the URL before CachingHttpClient creates the Request. Like the other credentials, this header follows redirects only to the same origin.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.35,
+      "primary_pir": "none",
+      "reason": "Credential leakage in general-purpose PHP HTTP client library lacks DPI identity infrastructure or sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-151296",
+    "published": "2026-12-16 20:59:56",
+    "cvss": 6.3,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Vulnerability in Wikimedia Foundation MediaWiki. This issue affects MediaWiki: from 1.43.0 before 1.43.14, from 1.45.0 before 1.45.9, from 1.46.0 before 1.46.5, from 1.47.0 before 1.47.1.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Boilerplate description with no mechanism or sector detail prevents DPI relevance assessment.",
+      "fail_open": false
+    }
+  }
+]
