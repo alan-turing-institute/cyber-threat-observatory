@@ -1,0 +1,354 @@
+[
+  {
+    "id": "CVE-2026-13403",
+    "published": "2026-12-14 19:30:02",
+    "cvss": 10.0,
+    "epss": 0.00679,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "An unauthenticated user executes arbitrary commands on the Trellix HX Console 10.0.5, it exposes a PDF generation endpoint and that can be accessed without authentication by supplying an arbitrary code query parameter which causes the server side request forgery.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Enterprise EDR management console with unauthenticated RCE/SSRF, lacks identity/access infrastructure nexus required by overlay.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-120523",
+    "published": "2026-12-15 06:44:56",
+    "cvss": 9.8,
+    "epss": 0.00953,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "The UserPro - Community and User Profile WordPress Plugin plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 5.1.17 via the `form_role` parameter of the `wp_ajax_nopriv_userpro_fbconnect` AJAX action. This is due to missing allow-list validation of the attacker-supplied `form_role` value in the `default_role()` function, where the only restriction is a single case-sensitive exact-match deny of the literal string `administrator`, allowing all other values — including capability-shaped strings — to be forwarded verbatim to `WP_User::set_role()`. This makes it possible for unauthenticated attackers to register a new WordPress account granted an arbitrary capability such as `create_users`, then leverage that capability via the WordPress REST API to create a full administrator account. The Facebook Connect fresh-user registration branch passes the raw `$_POST` array directly to `new_user()` without invoking the configured allow-list check, and the publicly emitted `user_pro_nonce` nonce provides no meaningful authentication barrier, making this exploitable by any attacker in possession of a valid Facebook Graph access token.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "WordPress plugin privilege escalation, explicitly excluded as consumer/hobbyist software per overlay hard excludes.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-107105",
+    "published": "2026-12-14 19:31:07",
+    "cvss": 9.2,
+    "epss": 0.00702,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "An unauthenticated remote attacker with access to an HX Console 10.0.5, may send specially-crafted data to the HX console which bypasses all authorization controls across the application. This bypass enables uploading arbitrary files to the security content update directory with no restrictions.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Enterprise security console authorization bypass, lacks identity/access infrastructure nexus required by overlay.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-107101",
+    "published": "2026-12-14 19:34:50",
+    "cvss": 9.2,
+    "epss": 0.00699,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "An authentication bypass via host header injection vulnerability, exists in HX version 10.0.5. It leads to the attacker gaining the protected information.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Enterprise security console host header auth bypass, lacks identity/access infrastructure nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-152158",
+    "published": "2026-12-15 14:00:22",
+    "cvss": 10.0,
+    "epss": 0.01244,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A vulnerability was detected in Netis NC63 3.0.0.3327. Affected is the function FUN_0040e460 of the file /bin/netis.cgi. The manipulation results in missing authentication. It is possible to launch the attack remotely. The exploit is now public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Consumer home router missing authentication, explicitly excluded per overlay hard excludes.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-151623",
+    "published": "2026-12-15 10:30:21",
+    "cvss": 10.0,
+    "epss": 0.01052,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A vulnerability was detected in Linksys E2500 2.0.00.001. The affected element is an unknown function of the component httpd. Performing a manipulation of the argument http_passwd results in missing authentication. Remote exploitation of the attack is possible. The exploit is now public and may be used.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Consumer home router missing authentication, explicitly excluded per overlay hard excludes.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-151622",
+    "published": "2026-12-15 10:15:14",
+    "cvss": 10.0,
+    "epss": 0.01052,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A security vulnerability has been detected in Linksys WRT54GL 4.30.18. Impacted is an unknown function of the component httpd. Such manipulation leads to missing authentication. The attack may be launched remotely. The exploit has been disclosed publicly and may be used.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Consumer home router missing authentication, explicitly excluded per overlay hard excludes.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-151621",
+    "published": "2026-12-15 10:00:20",
+    "cvss": 10.0,
+    "epss": 0.00997,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A weakness has been identified in Belkin F7D4301 1.00.30. This issue affects some unknown processing of the component HTTP Web Management Server. This manipulation causes missing authentication. The attack may be initiated remotely. The exploit has been made available to the public and could be used for attacks.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Consumer home router missing authentication, explicitly excluded per overlay hard excludes.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-149353",
+    "published": "2026-12-15 09:49:19",
+    "cvss": 10.0,
+    "epss": 0.00671,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "The alternative login for the factory reset accepts a\nfixed response outside the reset window. An unauthenticated attacker who reaches the management port deletes all management accounts, after which a default SUPER_ADMIN account applies that is identical on every device.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Generic device factory reset/login bypass with default admin credentials, lacks identity/access infrastructure nexus and DPI sector cues.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-115487",
+    "published": "2026-12-14 15:29:42",
+    "cvss": 9.5,
+    "epss": 0.00703,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Missing authentication for critical function in Google MCP Toolbox (genai-toolbox) versions 0.26.0 through 1.14.0 allows unauthenticated remote attackers to execute privileged tools and modify downstream Google Cloud resources via tool-level Authorized() method overrides when UseClientOAuth is disabled.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Developer AI/LLM tooling (MCP Toolbox), excluded under base LLM/tooling exclusion with no identity infrastructure nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-138659",
+    "published": "2026-12-15 12:07:42",
+    "cvss": 9.3,
+    "epss": 0.00965,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "The web interface (ipstweb) in Zenitel VSFT before 9.6.3.2 does not require authentication for the user-management forms, which allows remote attackers to read local user accounts, create administrative accounts, and remove access limits from protected URLs via direct requests to the user-management form endpoints.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Enterprise video surveillance/IoT hardware web interface, excluded as non-DPI consumer/IoT software.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-75788",
+    "published": "2026-12-15 09:04:28",
+    "cvss": 9.3,
+    "epss": 0.00686,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A hardcoded shared secret and missing authentication checks in the chat API allow unauthenticated access to chat data and operations. Affects Pandora ITSM 5.0.109-260603.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.3,
+      "primary_pir": "none",
+      "reason": "Enterprise ITSM platform chat API, not core identity/access infrastructure; lacks DPI sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-107109",
+    "published": "2026-12-15 09:15:35",
+    "cvss": 9.3,
+    "epss": 0.00602,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Request-controlled authentication exceptions in the AJAX dispatcher allow unauthenticated access to protected application functions. Affects Pandora ITSM 5.0.109-260603.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.3,
+      "primary_pir": "none",
+      "reason": "Enterprise ITSM platform AJAX dispatcher, not identity/access infrastructure; lacks DPI sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-151064",
+    "published": "2026-12-13 15:12:54",
+    "cvss": 9.1,
+    "epss": 0.00845,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Question2Answer through 1.8.8 contains a weak password recovery vulnerability that allows unauthenticated attackers to take over accounts by reusing the emailcode embedded in mailing unsubscribe links. Attackers holding a forwarded or intercepted unsubscribe link can submit the uncleared emailcode with the victim's handle to reset.php, setting a new password and logging in as the victim.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Generic web forum software (Question2Answer), excluded as non-DPI consumer/web application.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-133833",
+    "published": "2026-12-14 16:03:04",
+    "cvss": 9.1,
+    "epss": 0.00424,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "In Progress ShareFile Storage Zones Controller v6.0.0 through v6.0.3, insufficient verification of the authenticity of WOPI access tokens allows a remote unauthenticated attacker to forge tokens that the WOPI service accepts, permitting unauthorized reading and modification of resources.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.3,
+      "primary_pir": "none",
+      "reason": "Enterprise file-sharing platform (ShareFile) token forgery, not core identity/access infrastructure.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-151308",
+    "published": "2026-12-14 22:00:24",
+    "cvss": 9.0,
+    "epss": 0.01068,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A security vulnerability has been detected in D-Link DCS-6501LH 3.03.02. The impacted element is the function aoni_product_cmd_handle of the file aoni_ipc of the component Production Test Service. Such manipulation leads to missing authentication. The attack can be executed remotely. A high complexity level is associated with this attack. The exploitability is regarded as difficult. The exploit has been disclosed publicly and may be used.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Consumer IP camera (D-Link), explicitly excluded as consumer IoT hardware.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-151699",
+    "published": "2026-12-15 11:08:53",
+    "cvss": 8.9,
+    "epss": 0.00709,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A vulnerability in N-central that could allow an attacker to remotely execute commands on managed Windows devices when legacy API protections are not enabled.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Enterprise IT management/RMM platform (N-central), not identity/access infrastructure; lacks DPI identity nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-151497",
+    "published": "2026-12-14 14:22:13",
+    "cvss": 8.8,
+    "epss": 0.00547,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "WWBN AVideo before 29.10.0 contains an improper authentication vulnerability in plugin/Live/verifyToken.json.php that accepts any publicly rendered getToken() value without binding users_id or purpose. Unauthenticated attackers can reuse the token from public pages to drive restreamer.json.php into relaying attacker HLS to arbitrary RTMP destinations and send control.json.php commands like drop_publisher to stop live streams.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Web video streaming platform (AVideo), excluded as media/consumer web application.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-125944",
+    "published": "2026-12-14 14:41:38",
+    "cvss": 8.8,
+    "epss": 0.00346,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "In Valkey before 7.2.17, 8.0.x before 8.0.14, 8.1.x before 8.1.13, 9.0.x before 9.0.9, 9.1.x before 9.1.5 and 9.2.x before 9.2.2, Sentinel trusts the configuration epoch carried in hello messages on the __sentinel__:hello channel. A user on a monitored primary or replica whose ACL allows only PUBLISH to that channel can publish a hello message with a higher epoch and an attacker-chosen primary address. Every Sentinel watching the instance then switches to that address, persists the change, and sends the configured primary password (auth-pass) to it in plaintext.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.35,
+      "primary_pir": "none",
+      "reason": "Database high-availability component (Valkey Sentinel) credential leak lacks identity/access infrastructure or DPI sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-135412",
+    "published": "2026-12-14 13:59:45",
+    "cvss": 8.7,
+    "epss": 0.00462,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Inefficient algorithmic complexity in the certificate verification error path in OpenVPN version 2.6.0 through 2.6.23 and 2.7_alpha1 through 2.7.9 built against Mbed TLS v3.x allows remote unauthenticated attackers to cause a denial of service via a crafted certificate.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Pure denial-of-service in OpenVPN certificate verification path with no authentication or access-control impact per overlay hard exclude.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-151772",
+    "published": "2026-12-14 18:41:07",
+    "cvss": 8.6,
+    "epss": 0.00507,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "RomM before 5.5.0-beta.2 contains an improper authentication vulnerability in get_current_active_user_from_openid_token() that links unlinked OIDC identities to existing password accounts by matching email. Attackers can set their account email to a provider user's email to inherit that user's role such as administrator, or use a provider identity with a matching email to hijack password accounts.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "OIDC account-linking flaw in RomM, a retro gaming management tool, falls under consumer/hobbyist software exclusion.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-151061",
+    "published": "2026-12-13 15:12:58",
+    "cvss": 8.5,
+    "epss": 0.0048,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "OpenIDEA 0.1.57 before 0.1.58 contains a missing consent vulnerability in the Agent Plugins hub that allows malicious plugin authors to run commands as the user by defining LSP servers. Attackers can publish plugins with .lsp.json, lsp.json, or manifest lspServers definitions that bypass the executable-capability approval prompt and launch attacker-chosen commands when the agent reads or edits mapped files.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Plugin execution bypass in developer IDE tool (OpenIDEA) with no authentication, identity, or DPI sector nexus.",
+      "fail_open": false
+    }
+  }
+]

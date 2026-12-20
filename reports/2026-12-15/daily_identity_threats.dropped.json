@@ -1,0 +1,322 @@
+[
+  {
+    "id": "CVE-2026-13403",
+    "published": "2026-12-14 19:30:02",
+    "cvss": 10.0,
+    "epss": 0.00679,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "An unauthenticated user executes arbitrary commands on the Trellix HX Console 10.0.5, it exposes a PDF generation endpoint and that can be accessed without authentication by supplying an arbitrary code query parameter which causes the server side request forgery.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.25,
+      "primary_pir": "none",
+      "reason": "Enterprise endpoint security console with SSRF/RCE, lacks explicit identity/access or DPI sector nexus per overlay exclusions.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-135648",
+    "published": "2026-12-16 03:29:13",
+    "cvss": 9.8,
+    "epss": 0.01292,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "The User Frontend – Membership, User Registration, User Profile, User Directory & Content Restriction with Frontend Post Submission plugin for WordPress is vulnerable to Privilege Escalation via Account Takeover in all versions up to, and including, 4.3.15 This is due to an asymmetry between the protected-shortcode guard in the `submit_post` function — which uses `wpuf_normalize_for_shortcode_check()` to perform a literal `stripos()` search for `[wpuf-registration` — and the save path, which additionally calls `strip_shortcodes()` before persisting content via `wp_insert_post()`; a nested `post_content` payload such as `[wpuf-reg[caption]istration role=\"editor\"]` bypasses the guard's literal match, whereupon `strip_shortcodes()` collapses it into a live `[wpuf-registration role=\"editor\"]` shortcode that is stored and rendered unimpeded because the render-time safety net `wpuf_modify_shortcodes()` is never triggered (the frontend submission path does not write the `_edit_last` post meta it requires), and `is_role_allowed_for_registration()` accepts the Editor role by design since its forbidden-capability list omits `unfiltered_html`, `edit_others_posts`, `publish_pages`, `moderate_comments`, and other editor-level capabilities. This makes it possible for unauthenticated attackers to create a publicly accessible registration form that grants any registrant a full Editor account — with capabilities including `unfiltered_html`, `edit_others_posts`, `delete_others_posts`, `publish_pages`, and `moderate_comments` — by publishing a post that renders the attacker-controlled shortcode and completing the resulting registration. Authentication of Subscriber-level or above is required only when the targeted WPUF form does not have guest posting enabled. Successful exploitation gives the attacker control of a distinct, already-privileged editor account; it does not promote the attacker's original account. Exploitation by unauthenticated attackers requires that a WPUF submission form is configured with post_permission='guest_post' (non-default). On a default installation, where that is not configured, the vulnerability requires attackers with subscriber-level access and above.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "WordPress plugin privilege escalation, explicitly excluded by overlay hard rules for consumer/hobbyist software.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-120523",
+    "published": "2026-12-15 06:44:56",
+    "cvss": 9.8,
+    "epss": 0.00953,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "The UserPro - Community and User Profile WordPress Plugin plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 5.1.17 via the `form_role` parameter of the `wp_ajax_nopriv_userpro_fbconnect` AJAX action. This is due to missing allow-list validation of the attacker-supplied `form_role` value in the `default_role()` function, where the only restriction is a single case-sensitive exact-match deny of the literal string `administrator`, allowing all other values — including capability-shaped strings — to be forwarded verbatim to `WP_User::set_role()`. This makes it possible for unauthenticated attackers to register a new WordPress account granted an arbitrary capability such as `create_users`, then leverage that capability via the WordPress REST API to create a full administrator account. The Facebook Connect fresh-user registration branch passes the raw `$_POST` array directly to `new_user()` without invoking the configured allow-list check, and the publicly emitted `user_pro_nonce` nonce provides no meaningful authentication barrier, making this exploitable by any attacker in possession of a valid Facebook Graph access token.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "WordPress plugin privilege escalation, explicitly excluded by overlay hard rules for consumer/hobbyist software.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-73689",
+    "published": "2026-12-16 14:13:21",
+    "cvss": 9.3,
+    "epss": 0.00869,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "ICTBroadcast before 7.3.01 contains an unauthenticated SQL injection vulnerability in the response.php delivery and inbound webhook that allows remote attackers to read and modify the application database. The webhook requires no authentication and is protected only by an MD5 token computed from request-supplied values, which an attacker can forge. The sid (spool_id) parameter is then concatenated without sanitization into SQL queries against the spool table, and the endpoint's OK or Failed response acts as a boolean oracle. Attackers can extract operator and administrator credentials, gateway and SIP secrets, call records and contact lists.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.3,
+      "primary_pir": "none",
+      "reason": "Broadcast/telephony software SQLi extracting credentials, lacks explicit identity/access infrastructure nexus per overlay criteria.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-107105",
+    "published": "2026-12-14 19:31:07",
+    "cvss": 9.2,
+    "epss": 0.00702,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "An unauthenticated remote attacker with access to an HX Console 10.0.5, may send specially-crafted data to the HX console which bypasses all authorization controls across the application. This bypass enables uploading arbitrary files to the security content update directory with no restrictions.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.3,
+      "primary_pir": "none",
+      "reason": "Authorization bypass in enterprise security management console, lacks identity/access or DPI sector nexus per overlay exclusions.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-107101",
+    "published": "2026-12-14 19:34:50",
+    "cvss": 9.2,
+    "epss": 0.00699,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "An authentication bypass via host header injection vulnerability, exists in HX version 10.0.5. It leads to the attacker gaining the protected information.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.3,
+      "primary_pir": "none",
+      "reason": "Authentication bypass in enterprise security management console, lacks identity/access or DPI sector nexus per overlay exclusions.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-73691",
+    "published": "2026-12-16 14:14:31",
+    "cvss": 8.6,
+    "epss": 0.03275,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "ICTBroadcast before 7.3.01 contains an OS command injection vulnerability that allows authenticated administrators to execute arbitrary operating system commands. The campaign_id parameter of the campaign log viewer in log.php (action campaign_view) is placed without sanitization into a shell_exec() command, and the command output is reflected in the response. Similar unsanitized request values, including target_group and contact_group_id, reach shell commands in contact.php, contact_group.php and document.php. Attackers can execute commands as the asterisk service user and escalate to root through the passwordless sudo entry the product ships.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Authenticated RCE in broadcast/telephony software, lacks identity/access infrastructure nexus per overlay criteria.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-73690",
+    "published": "2026-12-16 14:13:59",
+    "cvss": 8.6,
+    "epss": 0.00948,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "ICTBroadcast before 7.3.01 contains a PHP code injection vulnerability in node.php and trunk.php that allows authenticated administrators to execute arbitrary PHP code. The multi-select flag fields gateway_flag and server_flag in node.php and service_flag in trunk.php are expected to hold numeric bitmask values, but the submitted values are joined and passed to eval() without validation. Attackers can execute code as the asterisk service user, and because the product ships a sudoers entry granting that user passwordless sudo for systemctl, asterisk and init scripts, can escalate to root.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Authenticated code injection in broadcast/telephony software, lacks identity/access infrastructure nexus per overlay criteria.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-152158",
+    "published": "2026-12-15 14:00:22",
+    "cvss": 10.0,
+    "epss": 0.01244,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A vulnerability was detected in Netis NC63 3.0.0.3327. Affected is the function FUN_0040e460 of the file /bin/netis.cgi. The manipulation results in missing authentication. It is possible to launch the attack remotely. The exploit is now public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Consumer home router (Netis NC63) with missing authentication; explicitly excluded by base and overlay rules for consumer IoT/routers.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-151622",
+    "published": "2026-12-15 10:15:14",
+    "cvss": 10.0,
+    "epss": 0.01052,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A security vulnerability has been detected in Linksys WRT54GL 4.30.18. Impacted is an unknown function of the component httpd. Such manipulation leads to missing authentication. The attack may be launched remotely. The exploit has been disclosed publicly and may be used.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Consumer home router (Linksys WRT54GL) with missing authentication; explicitly excluded by base and overlay rules for consumer IoT/routers.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-151623",
+    "published": "2026-12-15 10:30:21",
+    "cvss": 10.0,
+    "epss": 0.01052,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A vulnerability was detected in Linksys E2500 2.0.00.001. The affected element is an unknown function of the component httpd. Performing a manipulation of the argument http_passwd results in missing authentication. Remote exploitation of the attack is possible. The exploit is now public and may be used.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Consumer home router (Linksys E2500) with missing authentication; explicitly excluded by base and overlay rules for consumer IoT/routers.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-151621",
+    "published": "2026-12-15 10:00:20",
+    "cvss": 10.0,
+    "epss": 0.00997,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A weakness has been identified in Belkin F7D4301 1.00.30. This issue affects some unknown processing of the component HTTP Web Management Server. This manipulation causes missing authentication. The attack may be initiated remotely. The exploit has been made available to the public and could be used for attacks.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Consumer home router (Belkin F7D4301) with missing authentication; explicitly excluded by base and overlay rules for consumer IoT/routers.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-149353",
+    "published": "2026-12-15 09:49:19",
+    "cvss": 10.0,
+    "epss": 0.00671,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "The alternative login for the factory reset accepts a\nfixed response outside the reset window. An unauthenticated attacker who reaches the management port deletes all management accounts, after which a default SUPER_ADMIN account applies that is identical on every device.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Generic embedded device factory reset flaw with no named product or DPI sector nexus; lacks identity/access infrastructure relevance.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-133427",
+    "published": "2026-12-16 08:29:57",
+    "cvss": 9.8,
+    "epss": 0.01175,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "The WP Steam Auth plugin for WordPress is vulnerable to Authentication Bypass in all versions up to, and including, 0.6.4. This is due to the plugin's OpenID login callback trusting any OpenID provider named in the request's 'openid.claimed_id' parameter, and not stopping when the returned identity is not a Steam identity: the Steam ID is then empty, the user lookup drops its value filter, and the first user who has linked a Steam account is logged in. This makes it possible for unauthenticated attackers to log in as that user, which is an administrator when an administrator has linked their Steam account. The vulnerability can only be exploited if at least one user has linked a Steam account; the attacker cannot choose which account is taken over.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "WordPress plugin (WP Steam Auth) with authentication bypass; explicitly excluded by base and overlay rules for consumer/hobbyist WordPress software.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-115487",
+    "published": "2026-12-14 15:29:42",
+    "cvss": 9.5,
+    "epss": 0.00703,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Missing authentication for critical function in Google MCP Toolbox (genai-toolbox) versions 0.26.0 through 1.14.0 allows unauthenticated remote attackers to execute privileged tools and modify downstream Google Cloud resources via tool-level Authorized() method overrides when UseClientOAuth is disabled.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "AI/LLM tooling (Google MCP Toolbox) with missing authentication; explicitly excluded by base rules for LLM-style tooling and lacks core IdAM relevance.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-138659",
+    "published": "2026-12-15 12:07:42",
+    "cvss": 9.3,
+    "epss": 0.00965,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "The web interface (ipstweb) in Zenitel VSFT before 9.6.3.2 does not require authentication for the user-management forms, which allows remote attackers to read local user accounts, create administrative accounts, and remove access limits from protected URLs via direct requests to the user-management form endpoints.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Commercial video surveillance system (Zenitel VSFT) with missing authentication on management interface; excluded as non-IdAM industrial/IoT software.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-75788",
+    "published": "2026-12-15 09:04:28",
+    "cvss": 9.3,
+    "epss": 0.00686,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A hardcoded shared secret and missing authentication checks in the chat API allow unauthenticated access to chat data and operations. Affects Pandora ITSM 5.0.109-260603.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "ITSM platform (Pandora) chat API with hardcoded secrets and missing authentication; lacks core identity/access infrastructure nexus and DPI sector relevance.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-107109",
+    "published": "2026-12-15 09:15:35",
+    "cvss": 9.3,
+    "epss": 0.00602,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Request-controlled authentication exceptions in the AJAX dispatcher allow unauthenticated access to protected application functions. Affects Pandora ITSM 5.0.109-260603.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.45,
+      "primary_pir": "none",
+      "reason": "Authentication bypass in enterprise ITSM software lacks a clear identity/access infrastructure or DPI sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-145678",
+    "published": "2026-12-16 14:23:11",
+    "cvss": 9.1,
+    "epss": 0.00722,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "In PgBouncer 1.6.0 through 1.26.1, when auth_query returns a NULL password for a user, the string \"md5\" is stored as that user's password and accepted as valid. With the default auth_query, this applies to roles whose password has expired; with any auth_query, to roles without a password. An unauthenticated remote attacker who knows the name of such a role can log in as that role. This defeats the fix for CVE-2025-2291.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.45,
+      "primary_pir": "none",
+      "reason": "Authentication bypass in a database connection pooler lacks a direct identity/access infrastructure or DPI sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-151308",
+    "published": "2026-12-14 22:00:24",
+    "cvss": 9.0,
+    "epss": 0.01068,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A security vulnerability has been detected in D-Link DCS-6501LH 3.03.02. The impacted element is the function aoni_product_cmd_handle of the file aoni_ipc of the component Production Test Service. Such manipulation leads to missing authentication. The attack can be executed remotely. A high complexity level is associated with this attack. The exploitability is regarded as difficult. The exploit has been disclosed publicly and may be used.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Missing authentication in a consumer IP camera triggers the explicit consumer/IoT exclusion.",
+      "fail_open": false
+    }
+  }
+]

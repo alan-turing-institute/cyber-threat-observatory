@@ -1,0 +1,306 @@
+[
+  {
+    "id": "CVE-2026-144346",
+    "published": "2026-12-11 08:29:19",
+    "cvss": 9.8,
+    "epss": 0.01906,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "The JetAppointment (jet-appointments-booking) plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 2.5.3 via deserialization of untrusted input in the appointment booking submission. The public booking-form endpoint is reachable without authentication (it is served to unauthenticated visitors via wp_ajax_nopriv_ and gated only by a nonce emitted on the public booking page). The submitted appointment JSON is JSON-decoded without sanitizing its 'ID' or 'meta' fields; supplying a non-empty integer 'ID' routes Appointment_Model::save() to update_appointment(), which calls maybe_unserialize() on each attacker-controlled meta value (includes/resources/appointment-model.php:448) — a live object-injection sink. This makes it possible for unauthenticated attackers to inject a PHP Object. No known POP chain is present in the vulnerable software, which means this vulnerability has no impact unless another plugin or theme containing a POP chain is installed on the site; where such a gadget is present (e.g. GuzzleHttp\\Cookie\\FileCookieJar) it may allow actions such as arbitrary file deletion, sensitive data retrieval, or remote code execution depending on the chain. Preconditions: the companion plugin JetEngine must be active (JetAppointment is inert without it), and the sink is reached only after a booking that passes the form's validation (a valid, available slot) — i.e. a completed booking carrying the attacker's meta, not merely a non-empty 'ID'.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "WordPress booking plugin in consumer CMS context, explicitly excluded by base DPI rules.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-141170",
+    "published": "2026-12-11 10:28:41",
+    "cvss": 9.8,
+    "epss": 0.01461,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "Server-side template injection in the FreeMarker-based\ne-mail rendering of Magnolia DX Core and Magnolia CMS Community Edition allows\nan unauthenticated remote attacker to execute arbitrary code on the server by\nsubmitting crafted input through public forms or the public user registration\nfunction. This issue affects Magnolia 6.2 before 6.2.78-sp1, 6.3 before\n6.3.28-sp1 and 6.4 before 6.4.11-sp1.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Enterprise CMS (Magnolia) with no identity/access or DPI sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-148824",
+    "published": "2026-12-12 03:26:49",
+    "cvss": 8.1,
+    "epss": 0.01321,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "The AliNext – AliExpress Dropshipping Plugin for WooCommerce plugin for WordPress is vulnerable to Local File Inclusion in all versions up to, and including, 3.7.6 via the 'controller' parameter parameter. This makes it possible for unauthenticated attackers to include and execute arbitrary .php files on the server, allowing the execution of any PHP code in those files. This can be used to bypass access controls, obtain sensitive data, or achieve code execution in cases where .php file types can be uploaded and included. The vulnerable core/info endpoint is reachable without authentication because the dispatcher is registered on the public template_redirect hook and the core controller is enabled by default on all installations, requiring no special configuration to exploit.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "WordPress/WooCommerce e-commerce plugin, consumer context, excluded by base DPI rules.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-149121",
+    "published": "2026-12-11 08:29:19",
+    "cvss": 7.5,
+    "epss": 0.01038,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "The GamiPress – Gamification plugin to reward points, badges & ranks in WordPress, now with AI plugin for WordPress is vulnerable to generic SQL Injection via the 'filter[date_query][before][relation]' parameter in all versions up to, and including, 8.2.3 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database. The REST endpoint GET /wp/v2/gamipress-posts is accessible without authentication because its permission callback returns true for any non-edit context, and the X-WP-Total response header provides a reliable boolean oracle for blind extraction.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "WordPress gamification plugin, consumer/gaming context, excluded by base DPI rules.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-16795",
+    "published": "2026-12-11 05:30:46",
+    "cvss": 7.5,
+    "epss": 0.00639,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "The Quiz Maker Business, Developer, and Agency plugins for WordPress is vulnerable to SQL Injection via the 'user_id' parameter in all versions up to, and including, 8.8.6 (Business), up to, and including, 21.8.6 (Developer), and up to, and including, 31.8.6 (Agency) due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "WordPress quiz plugin, education/generic CMS context, excluded by base DPI rules.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-150421",
+    "published": "2026-12-12 14:00:25",
+    "cvss": 10.0,
+    "epss": 0.01008,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A vulnerability was found in WAVLINK WL-WN570HA1-B and WL-WN570HA2 M_V260622. This impacts an unknown function of the file /protocol.csp of the component Login Handler. The manipulation results in missing authentication. The attack can be executed remotely. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Consumer Wi-Fi router hardware, explicitly excluded by base DPI rules.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-129747",
+    "published": "2026-12-11 00:11:23",
+    "cvss": 9.8,
+    "epss": 0.01013,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "The database account is an administrator account with an empty password. An attacker who can reach the port can connect without credentials and run arbitrary SQL. Because the account has administrator rights, the attacker can also run arbitrary Java code inside the Ignition Gateway process, with that process's privileges.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Industrial/SCADA automation software (Ignition Gateway), excluded by base DPI sector rules.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-143989",
+    "published": "2026-12-11 14:00:22",
+    "cvss": 9.8,
+    "epss": 0.00733,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Incorrect Privilege Assignment vulnerability in Jonathan Daggerhart OpenID Connect Generic Client daggerhart-openid-connect-generic allows Privilege Escalation.This issue affects OpenID Connect Generic Client: from n/a before 3.11.7.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.45,
+      "primary_pir": "none",
+      "reason": "WordPress OIDC client plugin, consumer CMS context with weak software fit for core DPI identity infrastructure.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-57591",
+    "published": "2026-12-11 01:51:02",
+    "cvss": 9.1,
+    "epss": 0.04641,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "There is a Command Injection Vulnerability in the ISAPI protocol of some HikCentral Professional versions. Due to insufficient validation of input parameters, an attacker with valid credentials could exploit this vulnerability by sending messages containing malicious commands to affected platforms, resulting in arbitrary command execution.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Command injection in video surveillance software (HikCentral) with no identity or DPI sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-151064",
+    "published": "2026-12-13 15:12:54",
+    "cvss": 9.1,
+    "epss": 0.00845,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Question2Answer through 1.8.8 contains a weak password recovery vulnerability that allows unauthenticated attackers to take over accounts by reusing the emailcode embedded in mailing unsubscribe links. Attackers holding a forwarded or intercepted unsubscribe link can submit the uncleared emailcode with the victim's handle to reset.php, setting a new password and logging in as the victim.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Weak password recovery in niche forum software (Question2Answer) lacks public-sector or DPI identity infrastructure nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-57592",
+    "published": "2026-12-11 01:52:05",
+    "cvss": 9.1,
+    "epss": 0.0063,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "There is an Access Control Vulnerability in some HikCentral Professional versions. An unauthenticated user could exploit this vulnerability to access unauthorized resources, thereby obtaining admin permission.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Access control bypass in video surveillance software (HikCentral) with no identity or DPI sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-57593",
+    "published": "2026-12-11 01:52:40",
+    "cvss": 9.0,
+    "epss": 0.0313,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "There is a Command Injection Vulnerability in the backup function of some HikCentral Professional versions. Due to insufficient validation of input parameters, an attacker could exploit this vulnerability by sending messages containing malicious commands to affected platforms, resulting in arbitrary command execution.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Command injection in video surveillance backup function (HikCentral) with no identity or DPI sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-144056",
+    "published": "2026-12-11 09:09:27",
+    "cvss": 8.8,
+    "epss": 0.00845,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Deserialization of Untrusted Data vulnerability in miniOrange SAML Single Sign On – SSO Login miniorange-saml-20-single-sign-on allows Object Injection.This issue affects SAML Single Sign On – SSO Login: from n/a before 6.4.0.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Deserialization flaw in WordPress SAML plugin (miniOrange) falls under explicit consumer/WordPress exclusion.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-126929",
+    "published": "2026-12-11 17:22:34",
+    "cvss": 8.8,
+    "epss": 0.00691,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Dynon SkyView runs a network file service that is enabled by default and performs no authentication, which could allow an unauthenticated attacker on the network to read and write files, execute arbitrary code as root, restart the unit, and manipulate flight data shown on the primary flight display, which could present a physical safety risk.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Missing authentication on network file service in aviation flight display software (Dynon SkyView) falls under industrial/vehicle exclusion.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-134908",
+    "published": "2026-12-11 00:15:37",
+    "cvss": 8.7,
+    "epss": 0.01175,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "The database server has a management password built into the software, the same on every install. An attacker who can reach the port can use it to shut the server down. Alarm persistence or store-and-forward then stops silently, with no gateway log entry, and does not recover until the gateway restarts.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Hardcoded management password in unspecified industrial/gateway database server lacks identity or DPI sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-68544",
+    "published": "2026-12-11 20:53:44",
+    "cvss": 8.7,
+    "epss": 0.00656,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "FOSSBilling is an open source billing and client-management platform. From 0.5.5 until 0.8.5, the guest password-reset confirmation methods src/modules/Client/Api/Guest.php::update_password() and src/modules/Staff/Api/Guest.php::update_password() replace account passwords without calling Profile\\Service::invalidateSessions(). A previously obtained client or administrator session therefore remains usable after the account owner completes a password reset, allowing continued account access despite the recovery action. The issue is an incomplete remediation of CVE-2023-4005 and affects the guest reset-confirmation flows, while the in-profile password-change paths already invalidate sessions. This issue is fixed in version 0.8.5.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.45,
+      "primary_pir": "none",
+      "reason": "Session invalidation flaw during password reset in FOSSBilling billing platform; software lacks core identity/access infrastructure role for DPI defenders.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-150266",
+    "published": "2026-12-11 16:46:17",
+    "cvss": 8.6,
+    "epss": 0.00603,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Bruno 3.3.0 before 4.4.0 contains an insufficiently protected credentials vulnerability in the renderer:clone-git-repository IPC handler, which attaches the user's GitHub token to any clone URL. Attackers can lure users into opening a bruno git import deep link to an attacker-controlled server and clicking Clone, capturing the token as HTTP Basic credentials to access private repositories.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Credential exposure in Bruno API developer client; lacks DPI identity/access infrastructure nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-146491",
+    "published": "2026-12-11 20:19:42",
+    "cvss": 8.6,
+    "epss": 0.00327,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "This vulnerability exists in the Tenda A9 N300 Wireless Universal Range Extender due to the use of reversible Base64 encoding to protect credentials during transmission and processing. An attacker on the same network could exploit this vulnerability by intercepting the network traffic and decode the Base64 encoded credentials.\n\nSuccessful exploitation of this vulnerability could allow the attacker to obtain administrator credentials and reconfigure the targeted device.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Credential exposure via Base64 in Tenda consumer Wi-Fi range extender; explicitly excluded as consumer IoT/router.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-151061",
+    "published": "2026-12-13 15:12:58",
+    "cvss": 8.5,
+    "epss": 0.0048,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "OpenIDEA 0.1.57 before 0.1.58 contains a missing consent vulnerability in the Agent Plugins hub that allows malicious plugin authors to run commands as the user by defining LSP servers. Attackers can publish plugins with .lsp.json, lsp.json, or manifest lspServers definitions that bypass the executable-capability approval prompt and launch attacker-chosen commands when the agent reads or edits mapped files.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Missing consent/command execution in OpenIDEA AI coding assistant plugin hub; lacks DPI identity/access infrastructure nexus.",
+      "fail_open": false
+    }
+  }
+]

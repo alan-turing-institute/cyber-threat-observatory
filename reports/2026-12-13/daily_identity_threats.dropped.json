@@ -1,0 +1,370 @@
+[
+  {
+    "id": "CVE-2026-13403",
+    "published": "2026-12-14 19:30:02",
+    "cvss": 10.0,
+    "epss": 0.00679,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "An unauthenticated user executes arbitrary commands on the Trellix HX Console 10.0.5, it exposes a PDF generation endpoint and that can be accessed without authentication by supplying an arbitrary code query parameter which causes the server side request forgery.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.25,
+      "primary_pir": "none",
+      "reason": "Enterprise EDR console authentication bypass lacks identity/access infrastructure nexus; overlay exclusion for non-identity software applies.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-107105",
+    "published": "2026-12-14 19:31:07",
+    "cvss": 9.2,
+    "epss": 0.00702,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "An unauthenticated remote attacker with access to an HX Console 10.0.5, may send specially-crafted data to the HX console which bypasses all authorization controls across the application. This bypass enables uploading arbitrary files to the security content update directory with no restrictions.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.25,
+      "primary_pir": "none",
+      "reason": "Enterprise security management authorization bypass lacks DPI identity nexus; overlay exclusion for non-identity software applies.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-107101",
+    "published": "2026-12-14 19:34:50",
+    "cvss": 9.2,
+    "epss": 0.00699,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "An authentication bypass via host header injection vulnerability, exists in HX version 10.0.5. It leads to the attacker gaining the protected information.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.25,
+      "primary_pir": "none",
+      "reason": "Host header authentication bypass in EDR console lacks identity/access infrastructure role; overlay precision bias triggers drop.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-148824",
+    "published": "2026-12-12 03:26:49",
+    "cvss": 8.1,
+    "epss": 0.01321,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "The AliNext – AliExpress Dropshipping Plugin for WooCommerce plugin for WordPress is vulnerable to Local File Inclusion in all versions up to, and including, 3.7.6 via the 'controller' parameter parameter. This makes it possible for unauthenticated attackers to include and execute arbitrary .php files on the server, allowing the execution of any PHP code in those files. This can be used to bypass access controls, obtain sensitive data, or achieve code execution in cases where .php file types can be uploaded and included. The vulnerable core/info endpoint is reachable without authentication because the dispatcher is registered on the public template_redirect hook and the core controller is enabled by default on all installations, requiring no special configuration to exploit.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "WordPress plugin local file inclusion and access control bypass explicitly excluded as consumer/hobbyist software per base and overlay rules.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-150421",
+    "published": "2026-12-12 14:00:25",
+    "cvss": 10.0,
+    "epss": 0.01008,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A vulnerability was found in WAVLINK WL-WN570HA1-B and WL-WN570HA2 M_V260622. This impacts an unknown function of the file /protocol.csp of the component Login Handler. The manipulation results in missing authentication. The attack can be executed remotely. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Consumer Wi-Fi router missing authentication explicitly excluded as IoT/home networking per base and overlay rules.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-115487",
+    "published": "2026-12-14 15:29:42",
+    "cvss": 9.5,
+    "epss": 0.00703,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Missing authentication for critical function in Google MCP Toolbox (genai-toolbox) versions 0.26.0 through 1.14.0 allows unauthenticated remote attackers to execute privileged tools and modify downstream Google Cloud resources via tool-level Authorized() method overrides when UseClientOAuth is disabled.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "AI developer tool missing authentication explicitly excluded as LLM tooling per base rules; lacks identity infrastructure role.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-151064",
+    "published": "2026-12-13 15:12:54",
+    "cvss": 9.1,
+    "epss": 0.00845,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Question2Answer through 1.8.8 contains a weak password recovery vulnerability that allows unauthenticated attackers to take over accounts by reusing the emailcode embedded in mailing unsubscribe links. Attackers holding a forwarded or intercepted unsubscribe link can submit the uncleared emailcode with the victim's handle to reset.php, setting a new password and logging in as the victim.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.3,
+      "primary_pir": "none",
+      "reason": "Niche Q&A forum software password recovery flaw lacks enterprise identity/access infrastructure nexus; overlay precision bias triggers drop.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-151308",
+    "published": "2026-12-14 22:00:24",
+    "cvss": 9.0,
+    "epss": 0.01068,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A security vulnerability has been detected in D-Link DCS-6501LH 3.03.02. The impacted element is the function aoni_product_cmd_handle of the file aoni_ipc of the component Production Test Service. Such manipulation leads to missing authentication. The attack can be executed remotely. A high complexity level is associated with this attack. The exploitability is regarded as difficult. The exploit has been disclosed publicly and may be used.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Consumer IP camera missing authentication explicitly excluded as IoT/hardware per base and overlay rules.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-151497",
+    "published": "2026-12-14 14:22:13",
+    "cvss": 8.8,
+    "epss": 0.00547,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "WWBN AVideo before 29.10.0 contains an improper authentication vulnerability in plugin/Live/verifyToken.json.php that accepts any publicly rendered getToken() value without binding users_id or purpose. Unauthenticated attackers can reuse the token from public pages to drive restreamer.json.php into relaying attacker HLS to arbitrary RTMP destinations and send control.json.php commands like drop_publisher to stop live streams.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.3,
+      "primary_pir": "none",
+      "reason": "Niche video streaming platform token validation flaw lacks enterprise identity/access infrastructure nexus; overlay precision bias triggers drop.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-125944",
+    "published": "2026-12-14 14:41:38",
+    "cvss": 8.8,
+    "epss": 0.00346,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "In Valkey before 7.2.17, 8.0.x before 8.0.14, 8.1.x before 8.1.13, 9.0.x before 9.0.9, 9.1.x before 9.1.5 and 9.2.x before 9.2.2, Sentinel trusts the configuration epoch carried in hello messages on the __sentinel__:hello channel. A user on a monitored primary or replica whose ACL allows only PUBLISH to that channel can publish a hello message with a higher epoch and an attacker-chosen primary address. Every Sentinel watching the instance then switches to that address, persists the change, and sends the configured primary password (auth-pass) to it in plaintext.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.45,
+      "primary_pir": "none",
+      "reason": "Credential exposure in Valkey Sentinel (data store/HA component), not dedicated identity/access infrastructure.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-135412",
+    "published": "2026-12-14 13:59:45",
+    "cvss": 8.7,
+    "epss": 0.00462,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Inefficient algorithmic complexity in the certificate verification error path in OpenVPN version 2.6.0 through 2.6.23 and 2.7_alpha1 through 2.7.9 built against Mbed TLS v3.x allows remote unauthenticated attackers to cause a denial of service via a crafted certificate.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Pure DoS via certificate verification path in OpenVPN, explicitly excluded as it lacks authentication or access-control impact.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-151772",
+    "published": "2026-12-14 18:41:07",
+    "cvss": 8.6,
+    "epss": 0.00507,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "RomM before 5.5.0-beta.2 contains an improper authentication vulnerability in get_current_active_user_from_openid_token() that links unlinked OIDC identities to existing password accounts by matching email. Attackers can set their account email to a provider user's email to inherit that user's role such as administrator, or use a provider identity with a matching email to hijack password accounts.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Improper authentication in RomM, a gaming/media management application, explicitly excluded as consumer/hobbyist software.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-151061",
+    "published": "2026-12-13 15:12:58",
+    "cvss": 8.5,
+    "epss": 0.0048,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "OpenIDEA 0.1.57 before 0.1.58 contains a missing consent vulnerability in the Agent Plugins hub that allows malicious plugin authors to run commands as the user by defining LSP servers. Attackers can publish plugins with .lsp.json, lsp.json, or manifest lspServers definitions that bypass the executable-capability approval prompt and launch attacker-chosen commands when the agent reads or edits mapped files.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Missing consent/plugin execution flaw in OpenIDEA developer tool, no identity/access or DPI sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-150223",
+    "published": "2026-12-14 16:52:23",
+    "cvss": 8.5,
+    "epss": 0.00448,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Invoice Ninja 5.12.52 through 5.14.1 contains a password reset poisoning vulnerability that allows unauthenticated attackers to take over user and client portal accounts by manipulating the Host header of a password reset request. The ResetPasswordObject and ClientContactResetPasswordObject mailables build the reset link with Laravel's route() helper, which takes the scheme and host from the incoming request, so a request to the password reset endpoints with an attacker-controlled Host header causes the victim to receive a genuine reset email whose link points to the attacker's domain. When the victim opens the link, the reset token is disclosed to the attacker, who can then set a new password. This issue exists because of an incomplete fix in 5.12.52, which forced the application URL only for Laravel's built-in reset notification, which these mailables do not use.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.4,
+      "primary_pir": "none",
+      "reason": "Password reset poisoning in Invoice Ninja billing software, lacks government/healthcare/finance/identity infrastructure nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-148997",
+    "published": "2026-12-14 11:17:31",
+    "cvss": 8.3,
+    "epss": 0.00627,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Missing Authentication for Critical Function in tika-grpc in Apache Tika 3.0.0-BETA2 through 3.3.2, 4.0.0-alpha-1 and 4.0.0-beta-1 \n  on all platforms allows a client with network access to call the gRPC service without a client certificate via a server started \n  with --client-auth-required but without a readable --trust-cert-collection file, or with --client-auth-required but without \n  --secure.\n\n  Users are recommended to upgrade to version 3.3.3 or 4.0.0, which fixes this issue. Users who cannot upgrade should confirm that \n  both --secure and a valid --trust-cert-collection are set.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Missing authentication in Apache Tika gRPC service wrapper, a content analysis utility with no identity/access or DPI sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-151178",
+    "published": "2026-12-14 02:22:33",
+    "cvss": 8.2,
+    "epss": 0.0065,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "YurunHttp before 5.1.1 contains an insufficiently protected credentials vulnerability in the Curl handler that forwards Authorization headers, basic credentials and cookies to redirect targets on other hosts. Attackers controlling a requested server or its redirect can return a 3xx response to an attacker host to capture bearer tokens, API keys or basic credentials.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.25,
+      "primary_pir": "none",
+      "reason": "Credential forwarding flaw in YurunHttp PHP client library, not identity/access infrastructure and lacks DPI sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-150717",
+    "published": "2026-12-13 14:15:16",
+    "cvss": 7.8,
+    "epss": 0.00196,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A security flaw has been discovered in PureVPN up to 7.2.1 on macOS. The impacted element is the function connectWithPaths:withArguments:WithReply: of the component com.purevpn.macapp.HelperTool. The manipulation results in missing authentication. The attack needs to be approached locally. The exploit has been released to the public and may be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Missing authentication in consumer PureVPN macOS client, excluded as consumer software with no enterprise/government identity nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-138572",
+    "published": "2026-12-14 23:28:30",
+    "cvss": 7.5,
+    "epss": 0.00826,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Cybozu Remote Service 4.1.0 through 4.1.5 contains a vulnerability where authentication is missing for critical functionality, which allows an attacker who can send crafted packets to the server running the affected product to cause a denial-of-service (DoS) condition.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Missing authentication leading to pure DoS in Cybozu Remote Service, excluded as it lacks authentication bypass or access-control impact.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-150772",
+    "published": "2026-12-13 23:15:25",
+    "cvss": 7.3,
+    "epss": 0.00704,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A security vulnerability has been detected in whiteguo233 OpenBiliClaw up to 0.3.228. This affects the function update_config of the file src/openbiliclaw/api/app.py of the component API. Such manipulation leads to missing authentication. The attack may be launched remotely. The exploit has been disclosed publicly and may be used. Upgrading to version 0.3.229 mitigates this issue. The name of the patch is e490839fd89259339682c0785d7389c21012c3c8. The affected component should be upgraded.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Consumer/hobbyist software (OpenBiliClaw) with missing authentication, no enterprise identity or DPI sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-150773",
+    "published": "2026-12-13 23:30:24",
+    "cvss": 7.3,
+    "epss": 0.00688,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A vulnerability was detected in oomol-lab open-connector up to 1.9.9. This impacts the function hasValidToken of the file src/server/api/auth.ts of the component Local auth middleware. Performing a manipulation results in improper authentication. Remote exploitation of the attack is possible. The exploit is now public and may be used. Upgrading to version 1.10.0 will fix this issue. The patch is named 25af3a355b158e9b4f6bfa3d21695c39802f01a1. It is suggested to upgrade the affected component.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Generic open-source connector with improper authentication, lacks clear enterprise identity or DPI sector context.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-150771",
+    "published": "2026-12-13 23:00:32",
+    "cvss": 7.3,
+    "epss": 0.00688,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A weakness has been identified in whiteguo233 OpenBiliClaw up to 0.3.228. The impacted element is the function bilibili_auth_export of the file src/openbiliclaw/api/app.py of the component API. This manipulation causes missing authentication. The attack may be initiated remotely. The exploit has been made available to the public and could be used for attacks. Upgrading to version 0.3.229 is sufficient to resolve this issue. Patch name: be26764283f00ee928b84fd70e1dcb98615b19f2. You should upgrade the affected component.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Consumer/hobbyist software (OpenBiliClaw) with missing authentication, no enterprise identity or DPI sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-150769",
+    "published": "2026-12-13 22:30:23",
+    "cvss": 7.3,
+    "epss": 0.00604,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A vulnerability was identified in samanhappy MCPHub up to 1.3.1. Impacted is the function resolveBetterAuthUser of the file src/services/betterAuthSession.ts of the component Better Auth SSO Session Resolution. The manipulation leads to improper authentication. The attack can be initiated remotely. The exploit is publicly available and might be used. Upgrading to version 1.3.2 is recommended to address this issue. The identifier of the patch is 318ae22b5e2fe6125807bc784743eacdd36a0de8. Upgrading the affected component is advised.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Open-source developer tool (MCPHub) with improper authentication in a web auth library, lacks enterprise identity or DPI sector context.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-150720",
+    "published": "2026-12-13 15:00:21",
+    "cvss": 7.3,
+    "epss": 0.00569,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A vulnerability was detected in BlueBubblesApp bluebubbles-server 1.9.9. Affected is an unknown function of the component HTTP Socket.IO API. Performing a manipulation results in missing authentication. The attack can be initiated remotely. The exploit is now public and may be used. Upgrading to version 1.9.11 is able to address this issue. It is recommended to upgrade the affected component. The vendor was contacted early, responded in a very professional manner and quickly released a fixed version of the affected product.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Consumer/hobbyist software (BlueBubbles iMessage sync server) with missing authentication, no enterprise identity or DPI sector nexus.",
+      "fail_open": false
+    }
+  }
+]

@@ -1,0 +1,306 @@
+[
+  {
+    "id": "CVE-2026-116625",
+    "published": "2026-12-10 06:41:17",
+    "cvss": 9.8,
+    "epss": 0.0614,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "The LocateAndFilter plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 1.7.1 via the 'locate-anything-marker-symbol' parameter. This is due to missing authentication and nonce validation on both the directly accessible preview partial and the nopriv getMarkers AJAX handler, combined with unsanitized marker input written to a cache file that is subsequently executed via include. This makes it possible for unauthenticated attackers to execute code on the server. This is exploitable in two unauthenticated POST requests with no cookie or nonce required, as the only guards on both the preview partial and the getMarkers AJAX handler were commented out before release.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Consumer WordPress plugin explicitly excluded despite missing authentication and nonce validation.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-100284",
+    "published": "2026-12-10 17:05:06",
+    "cvss": 9.8,
+    "epss": 0.05029,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "Multiple OS command injection vulnerabilities in the SNMP management CGI (/cgi-bin/snmp_mgr.cgi) of Western Digital My Cloud OS 3 firmware allow a remote, unauthenticated attacker to execute arbitrary commands with root privileges through crafted HTTP requests to the uid parameter of the cgi_SNMPv3_delete_one_record and cgi_get_SNMPv3_one_record commands, the ip parameter of the cgi_set_SNMP_v2 command, and the data parameter of the cgi_SNMPv3_modify_one_record and cgi_set_SNMPv3_one_record commands. My Cloud OS 3 is no longer supported.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Consumer NAS firmware (Western Digital My Cloud) explicitly excluded as IoT/home storage.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-144346",
+    "published": "2026-12-11 08:29:19",
+    "cvss": 9.8,
+    "epss": 0.01906,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "The JetAppointment (jet-appointments-booking) plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 2.5.3 via deserialization of untrusted input in the appointment booking submission. The public booking-form endpoint is reachable without authentication (it is served to unauthenticated visitors via wp_ajax_nopriv_ and gated only by a nonce emitted on the public booking page). The submitted appointment JSON is JSON-decoded without sanitizing its 'ID' or 'meta' fields; supplying a non-empty integer 'ID' routes Appointment_Model::save() to update_appointment(), which calls maybe_unserialize() on each attacker-controlled meta value (includes/resources/appointment-model.php:448) — a live object-injection sink. This makes it possible for unauthenticated attackers to inject a PHP Object. No known POP chain is present in the vulnerable software, which means this vulnerability has no impact unless another plugin or theme containing a POP chain is installed on the site; where such a gadget is present (e.g. GuzzleHttp\\Cookie\\FileCookieJar) it may allow actions such as arbitrary file deletion, sensitive data retrieval, or remote code execution depending on the chain. Preconditions: the companion plugin JetEngine must be active (JetAppointment is inert without it), and the sink is reached only after a booking that passes the form's validation (a valid, available slot) — i.e. a completed booking carrying the attacker's meta, not merely a non-empty 'ID'.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Consumer WordPress plugin explicitly excluded despite unauthenticated PHP object injection.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-141170",
+    "published": "2026-12-11 10:28:41",
+    "cvss": 9.8,
+    "epss": 0.01461,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "Server-side template injection in the FreeMarker-based\ne-mail rendering of Magnolia DX Core and Magnolia CMS Community Edition allows\nan unauthenticated remote attacker to execute arbitrary code on the server by\nsubmitting crafted input through public forms or the public user registration\nfunction. This issue affects Magnolia 6.2 before 6.2.78-sp1, 6.3 before\n6.3.28-sp1 and 6.4 before 6.4.11-sp1.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Enterprise CMS email rendering SSTI lacks a direct authentication or identity/access control nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-100285",
+    "published": "2026-12-10 17:06:42",
+    "cvss": 8.6,
+    "epss": 0.05613,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "Multiple OS command injection vulnerabilities in the USB backup page (/web/backups/usb_backup.php) of the Western Digital My Cloud OS 3 web interface allow a remote attacker with administrator access to execute arbitrary commands with root privileges through crafted HTTP POST requests to the taskname parameter of the create, modify, del, stop_jobs, go_jobs and go_restore actions, the category, backup_type and auto_start parameters of the create and modify actions, the old_taskname parameter of the modify action, and the restore_source parameter of the go_restore action. Where a separate authentication bypass is present, an unauthenticated attacker can exploit these vulnerabilities. My Cloud OS 3 is no longer supported.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Consumer NAS firmware (Western Digital My Cloud) explicitly excluded as IoT/home storage.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-105519",
+    "published": "2026-12-10 19:17:29",
+    "cvss": 8.1,
+    "epss": 0.95761,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Microsoft IIS path traversal vulnerability lacks a direct authentication or identity/access control nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-133966",
+    "published": "2026-12-10 17:31:28",
+    "cvss": 8.1,
+    "epss": 0.00725,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "The Elessi - WooCommerce AJAX WordPress Theme - RTL support theme for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 6.6.4.2 via the 'ns_image_upload' parameter parameter. This is due to the 'elessi_check_ico_ext' filter reclassifying any filename containing the substring '.ico' as a valid image, so files with executable extensions pass validation in the review upload handler. This makes it possible for unauthenticated attackers to execute code on the server. This is only exploitable when the theme's 'Support Upload ICO medias' option is enabled, which is off by default.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Consumer WordPress theme explicitly excluded despite unauthenticated arbitrary file upload.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-149121",
+    "published": "2026-12-11 08:29:19",
+    "cvss": 7.5,
+    "epss": 0.01038,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "The GamiPress – Gamification plugin to reward points, badges & ranks in WordPress, now with AI plugin for WordPress is vulnerable to generic SQL Injection via the 'filter[date_query][before][relation]' parameter in all versions up to, and including, 8.2.3 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database. The REST endpoint GET /wp/v2/gamipress-posts is accessible without authentication because its permission callback returns true for any non-edit context, and the X-WP-Total response header provides a reliable boolean oracle for blind extraction.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Consumer WordPress plugin explicitly excluded despite unauthenticated SQL injection.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-16795",
+    "published": "2026-12-11 05:30:46",
+    "cvss": 7.5,
+    "epss": 0.00639,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "The Quiz Maker Business, Developer, and Agency plugins for WordPress is vulnerable to SQL Injection via the 'user_id' parameter in all versions up to, and including, 8.8.6 (Business), up to, and including, 21.8.6 (Developer), and up to, and including, 31.8.6 (Agency) due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Consumer WordPress plugin explicitly excluded despite unauthenticated SQL injection.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-115809",
+    "published": "2026-12-10 06:41:16",
+    "cvss": 7.2,
+    "epss": 0.00659,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "The LuckyWP Table of Contents plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 2.1.14 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. WordPress's comment-content kses allowlist strips disallowed HTML tags but preserves HTML comments verbatim, meaning the forged marker survives storage in comment_content unchanged and is later decoded by the plugin's priority-9999 the_content filter without any subsequent sanitization pass.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "WordPress plugin with stored XSS, explicitly excluded as consumer/hobbyist software with no identity or DPI nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-149483",
+    "published": "2026-12-10 14:05:37",
+    "cvss": 9.8,
+    "epss": 0.01443,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Reposilite from 3.0.0 before 3.6.7 contains an authentication bypass vulnerability in LdapAuthenticator.authenticate that allows unauthenticated attackers to log in by supplying an empty password. Attackers who know an LDAP username can send HTTP Basic credentials with an empty password, triggering an unauthenticated JNDI simple bind to gain that user's read and deploy access to private repositories.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.3,
+      "primary_pir": "none",
+      "reason": "Authentication bypass in Reposilite artifact repository manager, a niche developer tool with no core identity or DPI infrastructure role.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-149771",
+    "published": "2026-12-10 18:42:02",
+    "cvss": 9.8,
+    "epss": 0.01426,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "An authentication bypass vulnerability exists in the bundled Hawtio management console of OpenNMS Meridian and Horizon. The vulnerability affects only installations that have the Hawtio console (the opennms-webapp-hawtio package) installed. The default opennms/horizon open-source container image installs and exposes the Hawtio console. Meridian and other package-based installations include the console only through the optional opennms-webapp-hawtio package, which is not installed by default.\n\n\n\nThe Hawtio web application runs in a separate /hawtio context that the Spring Security filter chain does not cover. Hawtio detects Spring Security on the class path, assumes an external filter protects it, and disables its own login. An unauthenticated remote attacker reaches the Hawtio proxy, obtains a session with any Authorization header value, and gets full JMX access through Jolokia. The attacker installs an OSGi bundle and runs arbitrary code as the OpenNMS service account. The open proxy also reaches services that listen only on the loopback interface, which allows server-side request forgery, for example event injection. The fix adds a Hawtio web descriptor that hides the Spring Security classes from the Hawtio context, so Hawtio enforces its own login.\n\n\n\nThe solution is to upgrade to Meridian 2024.3.16, 2025.0.13, 2026.0.3 and Horizon 37.0.0 or newer. Meridian and Horizon installation instructions state that they are intended for installation within an organization's private networks and should not be directly accessible from the Internet.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Authentication bypass in OpenNMS Hawtio management console, a network monitoring tool with no identity or DPI infrastructure nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-129747",
+    "published": "2026-12-11 00:11:23",
+    "cvss": 9.8,
+    "epss": 0.01013,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "The database account is an administrator account with an empty password. An attacker who can reach the port can connect without credentials and run arbitrary SQL. Because the account has administrator rights, the attacker can also run arbitrary Java code inside the Ignition Gateway process, with that process's privileges.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Default empty password on Ignition Gateway database account, explicitly excluded as industrial/SCADA/IIoT software with no DPI identity nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-94302",
+    "published": "2026-12-10 09:31:50",
+    "cvss": 9.8,
+    "epss": 0.00887,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "The device processes HTTP query parameters that write configuration variables before performing authentication and request routing. Unauthenticated clients can also write configuration through Modbus/TCP and RTU-over-TCP. An unauthenticated remote attacker can alter device and network settings, initiate firmware updates or trigger a device reset.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Pre-auth configuration write in industrial/OT device using Modbus/RTU protocols, explicitly excluded as SCADA/IIoT hardware.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-143989",
+    "published": "2026-12-11 14:00:22",
+    "cvss": 9.8,
+    "epss": 0.00733,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Incorrect Privilege Assignment vulnerability in Jonathan Daggerhart OpenID Connect Generic Client daggerhart-openid-connect-generic allows Privilege Escalation.This issue affects OpenID Connect Generic Client: from n/a before 3.11.7.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Privilege escalation in a WordPress OpenID Connect plugin, explicitly excluded as consumer/hobbyist WordPress software.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-141126",
+    "published": "2026-12-10 13:49:19",
+    "cvss": 9.5,
+    "epss": 0.00691,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "In Eclipse Hono versions 2.0.0 through 2.7.0, the JDBC based Device Registry does not enforce authentication for its HTTP based Device Registry Management API even when authentication is required by configuration. The registry does not install an authentication handler for the management endpoint. A remote attacker with network access to the endpoint can invoke management operations without credentials, potentially reading, modifying, or deleting tenant, device registration, and credential data and disrupting device connectivity.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Missing authentication in Eclipse Hono IoT device registry, excluded as IIoT/IoT infrastructure with no public-sector identity or DPI nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-141123",
+    "published": "2026-12-10 15:13:31",
+    "cvss": 9.4,
+    "epss": 0.01662,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Vulnerability in Citrix NetScaler Console.\n\nThis issue affects NetScaler Console: before 14.1-74.36.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Boilerplate description with no exploitable detail or mechanism described, dropped per overlay hard exclude rule.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-141122",
+    "published": "2026-12-10 15:09:38",
+    "cvss": 9.4,
+    "epss": 0.00702,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Vulnerability in Citrix NetScaler Console.\n\nThis issue affects NetScaler Console: before 14.1-74.36.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Boilerplate description with no exploitable detail or mechanism described.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-141112",
+    "published": "2026-12-10 14:58:16",
+    "cvss": 9.3,
+    "epss": 0.00848,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway.\n\nThis issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.43.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Boilerplate description with no exploitable detail or mechanism described.",
+      "fail_open": false
+    }
+  }
+]

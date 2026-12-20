@@ -1,0 +1,242 @@
+{
+  "alert_id": "61019c58",
+  "report_date": "2026-12-13",
+  "product_name": "Infrastructure Daily Brief",
+  "tlp": "GREEN",
+  "published_at": "2026-12-18 12:03:23",
+  "items": [
+    {
+      "item_id": "CVE-2026-150618",
+      "item_type": "cve",
+      "title": "CVE-2026-150618 (Tier 2)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150618",
+      "source": "WAVE",
+      "published": "2026-12-13",
+      "category": "cyber_news",
+      "pir": [
+        "3.k"
+      ],
+      "excerpt": "Unauthenticated SQLi in Jinher OA, a widely deployed enterprise platform across Chinese government agencies and state-owned enterprises.",
+      "signals": {
+        "tier": "2",
+        "dpi_rank": 4,
+        "dpi_fit": 0.4
+      },
+      "deep_dive_path": "TIER_2_CVE-2026-150618.md",
+      "score": 0.0
+    },
+    {
+      "item_id": "CVE-2026-151097",
+      "item_type": "cve",
+      "title": "CVE-2026-151097 (Tier 2)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151097",
+      "source": "WAVE",
+      "published": "2026-12-13",
+      "category": "cyber_news",
+      "pir": [
+        "3.k"
+      ],
+      "excerpt": "RCE in open-source VoIP billing platform impacts telecom operators and finance/payment processing for call services.",
+      "signals": {
+        "tier": "2",
+        "dpi_rank": 4,
+        "dpi_fit": 0.4
+      },
+      "deep_dive_path": "TIER_2_CVE-2026-151097.md",
+      "score": 0.0
+    },
+    {
+      "item_id": "phish-d40008cfd5",
+      "item_type": "campaign",
+      "title": "M365 Device Code Phishing Campaign Leads to Hundreds of Rogue Entra ID Registrations | Huntress",
+      "url": "https://www.huntress.com/blog/device-code-phishing-m365-registrations",
+      "source": "ketch",
+      "published": "2026-12-13",
+      "category": "threats",
+      "pir": [
+        "1.f"
+      ],
+      "excerpt": "Details a widespread campaign exploiting Microsoft 365 device code authentication to register rogue Entra ID applications. Attackers bypass password-based defenses by prompting users to approve device code prompts, granting full tenant access. Infrastructure teams must audit Entra ID app registrations, enforce admin consent workflows, and monitor for unauthorized OAuth scopes to prevent identity takeover.",
+      "signals": {
+        "dpi_fit": 9.8
+      },
+      "deep_dive_path": null,
+      "score": 0.0
+    },
+    {
+      "item_id": "phish-89ad4a2d52",
+      "item_type": "campaign",
+      "title": "Unmasking EvilTokens: Getting to the root of device code phishing | Microsoft Security Blog",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/09/22/unmasking-eviltokens-getting-to-the-root-of-device-code-phishing/",
+      "source": "ketch",
+      "published": "2026-12-13",
+      "category": "threats",
+      "pir": [
+        "1.f"
+      ],
+      "excerpt": "Dives into the technical mechanics of EvilTokens, a framework enabling device code phishing that captures long-lived access tokens without requiring passwords. The analysis covers token theft workflows, MFA bypass techniques, and detection signatures for SIEM and EDR platforms. Defenders are advised to restrict device code flows and implement token-bound conditional access policies.",
+      "signals": {
+        "dpi_fit": 9.6
+      },
+      "deep_dive_path": null,
+      "score": 0.0
+    },
+    {
+      "item_id": "phish-b43de624bd",
+      "item_type": "campaign",
+      "title": "Trusted Until the Last Click: The Live Proxy Behind a Fake AI Invite",
+      "url": "https://infoblox.com/blog/threat-intelligence/2026/12/trusted-until-the-last-click-the-live-proxy-behind-a-fake-ai-invite",
+      "source": "ketch",
+      "published": "2026-12-13",
+      "category": "threats",
+      "pir": [
+        "1.e"
+      ],
+      "excerpt": "Analyzes a sophisticated live-proxy phishing operation leveraging fake AI meeting invites to bypass traditional URL filtering. Attackers route victim traffic through legitimate cloud infrastructure, maintaining session persistence and evading proxy-based security controls. Defenders should monitor for anomalous OAuth consent requests, implement conditional access policies restricting device code flows, and deploy AI-driven email authentication to detect synthetic invite patterns.",
+      "signals": {
+        "dpi_fit": 9.5
+      },
+      "deep_dive_path": null,
+      "score": 0.0
+    },
+    {
+      "item_id": "phish-4f8d26881e",
+      "item_type": "campaign",
+      "title": "Breaking the code: Multi-stage ‘code of conduct’ phishing campaign leads to AiTM token compromise",
+      "url": "https://microsoft.com/en-us/security/blog/2026/05/04/breaking-the-code-multi-stage-code-of-conduct-phishing-campaign-leads-to-aitm-token-compromise",
+      "source": "ketch",
+      "published": "2026-12-13",
+      "category": "threats",
+      "pir": [
+        "1.e"
+      ],
+      "excerpt": "Examines a multi-stage phishing campaign using a deceptive code of conduct theme to deploy Adversary-in-the-Middle proxies. Attackers capture live session cookies and MFA tokens, enabling persistent access even with password resets. Recommendations include deploying FIDO2 security keys, monitoring for impossible travel, and implementing token lifetime restrictions.",
+      "signals": {
+        "dpi_fit": 9.4
+      },
+      "deep_dive_path": null,
+      "score": 0.0
+    },
+    {
+      "item_id": "phish-c05567f614",
+      "item_type": "campaign",
+      "title": "The hidden network: Inside the phishing infrastructure ecosystem powering global cybercrime",
+      "url": "https://microsoft.com/en-us/security/blog/2026/10/14/the-hidden-network-inside-the-phishing-infrastructure-ecosystem-powering-global-cybercrime",
+      "source": "ketch",
+      "published": "2026-12-13",
+      "category": "threats",
+      "pir": [
+        "1.h"
+      ],
+      "excerpt": "Maps the underground ecosystem powering global phishing operations, revealing how threat actors leverage compromised legitimate domains, cloud hosting, and CDN services to host credential harvesting pages. The report provides IOCs, infrastructure attribution techniques, and defensive strategies for blocking dynamic phishing domains and detecting infrastructure reuse across campaigns.",
+      "signals": {
+        "dpi_fit": 9.2
+      },
+      "deep_dive_path": null,
+      "score": 0.0
+    },
+    {
+      "item_id": "phish-b1ba4a56b3",
+      "item_type": "campaign",
+      "title": "Device Code Phishing is an Evolution in Identity Takeover | Proofpoint US",
+      "url": "https://www.proofpoint.com/us/blog/threat-insight/device-code-phishing-evolution-identity-takeover",
+      "source": "ketch",
+      "published": "2026-12-13",
+      "category": "threats",
+      "pir": [
+        "1.j"
+      ],
+      "excerpt": "Explores how device code phishing has evolved into a primary vector for enterprise identity takeover. The article outlines attacker TTPs for abusing OAuth 2.0 device authorization grants, bypassing traditional email security, and maintaining persistence. IT defenders should prioritize zero-trust identity architectures, enforce strict consent policies, and monitor for anomalous device code approvals.",
+      "signals": {
+        "dpi_fit": 9.0
+      },
+      "deep_dive_path": null,
+      "score": 0.0
+    },
+    {
+      "item_id": "phish-8e88bba304",
+      "item_type": "campaign",
+      "title": "Microsoft 365 device code phishing campaign bypasses password stealing | RL Blog",
+      "url": "https://www.reversinglabs.com/blog/device-code-phishing-campaign",
+      "source": "ketch",
+      "published": "2026-12-13",
+      "category": "threats",
+      "pir": [
+        "1.f"
+      ],
+      "excerpt": "Analyzes a campaign that shifts focus from credential harvesting to direct device code exploitation, effectively rendering password-based security controls obsolete. The report details how attackers automate device code prompts and leverage legitimate Microsoft endpoints to authenticate. Defenders must implement application consent policies and deploy behavioral analytics to detect automated OAuth flows.",
+      "signals": {
+        "dpi_fit": 8.8
+      },
+      "deep_dive_path": null,
+      "score": 0.0
+    },
+    {
+      "item_id": "phish-90da564025",
+      "item_type": "campaign",
+      "title": "UK and partners expose Russian state-supported actors for new ‘zero-click’ phishing campaign targeting Western organisations",
+      "url": "https://ncsc.gov.uk/news/uk-and-partners-expose-russian-state-supported-actors-for-new-zero-click-phishing-campaign",
+      "source": "ketch",
+      "published": "2026-12-13",
+      "category": "threats",
+      "pir": [
+        "1.g"
+      ],
+      "excerpt": "Uncovers a state-sponsored zero-click phishing campaign targeting Western organizations through maliciously crafted documents and exploit kits. The operation bypasses user interaction entirely, leveraging unpatched vulnerabilities to establish initial access. Infrastructure teams should prioritize patch management, deploy network segmentation, and monitor for lateral movement indicators post-exploitation.",
+      "signals": {
+        "dpi_fit": 8.5
+      },
+      "deep_dive_path": null,
+      "score": 0.0
+    },
+    {
+      "item_id": "CVE-2026-133833",
+      "item_type": "cve",
+      "title": "CVE-2026-133833",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133833",
+      "source": "vulners/duckdb",
+      "published": "2026-12-14",
+      "category": "threats",
+      "pir": [
+        "1.b"
+      ],
+      "excerpt": "In Progress ShareFile Storage Zones Controller v6.0.0 through v6.0.3, insufficient verification of the authenticity of WOPI access tokens allows a remote unauthenticated attacker to forge tokens that the WOPI service accepts, permitting unauthorized reading and modification of resources.",
+      "signals": {
+        "cvss": 9.1,
+        "epss": 0.00424,
+        "wild_exploited": false,
+        "dpi_fit": 0.5
+      },
+      "deep_dive_path": null,
+      "score": 0.0
+    },
+    {
+      "item_id": "CVE-2026-151197",
+      "item_type": "cve",
+      "title": "CVE-2026-151197",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151197",
+      "source": "vulners/duckdb",
+      "published": "2026-12-14",
+      "category": "threats",
+      "pir": [
+        "1.b"
+      ],
+      "excerpt": "Electronic Document and Records Management System developed by 2100 Technology has an Improper Authentication vulnerability. Unauthenticated remote attackers can bypass the authentication mechanism to access official document attachments.",
+      "signals": {
+        "cvss": 8.7,
+        "epss": 0.00783,
+        "wild_exploited": false,
+        "dpi_fit": 0.5
+      },
+      "deep_dive_path": null,
+      "score": 0.0
+    }
+  ],
+  "metadata": {
+    "modules": {
+      "daily_critical_cves": 2,
+      "daily_phishing_campaigns": 8,
+      "daily_identity_threats": 2
+    }
+  }
+}
