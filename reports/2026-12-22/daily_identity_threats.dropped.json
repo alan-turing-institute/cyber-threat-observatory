@@ -1,0 +1,338 @@
+[
+  {
+    "id": "CVE-2026-151466",
+    "published": "2026-12-22 11:11:11",
+    "cvss": 9.3,
+    "epss": null,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "yii2-grid is vulnerable to an unrestricted file upload in its export download endpoint. The endpoint has no access control, and its only integrity check is an HMAC signature that can be easily obtained: key defaults to a hard-coded value in the library, the request itself controls whether the export settings are covered by the signature, and a failed signature check returns an error message containing the correct signature. An unauthenticated remote attacker can submit a crafted export request that causes the PDF renderer to write a file to a chosen path. Writing a PHP file into the web root can lead to remote code execution.\n\n\n\nMaintainers of this project were notified early about this vulnerability, but did not respond with the details of the vulnerability or vulnerable version range. Only versions 3.1.8, 3.3.5 and 3.5.3 were tested and confirmed as vulnerable, other versions were not tested but might also be vulnerable.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Web framework component (yii2-grid) with file upload and authentication bypass, lacks identity/access infrastructure nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-156441",
+    "published": "2026-12-21 01:45:39",
+    "cvss": 9.1,
+    "epss": 0.00597,
+    "wild": true,
+    "identity_nexus": true,
+    "description": "Quantum CatDV Server before 10.8.1 does not properly restrict creation of user accounts. A remote attacker can create an account (e.g., an administrator user account) and use it to obtain authenticated access to the application, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Media asset management software (CatDV) with improper account creation, lacks DPI identity/access infrastructure nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-156898",
+    "published": "2026-12-22 13:30:12",
+    "cvss": 8.5,
+    "epss": null,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "A vulnerability was identified in GL.iNet GL-MT3000, GL-MT6000, GL-MG1300, GL-E5800, GL-BE3600, GL-BE9300, GL-BE14000, GL-BE6500, GL-MT3600BE, GL-MT5000, GL-BE10000, GL-AX1800, GL-SFT1200, GL-X3000, GL-XE3000, GL-AXT1800, GL-X2000, GL-MT2500, GL-MT2500A, GL-A1300, GL-X300B, GL-AR750, GL-AR300M, GL-AR300M16, GL-E750, GL-E750V2, GL-MT300N-V2, GL-XE300, GL-AR750S-EXT, GL-B1300, GL-MT1300, GL-X750, GL-AP1300, RM1, RM1V2, RM10, RM10RC, RM1PE, RM4PE and RMQ1. This affects an unknown part of the component EMQX MQTT Message Handler. The manipulation leads to incorrect authorization. The attack is possible to be carried out remotely. The attack is considered to have high complexity. It is indicated that the exploitability is difficult. Upgrading to version 3.19.14 is able to mitigate this issue. It is advisable to upgrade the affected component.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Consumer IoT router firmware (GL.iNet) with authorization flaw, explicitly excluded by base DPI rules.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-150102",
+    "published": "2026-12-22 11:11:06",
+    "cvss": 8.2,
+    "epss": null,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "yii2-grid uses a weak algorithm with a default salt to generate the token hash. This allows an attacker who obtains token hash to decode the token value. \n\n\nMaintainers of this project were notified early about this vulnerability, but did not respond with the details of the vulnerability or vulnerable version range. Only version 3.5.3 was tested and confirmed as vulnerable, other versions were not tested but might also be vulnerable.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Web framework component (yii2-grid) with weak token hash generation, lacks identity/access infrastructure nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-156442",
+    "published": "2026-12-21 01:54:01",
+    "cvss": 7.7,
+    "epss": 0.00466,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "Quantum CatDV Server before 10.8.1 allows authenticated users to degrade confidentiality and integrity via the network, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Media asset management software (CatDV) with confidentiality degradation, lacks identity/access infrastructure nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-150101",
+    "published": "2026-12-22 11:10:59",
+    "cvss": 6.0,
+    "epss": null,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "yii2-grid places value of the valid integrity token in logs and error messages. An attacker who obtains the application logs or can reach the export action and read the error message, can replay the token to pass the export integrity check without knowing the signing key, bypassing the integrity protection of export parameters.\n\n\nMaintainers of this project were notified early about this vulnerability, but did not respond with the details of the vulnerability or vulnerable version range. Only version 3.5.3 was tested and confirmed as vulnerable, other versions were not tested but might also be vulnerable.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Web framework component (yii2-grid) with token leakage and replay, lacks identity/access infrastructure nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-156281",
+    "published": "2026-12-21 05:00:17",
+    "cvss": 10.0,
+    "epss": 0.01487,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A weakness has been identified in TOTOLINK CA3000X-PoE 9.4.0cu.905. This affects an unknown function of the file /usr/sbin/shttpd of the component shttpd Request Dispatcher. Executing a manipulation of the argument t/p can lead to improper authentication. The attack may be performed from remote. The exploit has been made available to the public and could be used for attacks.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Consumer router firmware (TOTOLINK) with improper authentication, explicitly excluded by base DPI rules.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-156912",
+    "published": "2026-12-22 16:00:10",
+    "cvss": 10.0,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A vulnerability was determined in Edimax BR-6428NS 1.16. Affected is the function formUploadConfig of the file /bin/webs of the component Web Interface. This manipulation causes missing authentication. Remote exploitation of the attack is possible. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Consumer networking hardware (Edimax) with missing authentication, explicitly excluded by base DPI rules.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-157031",
+    "published": "2026-12-22 02:56:14",
+    "cvss": 9.8,
+    "epss": 0.01004,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Redis-commander 0.7.0 before 1.0.2 contains a missing authentication vulnerability in createApp() that disables authentication when only SSO JWT sign-in is configured without static HTTP Basic credentials. Unauthenticated attackers can call API v3 and legacy routes directly or obtain session tokens via /api/v3/auth/sso or empty-credential signin to read, modify, delete keys and run Redis commands.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.45,
+      "primary_pir": "none",
+      "reason": "Redis management UI with SSO/JWT authentication bypass, but software lacks DPI identity infrastructure nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-140457",
+    "published": "2026-12-22 05:27:53",
+    "cvss": 9.8,
+    "epss": 0.0087,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Missing Authentication for Critical Functionality Vulnerability in Hitachi Replication Manager.\n\nThis issue affects Hitachi Replication Manager: before 9.0.3-00.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Enterprise storage software with boilerplate missing authentication description, no identity/access infrastructure nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-86704",
+    "published": "2026-12-21 06:00:19",
+    "cvss": 9.8,
+    "epss": 0.00186,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "The PasswordFree WordPress plugin before 1.1.8 does not correctly verify the login code on one of its REST routes, allowing unauthenticated attackers to obtain a session for any user of the site, including administrators.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Consumer WordPress plugin with authentication bypass, explicitly excluded by overlay and base DPI rules.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-155815",
+    "published": "2026-12-21 18:29:59",
+    "cvss": 9.8,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "mcp-python-interpreter versions 1.2.4 through 1.2.5 contain a missing authentication vulnerability in the streamable-http and sse transports, which bind to 0.0.0.0:8000 by default and expose the run_python_code tool without any authentication. The run_python_code tool passes caller-supplied Python to eval() and exec() in the server process with full builtins. When the HTTP transport is enabled, as it is by default in the project's Dockerfile with DNS rebinding protection disabled, any unauthenticated network client can complete the MCP handshake and call run_python_code to execute arbitrary code with the privileges of the server process.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "LLM/AI developer tooling with missing authentication, explicitly excluded by base DPI and overlay rules.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-157914",
+    "published": "2026-12-22 15:33:21",
+    "cvss": 9.8,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Lucee before 5.4.4.22 and 6.0 before 6.0.1.1 contains a missing authentication vulnerability in the Admin.cfc invoke() method that lets unauthenticated attackers reach the cfadmin schedule action before password checks. Attackers can call Admin.cfc invoke with any password to create a scheduled task that writes attacker-controlled .cfm files under the web root, then request them to execute code.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Web application server runtime with authentication bypass, lacks identity/access infrastructure nexus or DPI sector relevance.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-156925",
+    "published": "2026-12-21 22:46:00",
+    "cvss": 9.8,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Ikaros 0.11.0 before 1.2.7 contains a missing authentication vulnerability that allows unauthenticated attackers to access Spring Boot Actuator endpoints because /actuator/** requests match no security filter chain. Attackers can read management data, change logger levels, and retrieve the plaintext super-master password from /actuator/logfile to log in to the /console administration interface.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Spring Boot application with actuator exposure, lacks identity/access infrastructure nexus or DPI sector relevance.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-125417",
+    "published": "2026-12-22 11:35:00",
+    "cvss": 9.8,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Improper Authentication vulnerability in Apache NimBLE host security manager.\n\nWhen initiating LE legacy pairing with passkey or OOB authentication, the host accepted a pairing confirm value from the peer before sending its own. During key distribution the host also accepted keys that were not negotiated and did not validate the identity address distributed by the peer. In addition, the host reported a received Pairing Failed PDU with the reserved reason 0 to the application as a successful encryption change. A malicious pairing peer could complete pairing without knowledge of the passkey or OOB data, resulting in a bond flagged as authenticated (MITM protected) with keys known to the attacker, or, even using Just Works pairing, overwrite the stored bond of another, trusted device or replace the keys of a Secure Connections bond while the bond kept its security properties. A peer could also make the application treat a link as encrypted while it was not. Legacy pairing is enabled by default; overwriting bonds requires bonding to be enabled.\n\nThis issue affects Apache NimBLE: through 1.10.0.\n\nUsers are recommended to upgrade to version 1.11.0, which fixes the issue.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Bluetooth LE protocol stack vulnerability, falls under consumer/IoT exclusion with no DPI identity nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-156570",
+    "published": "2026-12-21 14:28:11",
+    "cvss": 9.8,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "gpt4free through 9.2.8 contains a missing authentication vulnerability in the POST /mcp JSON-RPC endpoint that allows unauthenticated remote attackers to execute shell commands via the shell_execute tool. Attackers can send a tools/call request to containerized deployments lacking G4F_API_KEY, where safe mode is disabled, to run arbitrary commands as the container user.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "LLM access tool with missing authentication, explicitly excluded by base DPI and overlay rules.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-157276",
+    "published": "2026-12-22 14:07:45",
+    "cvss": 9.4,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "mcp-memory-service before 11.11.0 contains a missing authentication vulnerability in the SSE transport started by run_sse() that serves /sse and /messages/ without API key or OAuth checks. When MCP_SSE_HOST binds to a non-loopback address, unauthenticated network attackers can call every MCP tool, including memory_harvest and memory_ingest, to read, store, delete memories and read host files.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "LLM/MCP memory service with missing authentication, explicitly excluded by base DPI and overlay rules.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-157277",
+    "published": "2026-12-22 14:07:44",
+    "cvss": 9.4,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "mcp-memory-service before 11.11.0 contains a missing authentication vulnerability in _handle_client_credentials_grant() that issues read-write tokens to any registered confidential client without the owner's API key. Unauthenticated attackers can register a client_credentials client via /oauth/register when MCP_DCR_REGISTRATION_KEY is unset, then obtain tokens to read, modify and delete stored memories.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "LLM/MCP service OAuth client credentials flaw, explicitly excluded by base DPI and overlay rules despite token mechanism.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-157279",
+    "published": "2026-12-22 14:07:42",
+    "cvss": 9.4,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "mcp-memory-service before 11.15.0 contains a missing authentication vulnerability in the mcp-memory-server streamable HTTP entry point that ignores configured API key or OAuth settings. When bound to a non-loopback address via MCP_HTTP_HOST, unauthenticated network attackers can call store_memory, retrieve_memory, list_memories and delete_memory to read, plant and delete memories.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "LLM/MCP service with ignored authentication settings, explicitly excluded by base DPI and overlay rules.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-157907",
+    "published": "2026-12-22 15:33:28",
+    "cvss": 9.2,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "PiGallery2 3.5.2 before 4.0.0 contains an improper authentication vulnerability in OIDCAuthService that maps OIDC logins to local users by the email local-part. Attackers holding an account at the configured OpenID Connect provider with a matching email local-part can complete login at the oidc callback endpoint to impersonate local users, including administrators.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Consumer/hobbyist photo gallery application (PiGallery2) with OIDC mapping flaw - excluded by base Digital Identity consumer software rule.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-157033",
+    "published": "2026-12-22 02:56:12",
+    "cvss": 8.8,
+    "epss": 0.00712,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "OpenSign before 3.3.0 contains a missing authentication vulnerability in the addadmin cloud function that allows unauthenticated attackers to obtain session tokens and create administrator accounts. Attackers can supply an existing user's email to receive a master-key loginAs session token for accounts lacking a contracts_Users profile, or create new contracts_Admin users and organizations.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.4,
+      "primary_pir": "none",
+      "reason": "E-signature application with missing authentication on admin creation - lacks core IdAM or directory service role per overlay.",
+      "fail_open": false
+    }
+  }
+]
