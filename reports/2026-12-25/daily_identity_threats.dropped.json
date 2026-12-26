@@ -1,0 +1,226 @@
+[
+  {
+    "id": "CVE-2026-159194",
+    "published": "2026-12-24 00:12:49",
+    "cvss": 9.9,
+    "epss": 0.0061,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "Forgejo before 15.0.15 and 16.x before 17.0.5 allows execution of an attacker-supplied workflow with a pull_request_target event (with access to repository secrets) because a pull request can be created with an unintended Git reference as a base branch, as exploited in the wild in December 2026.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.3,
+      "primary_pir": "none",
+      "reason": "CI/CD workflow execution in open-source Git platform, lacks identity/access infrastructure or DPI sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-159574",
+    "published": "2026-12-24 20:29:02",
+    "cvss": 8.9,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Argo CD 3.1.0 before 3.4.15, 3.5.0 before 3.5.9, and 3.6.0 before 3.6.3 contains a credential exposure vulnerability that allows unauthenticated attackers to steal stored repository credentials by forging Bitbucket Cloud push webhooks. Attackers knowing the shared X-Hook-UUID value can send payloads to /api/webhook naming an attacker-controlled API host, receiving usernames, passwords, or tokens for any configured repository.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.4,
+      "primary_pir": "none",
+      "reason": "Credential exposure in GitOps CI/CD platform, lacks identity/access infrastructure or DPI sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160024",
+    "published": "2026-12-25 15:31:06",
+    "cvss": 8.8,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Websoft9 before 2.4.7 contains a missing authentication vulnerability in the apphub control-plane API that skips API key checks for /integrations/, /apps/, /settings/ and /host-access/terminal/ws routes. Attackers with code execution in a hosted application container on the shared websoft9 Docker network can call POST /api/integrations/session to obtain Portainer, Gitea and Nginx Proxy Manager admin sessions, use the host terminal websocket, and control the host Docker daemon.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.35,
+      "primary_pir": "none",
+      "reason": "Missing authentication in cloud hosting control panel API, lacks identity/access infrastructure or DPI sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-159508",
+    "published": "2026-12-24 15:46:28",
+    "cvss": 8.7,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "RuView wifi-densepose-sensing-server 0.3.1 through 0.3.4 contains a missing authentication vulnerability in the require_bearer() middleware that leaves streaming endpoints unprotected when RUVIEW_API_TOKEN is set. Unauthenticated network attackers can connect to /ws/sensing or the exempted /api/v1/stream/pose endpoint to read live presence, pose and vital-sign streams.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Missing authentication in fitness/research sensing server, lacks clinical healthcare or DPI identity nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-159350",
+    "published": "2026-12-25 03:30:08",
+    "cvss": 7.3,
+    "epss": 0.00686,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A vulnerability was identified in ImageCMS up to 4.12.1. This affects an unknown function of the file application/third_party/filemanager/config/config.php of the component Bundled Responsive FileManager. Such manipulation of the argument akey leads to missing authentication. The attack may be performed from remote. The exploit is publicly available and might be used. The project was informed of the problem early through an issue report but has not responded yet.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Missing authentication in generic CMS file manager component, lacks identity/access or DPI sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-159336",
+    "published": "2026-12-25 00:30:17",
+    "cvss": 7.3,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A flaw has been found in itsourcecode Stock Management System 1.0. The affected element is an unknown function of the file php_action/core.php. This manipulation causes missing authentication. Remote exploitation of the attack is possible. The exploit has been published and may be used.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Missing authentication in generic inventory management software, lacks finance or DPI identity nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-159295",
+    "published": "2026-12-24 22:15:09",
+    "cvss": 7.3,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A security vulnerability has been detected in D-Link DIR-1260 up to 4.5.2. Affected by this issue is the function cpe_end_point of the file anweb. The manipulation of the argument Password leads to missing authentication. The attack is possible to be carried out remotely. The exploit has been disclosed publicly and may be used.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Missing authentication in consumer home router, explicitly excluded by overlay.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-159283",
+    "published": "2026-12-24 20:00:12",
+    "cvss": 7.3,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A vulnerability was identified in Canner WrenAI GenBI Classic up to 0.29.2. Affected by this vulnerability is the function saveDataSource of the file wren-ui/src/apollo/server/resolvers/projectResolver.ts of the component wren-ui. The manipulation leads to missing authentication. Remote exploitation of the attack is possible. The exploit is publicly available and might be used. Vendor's public security policy explicitly states that the historical WrenAI GenBI app preserved on the legacy/v1 branch (tag v1-final) is not receiving security updates beyond the freeze, so no fix is planned for the affected legacy product line.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Missing authentication in business intelligence analytics tool, lacks identity/access or DPI sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-110953",
+    "published": "2026-12-24 10:30:18",
+    "cvss": 5.5,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A flaw has been found in 777genius agent-teams-ai up to 2.17.10. Affected by this vulnerability is an unknown functionality of the file src/main/services/infrastructure/HttpServer.ts of the component Control Plane. Executing a manipulation can lead to missing authentication. The attack is only possible within the local network. The exploit has been published and may be used.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Niche AI agent framework with local-only missing authentication, no DPI or identity infrastructure nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-159658",
+    "published": "2026-12-25 10:15:13",
+    "cvss": 5.3,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A security flaw has been discovered in emqx neuron 2.13.0/2.13.1/2.14.0/2.14.1/2.15.0. Affected by this vulnerability is the function handle_get_basic_users/handle_get_server_security_policy of the file plugins/restful/cert_handle.c of the component Management REST API. The manipulation of the argument node results in missing authentication. The attack may be performed from remote. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Industrial IoT edge gateway missing authentication, excluded by IIoT/SCADA sector rule.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-159291",
+    "published": "2026-12-24 21:15:18",
+    "cvss": 5.3,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A vulnerability was determined in D-Link DIR-BE3602 1.04-20250721. This affects an unknown function of the file /uhttpd/uhttpd_ubus.so. This manipulation causes improper authentication. The attack may be initiated remotely. The exploit has been publicly disclosed and may be utilized.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Consumer home router improper authentication, excluded by consumer IoT/router rule.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-159285",
+    "published": "2026-12-24 20:30:09",
+    "cvss": 5.3,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A weakness has been identified in Canner WrenAI GenBI Classic 0.29.2. This affects the function get_ask_result of the file wren-ai-service/src/web/v1/routers/ask.py of the component wren-ai-service. This manipulation of the argument query_id causes missing authentication. The attack is possible to be carried out remotely. The exploit has been made available to the public and could be used for attacks. Vendor's public security policy explicitly states that the historical WrenAI GenBI app preserved on the legacy/v1 branch (tag v1-final) is not receiving security updates beyond the freeze, so no fix is planned for the affected legacy product line.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Business intelligence/AI analytics tool missing authentication, no identity or DPI infrastructure nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-159282",
+    "published": "2026-12-24 19:45:08",
+    "cvss": 5.3,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A vulnerability was determined in Canner WrenAI GenBI Classic up to 0.29.2. Affected is the function handler of the file wren-ui/src/pages/api/v1/run_sql.ts of the component wren-ui. Executing a manipulation can lead to missing authentication. The attack may be launched remotely. The exploit has been publicly disclosed and may be utilized. Vendor's public security policy explicitly states that the historical WrenAI GenBI app preserved on the legacy/v1 branch (tag v1-final) is not receiving security updates beyond the freeze, so no fix is planned for the affected legacy product line.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Business intelligence/AI analytics tool missing authentication, no identity or DPI infrastructure nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-149253",
+    "published": "2026-12-24 05:15:28",
+    "cvss": 4.6,
+    "epss": 0.00226,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A vulnerability exists in ASTEMPO SMART plus and in the ポニークリーニング applications for Android and iOS based on it, where credentials are insufficiently protected, and an attacker may be able to obtain credentials stored within the application.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Consumer cleaning service mobile apps with insufficiently protected credentials, excluded by consumer/non-DPI sector rule.",
+      "fail_open": false
+    }
+  }
+]
