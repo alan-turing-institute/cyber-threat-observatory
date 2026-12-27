@@ -1,0 +1,290 @@
+[
+  {
+    "id": "CVE-2026-160235",
+    "published": "2026-12-26 13:28:48",
+    "cvss": 9.8,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Ycode 1.8.0 before 1.43.0 contains an authentication bypass vulnerability in verifyApiAuth() in proxy.ts that fails open when getSupabaseEnvConfig() returns null. Unauthenticated attackers can call protected /ycode/api/* routes on direct-connection configured instances to mint API keys, publish content, upload files, and take over the site builder.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Site builder/low-code platform with auth bypass, lacks DPI identity/access infrastructure nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160190",
+    "published": "2026-12-26 11:18:27",
+    "cvss": 9.4,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Missing authentication for critical function vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass.\n\nThis issue affects Apinizer API GW: before 2027.01.02.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Boilerplate description for API gateway auth bypass with no exploitable detail or DPI sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160088",
+    "published": "2026-12-26 02:04:43",
+    "cvss": 9.2,
+    "epss": 0.00704,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Teable before 2026-11-26T23-38-15Z.4093 contains an improper authentication vulnerability in AppleStrategy.readProfile() that trusts the unsigned user email field in the Apple callback. Unauthenticated attackers can omit the email scope and submit a victim's email to POST /api/auth/apple/callback, taking over any account including the admin.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Auth bypass in Apple OAuth callback for Teable database tool, lacks DPI identity infrastructure nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-105084",
+    "published": "2026-12-26 05:21:04",
+    "cvss": 9.1,
+    "epss": 0.00476,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "translate5 before 7.40.6 enables an obsolete worker API endpoint for background processing.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Translation management system with obsolete API endpoint, no authentication or identity nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160024",
+    "published": "2026-12-25 15:31:06",
+    "cvss": 8.8,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Websoft9 before 2.4.7 contains a missing authentication vulnerability in the apphub control-plane API that skips API key checks for /integrations/, /apps/, /settings/ and /host-access/terminal/ws routes. Attackers with code execution in a hosted application container on the shared websoft9 Docker network can call POST /api/integrations/session to obtain Portainer, Gitea and Nginx Proxy Manager admin sessions, use the host terminal websocket, and control the host Docker daemon.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Missing authentication in Websoft9 hosting control-plane API, lacks core identity/access infrastructure nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-155584",
+    "published": "2026-12-26 16:43:34",
+    "cvss": 8.8,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Joomla Extension - stackideas.com - Unauthenticated access to administrator controllers through the AJAX endpoint in EasyDiscuss extension 1.0.0-5.0.20 - The AJAX endpoint of the site accepted calls to administrator controllers without authentication, token or permission check. Unauthenticated users can change component settings, including code that is output on public pages, and overwrite the custom CSS file of the template. The issue is fixed in version 5.0.21.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Joomla CMS extension with unauthenticated admin access, explicitly excluded as consumer CMS software.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160105",
+    "published": "2026-12-26 02:04:23",
+    "cvss": 8.6,
+    "epss": 0.0027,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Waline @waline/vercel before 1.43.7 contains a host header poisoning vulnerability in requestPasswordReset() that allows unauthenticated attackers to redirect password reset links by supplying a malicious Host header when SERVER_URL is unset. Attackers can request a reset for a known account email so the victim's genuine reset link leaks the login token to an attacker-controlled host, enabling takeover of accounts including administrators.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Host header poisoning in password reset for Waline comment system, lacks DPI identity infrastructure nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-159350",
+    "published": "2026-12-25 03:30:08",
+    "cvss": 7.3,
+    "epss": 0.00686,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A vulnerability was identified in ImageCMS up to 4.12.1. This affects an unknown function of the file application/third_party/filemanager/config/config.php of the component Bundled Responsive FileManager. Such manipulation of the argument akey leads to missing authentication. The attack may be performed from remote. The exploit is publicly available and might be used. The project was informed of the problem early through an issue report but has not responded yet.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "ImageCMS file manager with missing authentication, explicitly excluded as consumer CMS software.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160120",
+    "published": "2026-12-26 02:04:07",
+    "cvss": 7.3,
+    "epss": 0.00361,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Xiu before 0.15.0 contains a missing authentication vulnerability that allows remote unauthenticated attackers to access the HTTP management API bound to all interfaces on port 8000 by default. Attackers can query stream statistics, disconnect clients via /api/kick_off_client, and force outbound connections via /api/start_relay_stream when RTSP relay is enabled.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Missing authentication in a niche RTSP streaming tool with no identity or DPI infrastructure nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-159336",
+    "published": "2026-12-25 00:30:17",
+    "cvss": 7.3,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A flaw has been found in itsourcecode Stock Management System 1.0. The affected element is an unknown function of the file php_action/core.php. This manipulation causes missing authentication. Remote exploitation of the attack is possible. The exploit has been published and may be used.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Missing authentication in a generic PHP stock management script with no identity or DPI relevance.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160078",
+    "published": "2026-12-26 15:15:13",
+    "cvss": 7.3,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A vulnerability was found in Lautaro Angelico WebEngine CMS up to 1.2.7. This vulnerability affects the function changeEmailVerificationProcess/generateAccountRecoveryCode/passwordRecoveryVerificationProcess of the file includes/classes/class.account.php of the component User Account Change Handler. The manipulation of the argument key results in improper authentication. The attack can be executed remotely. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Improper authentication in a generic CMS account recovery handler, excluded as non-DPI identity infrastructure.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-159710",
+    "published": "2026-12-25 07:26:48",
+    "cvss": 6.9,
+    "epss": 0.00665,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "An authorization bypass in the getNotes WebSocket command handler (meshuser.js) in MeshCentral before 1.3.3 allows a remote authenticated user who has the \"Manage Users\" permission and is restricted to specific user groups to read the notes of users outside those groups, including full administrators, by sending a getNotes request with the target user's ID. The setNotes handler enforced this group restriction, but getNotes did not. Notes may contain sensitive information such as credentials.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.45,
+      "primary_pir": "none",
+      "reason": "Authorization bypass in a general remote management platform with weak software fit for core identity/access infrastructure.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160403",
+    "published": "2026-12-26 21:34:47",
+    "cvss": 6.9,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "m3u-editor before 0.14.11 contains a missing authentication vulnerability in NetworkPlaylistController routes that allows unauthenticated attackers to access network playlists and EPG data by supplying integer ids. Attackers can iterate user and integration ids against the playlist.m3u and epg.xml routes to enumerate every user's networks and obtain their network UUID stream URLs.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Missing authentication in a consumer IPTV playlist editor with no identity or DPI infrastructure relevance.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160419",
+    "published": "2026-12-26 21:34:29",
+    "cvss": 6.9,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "AIOStreams 2.34.0 before 2.39.0 contains an improper authentication vulnerability in the DELETE /api/v1/user/sessions route that accepts any non-empty Basic password. Unauthenticated attackers knowing a configuration UUID or alias from its install URL can repeatedly delete all remembered sessions, signing the owner out everywhere.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Improper authentication in a consumer media streaming aggregator with no identity or DPI infrastructure relevance.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160116",
+    "published": "2026-12-26 02:04:11",
+    "cvss": 6.3,
+    "epss": 0.00268,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "xianyu-auto-reply-fix before 2.1.0 contains a missing authentication vulnerability in the api_captcha_remote.py router, which reply_server.py mounts without an authentication dependency. Unauthenticated attackers can list active captcha sessions, read browser screenshots, send mouse events to the Playwright page, and terminate sessions.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Missing authentication in a niche e-commerce automation script with no identity or DPI infrastructure relevance.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-50319",
+    "published": "2026-12-26 04:30:10",
+    "cvss": 6.1,
+    "epss": 0.00131,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A missing authentication vulnerability in the Stellar Cyber Agent Sensor before 6.4.0 allows a local low-privileged user on the host to issue commands to a local control interface, resulting in loss of agent availability and limited disclosure of agent configuration metadata.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Missing authentication on a local endpoint security agent interface with no identity/access or DPI sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160111",
+    "published": "2026-12-26 02:04:17",
+    "cvss": 5.4,
+    "epss": 0.0024,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Mezon before 2.1.10 contains a session fixation vulnerability in appLoader() that allows remote attackers to set a victim's browser session by supplying a token in the deepLinkUrl parameter. Attackers can send a crafted chat page link carrying a session for an attacker-controlled account, causing victims to enter private data readable by the attacker.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.45,
+      "primary_pir": "none",
+      "reason": "Session fixation in a generic chat application with weak software fit for core identity/access infrastructure.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-159658",
+    "published": "2026-12-25 10:15:13",
+    "cvss": 5.3,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A security flaw has been discovered in emqx neuron 2.13.0/2.13.1/2.14.0/2.14.1/2.15.0. Affected by this vulnerability is the function handle_get_basic_users/handle_get_server_security_policy of the file plugins/restful/cert_handle.c of the component Management REST API. The manipulation of the argument node results in missing authentication. The attack may be performed from remote. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Missing authentication in EMQX Neuron (IIoT/edge gateway software), which falls under the explicit industrial/IoT exclusion for Digital Identity and lacks a DPI-relevant identity/access role.",
+      "fail_open": false
+    }
+  }
+]
