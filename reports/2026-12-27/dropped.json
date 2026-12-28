@@ -1,0 +1,3750 @@
+[
+  {
+    "id": "CVE-2026-160464",
+    "identity": {
+      "title": "CVE-2026-160464 GL.iNet AR150/SF1200/S1300/USB150 Ping/Traceroute ping os command injection",
+      "published": "2026-12-27 23:45:09",
+      "modified": "2026-12-27 23:45:09",
+      "description": "A security flaw has been discovered in GL.iNet AR150, SF1200, S1300 and USB150 3.216/3.218. Impacted is an unknown function of the file /api/internet/ping of the component Ping/Traceroute. Performing a manipulation of the argument ping_addr/trace_addr results in os command injection. It is possible to initiate the attack remotely. The exploit has been released to the public and may be used for attacks. The vendor was contacted early about this disclosure."
+    },
+    "cvss": {
+      "base_score": 9.9,
+      "severity": "CRITICAL",
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "LOW",
+      "user_interaction": "NONE",
+      "scope": "CHANGED",
+      "confidentiality_impact": "HIGH",
+      "integrity_impact": "HIGH",
+      "availability_impact": "HIGH",
+      "band": "Critical"
+    },
+    "epss": {
+      "score": null,
+      "percentile": null,
+      "date": null
+    },
+    "exploitation": {
+      "wild_exploited": false,
+      "wild_exploited_sources": [],
+      "wild_exploited_by_vulncheck_kev": false,
+      "vulncheck_kev_date_added": null,
+      "vulncheck_evidence_count": null,
+      "vulncheck_exploit_repo_count": null,
+      "wild_exploited_by_cisa_kev": false,
+      "cisa_kev_date_added": null,
+      "wild_exploited_by_cisa": false,
+      "has_exploit_bulletin": false,
+      "has_exploit_reference": true,
+      "has_public_exploit_provider": false,
+      "has_github_exploit": false,
+      "top_reference_url": "https://github.com/vuln-1/vuln/blob/main/GL.iNet/AR150_V3.216/report-1.md"
+    },
+    "ssvc": {
+      "exploitation": null,
+      "automatable": null,
+      "technical_impact": null,
+      "poc": false
+    },
+    "barriers": {
+      "attack_vector": "NETWORK",
+      "privileges_required": "LOW",
+      "user_interaction": "NONE",
+      "summary": "network, privileges: LOW, user interaction: NONE"
+    },
+    "weakness": {
+      "cwe_ids": [
+        "CWE-77",
+        "CWE-78"
+      ],
+      "cwe_primary": "CWE-77",
+      "cwe_family": "Command Injection",
+      "cwe_names": {
+        "CWE-77": "Improper Neutralization of Special Elements used in a Command ('Command Injection')",
+        "CWE-78": "Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')"
+      }
+    },
+    "software": {
+      "vendors": "GL.iNet,GL.iNet,GL.iNet,GL.iNet",
+      "products": "AR150,SF1200,S1300,USB150",
+      "cpe_uris": "cpe:2.3:h:huawei:ar150:3.216:*:*:*:*:*:*:*,cpe:2.3:h:huawei:ar150:3.218:*:*:*:*:*:*:*,cpe:2.3:h:gl-inet:sf1200:3.216:*:*:*:*:*:*:*,cpe:2.3:h:gl-inet:sf1200:3.218:*:*:*:*:*:*:*,cpe:2.3:h:gl-inet:s1300:3.216:*:*:*:*:*:*:*,cpe:2.3:h:gl-inet:s1300:3.218:*:*:*:*:*:*:*,cpe:2.3:h:gl-inet:usb150:3.216:*:*:*:*:*:*:*,cpe:2.3:h:gl-inet:usb150:3.218:*:*:*:*:*:*:*",
+      "software_map": [],
+      "product_profiles": []
+    },
+    "references": [
+      "https://vuldb.com/cve/CVE-2026-160464",
+      "https://github.com/vuln-1/vuln/blob/main/GL.iNet/AR150_V3.216/report-1.md",
+      "https://vuldb.com/vuln/465790/cti",
+      "https://vuldb.com/vuln/465790",
+      "https://vuldb.com/submit/1113689"
+    ],
+    "sources": {
+      "vulners_href": "https://www.cve.org/CVERecord?id=CVE-2026-160464",
+      "nvd_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160464"
+    },
+    "item_id": "CVE-2026-160464",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Consumer home router firmware with public exploit, explicitly excluded as consumer-only with no enterprise or DPI footprint.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160625",
+    "identity": {
+      "title": "CVE-2026-160625 aegra-cli before 0.14.1 Unauthenticated API Exposure via aegra dev Defaults",
+      "published": "2026-12-27 23:15:18",
+      "modified": "2026-12-27 23:15:18",
+      "description": "Aegra-cli before 0.14.1 contains an insecure default configuration vulnerability in the aegra dev command that binds to 0.0.0.0 with AUTH_TYPE=noop by copying .env.example. Attackers on the same network can access the unauthenticated API, /docs, /openapi.json and /mcp to read and modify assistants, threads and runs and start agent runs."
+    },
+    "cvss": {
+      "base_score": 8.7,
+      "severity": "HIGH",
+      "attack_vector": "ADJACENT",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE",
+      "scope": "UNCHANGED",
+      "confidentiality_impact": "HIGH",
+      "integrity_impact": "HIGH",
+      "availability_impact": "LOW",
+      "band": "High"
+    },
+    "epss": {
+      "score": null,
+      "percentile": null,
+      "date": null
+    },
+    "exploitation": {
+      "wild_exploited": false,
+      "wild_exploited_sources": [],
+      "wild_exploited_by_vulncheck_kev": false,
+      "vulncheck_kev_date_added": null,
+      "vulncheck_evidence_count": null,
+      "vulncheck_exploit_repo_count": null,
+      "wild_exploited_by_cisa_kev": false,
+      "cisa_kev_date_added": null,
+      "wild_exploited_by_cisa": false,
+      "has_exploit_bulletin": false,
+      "has_exploit_reference": true,
+      "has_public_exploit_provider": false,
+      "has_github_exploit": false,
+      "top_reference_url": "https://github.com/aegra/aegra/security/advisories/GHSA-9cj3-3rqf-79m3"
+    },
+    "ssvc": {
+      "exploitation": null,
+      "automatable": null,
+      "technical_impact": null,
+      "poc": false
+    },
+    "barriers": {
+      "attack_vector": "ADJACENT",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE",
+      "summary": "adjacent, privileges: NONE, user interaction: NONE"
+    },
+    "weakness": {
+      "cwe_ids": [
+        "CWE-1188"
+      ],
+      "cwe_primary": "CWE-1188",
+      "cwe_family": null,
+      "cwe_names": {
+        "CWE-1188": "Initialization of a Resource with an Insecure Default"
+      }
+    },
+    "software": {
+      "vendors": "aegra",
+      "products": "aegra-cli",
+      "cpe_uris": null,
+      "software_map": [],
+      "product_profiles": []
+    },
+    "references": [
+      "https://github.com/aegra/aegra/security/advisories/GHSA-9cj3-3rqf-79m3",
+      "https://github.com/aegra/aegra/blob/v0.14.0/.env.example#L49-L52",
+      "https://github.com/aegra/aegra/releases/tag/v0.14.1",
+      "https://github.com/aegra/aegra/blob/v0.14.0/libs/aegra-cli/src/aegra_cli/cli.py#L374-L390",
+      "https://github.com/aegra/aegra/commit/3f9128e417bd22ddbd5f19aec1b7f39b741bd586",
+      "https://www.vulncheck.com/advisories/aegra-cli-before-0.14.1-unauthenticated-api-exposure-via-aegra-dev-defaults"
+    ],
+    "sources": {
+      "vulners_href": "https://www.cve.org/CVERecord?id=CVE-2026-160625",
+      "nvd_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160625"
+    },
+    "item_id": "CVE-2026-160625",
+    "_relevance": {
+      "keep": false,
+      "score": 0.0,
+      "primary_pir": "none",
+      "reason": "barrier_gate: attack vector ADJACENT, no exploitation signal",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160628",
+    "identity": {
+      "title": "CVE-2026-160628 pH7Builder 1.4.0 before 18.5.0 Authentication Bypass via Two-Factor Verification",
+      "published": "2026-12-27 23:15:14",
+      "modified": "2026-12-27 23:15:14",
+      "description": "pH7Builder 1.4.0 before 18.5.0 contains an authentication bypass vulnerability in VerificationCodeFormProcess that trusts the account type from the URL during two-factor verification. Self-registered affiliates with two-factor enabled can complete their password step, then submit an empty-key TOTP code to log in as members or administrators sharing their numeric ID."
+    },
+    "cvss": {
+      "base_score": 8.6,
+      "severity": "HIGH",
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "LOW",
+      "user_interaction": "NONE",
+      "scope": "UNCHANGED",
+      "confidentiality_impact": "HIGH",
+      "integrity_impact": "HIGH",
+      "availability_impact": "NONE",
+      "band": "High"
+    },
+    "epss": {
+      "score": null,
+      "percentile": null,
+      "date": null
+    },
+    "exploitation": {
+      "wild_exploited": false,
+      "wild_exploited_sources": [],
+      "wild_exploited_by_vulncheck_kev": false,
+      "vulncheck_kev_date_added": null,
+      "vulncheck_evidence_count": null,
+      "vulncheck_exploit_repo_count": null,
+      "wild_exploited_by_cisa_kev": false,
+      "cisa_kev_date_added": null,
+      "wild_exploited_by_cisa": false,
+      "has_exploit_bulletin": false,
+      "has_exploit_reference": true,
+      "has_public_exploit_provider": false,
+      "has_github_exploit": false,
+      "top_reference_url": "https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/v18.4.1/_protected/app/system/modules/affiliate/forms/processing/LoginFormProcess.php#L109"
+    },
+    "ssvc": {
+      "exploitation": null,
+      "automatable": null,
+      "technical_impact": null,
+      "poc": false
+    },
+    "barriers": {
+      "attack_vector": "NETWORK",
+      "privileges_required": "LOW",
+      "user_interaction": "NONE",
+      "summary": "network, privileges: LOW, user interaction: NONE"
+    },
+    "weakness": {
+      "cwe_ids": [
+        "CWE-287"
+      ],
+      "cwe_primary": "CWE-287",
+      "cwe_family": null,
+      "cwe_names": {
+        "CWE-287": "Improper Authentication"
+      }
+    },
+    "software": {
+      "vendors": "ph7software",
+      "products": "ph7builder",
+      "cpe_uris": "cpe:2.3:a:ph7software:ph7builder:*:*:*:*:*:*:*:*",
+      "software_map": [],
+      "product_profiles": [
+        {
+          "product_id": "ph7software:ph7builder",
+          "role": "primary",
+          "card": "ph7builder by ph7software (community_project, small). application. Does: web/cms, collaboration/chat_video. Built with php (memory-safe). Frameworks: other. Deployed as on_prem_server. Typically internet_facing_by_design. Interfaces: web_ui, admin_console, rest_api, network_service. Auth: local_accounts. Built-in controls: mfa, rbac, rate_limiting. Typical compensating controls: waf, admin_interface_restriction. Profile: llm:analyst, 2026-12, high/medium.",
+          "network_position": "internet_facing_by_design",
+          "product_type": "application",
+          "languages": [
+            "php"
+          ],
+          "function": [
+            "web/cms",
+            "collaboration/chat_video"
+          ]
+        }
+      ]
+    },
+    "references": [
+      "https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/v18.4.1/_protected/app/system/modules/affiliate/forms/processing/LoginFormProcess.php#L109",
+      "https://www.vulncheck.com/advisories/ph7builder-1.4.0-before-18.5.0-authentication-bypass-via-two-factor-verification",
+      "https://github.com/pH7Software/pH7-Social-Dating-CMS/releases/tag/v18.5.0",
+      "https://github.com/pH7Software/pH7-Social-Dating-CMS/commit/e80c009557409761b150c11749ad8dc639033b4c",
+      "https://github.com/pH7Software/pH7-Social-Dating-CMS/commit/61b3ff7cb623e7072d45de2103c54ea9811cd902",
+      "https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/v18.4.1/_protected/app/system/modules/two-factor-auth/forms/processing/VerificationCodeFormProcess.php#L34-L66"
+    ],
+    "sources": {
+      "vulners_href": "https://www.cve.org/CVERecord?id=CVE-2026-160628",
+      "nvd_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160628"
+    },
+    "item_id": "CVE-2026-160628",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Consumer dating site CMS with authentication bypass, lacks enterprise or DPI footprint.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160629",
+    "identity": {
+      "title": "CVE-2026-160629 pH7Builder before 19.4.0 Missing Authorization via Mail Search where Parameter",
+      "published": "2026-12-27 23:15:13",
+      "modified": "2026-12-27 23:15:13",
+      "description": "pH7Builder before 19.4.0 contains a missing authorization vulnerability in MailModel::search() that allows authenticated members to read other members' private messages via the where parameter. Attackers can request /mail/main/result/ with a search term and a where value such as 0 to list messages between other members and recover full bodies character by character."
+    },
+    "cvss": {
+      "base_score": 7.1,
+      "severity": "HIGH",
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "LOW",
+      "user_interaction": "NONE",
+      "scope": "UNCHANGED",
+      "confidentiality_impact": "HIGH",
+      "integrity_impact": "NONE",
+      "availability_impact": "NONE",
+      "band": "High"
+    },
+    "epss": {
+      "score": null,
+      "percentile": null,
+      "date": null
+    },
+    "exploitation": {
+      "wild_exploited": false,
+      "wild_exploited_sources": [],
+      "wild_exploited_by_vulncheck_kev": false,
+      "vulncheck_kev_date_added": null,
+      "vulncheck_evidence_count": null,
+      "vulncheck_exploit_repo_count": null,
+      "wild_exploited_by_cisa_kev": false,
+      "cisa_kev_date_added": null,
+      "wild_exploited_by_cisa": false,
+      "has_exploit_bulletin": false,
+      "has_exploit_reference": true,
+      "has_public_exploit_provider": false,
+      "has_github_exploit": false,
+      "top_reference_url": "https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/v19.3.3/_protected/app/system/modules/mail/controllers/MainController.php#L279-L295"
+    },
+    "ssvc": {
+      "exploitation": null,
+      "automatable": null,
+      "technical_impact": null,
+      "poc": false
+    },
+    "barriers": {
+      "attack_vector": "NETWORK",
+      "privileges_required": "LOW",
+      "user_interaction": "NONE",
+      "summary": "network, privileges: LOW, user interaction: NONE"
+    },
+    "weakness": {
+      "cwe_ids": [
+        "CWE-862"
+      ],
+      "cwe_primary": "CWE-862",
+      "cwe_family": null,
+      "cwe_names": {
+        "CWE-862": "Missing Authorization"
+      }
+    },
+    "software": {
+      "vendors": "ph7software",
+      "products": "ph7builder",
+      "cpe_uris": "cpe:2.3:a:ph7software:ph7builder:*:*:*:*:*:*:*:*",
+      "software_map": [],
+      "product_profiles": [
+        {
+          "product_id": "ph7software:ph7builder",
+          "role": "primary",
+          "card": "ph7builder by ph7software (community_project, small). application. Does: web/cms, collaboration/chat_video. Built with php (memory-safe). Frameworks: other. Deployed as on_prem_server. Typically internet_facing_by_design. Interfaces: web_ui, admin_console, rest_api, network_service. Auth: local_accounts. Built-in controls: mfa, rbac, rate_limiting. Typical compensating controls: waf, admin_interface_restriction. Profile: llm:analyst, 2026-12, high/medium.",
+          "network_position": "internet_facing_by_design",
+          "product_type": "application",
+          "languages": [
+            "php"
+          ],
+          "function": [
+            "web/cms",
+            "collaboration/chat_video"
+          ]
+        }
+      ]
+    },
+    "references": [
+      "https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/v19.3.3/_protected/app/system/modules/mail/controllers/MainController.php#L279-L295",
+      "https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/v19.3.3/_protected/app/system/modules/mail/models/MailModel.php#L244-L276",
+      "https://www.vulncheck.com/advisories/ph7builder-before-19.4.0-missing-authorization-via-mail-search-where-parameter",
+      "https://github.com/pH7Software/pH7-Social-Dating-CMS/releases/tag/v19.4.0",
+      "https://github.com/pH7Software/pH7-Social-Dating-CMS/commit/9ec79d60c2d1d16d8652b9b15c0bf6b8a8e31edf"
+    ],
+    "sources": {
+      "vulners_href": "https://www.cve.org/CVERecord?id=CVE-2026-160629",
+      "nvd_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160629"
+    },
+    "item_id": "CVE-2026-160629",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Consumer dating site CMS with missing authorization flaw, no enterprise or DPI nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160630",
+    "identity": {
+      "title": "CVE-2026-160630 pH7Builder 14.3.6 before 18.6.0 Web Cache Poisoning via Host Header",
+      "published": "2026-12-27 23:15:12",
+      "modified": "2026-12-27 23:15:12",
+      "description": "pH7Builder 14.3.6 before 18.6.0 contains a web cache poisoning vulnerability that allows unauthenticated attackers to store attacker-controlled URLs by forging the HTTP Host header. Attackers can send one request to pages such as /forgot/user, poisoning Uri::get() cached URLs so later visitors' login forms post credentials to the attacker's host."
+    },
+    "cvss": {
+      "base_score": 7.1,
+      "severity": "HIGH",
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "REQUIRED",
+      "scope": "UNCHANGED",
+      "confidentiality_impact": "HIGH",
+      "integrity_impact": "LOW",
+      "availability_impact": "NONE",
+      "band": "High"
+    },
+    "epss": {
+      "score": null,
+      "percentile": null,
+      "date": null
+    },
+    "exploitation": {
+      "wild_exploited": false,
+      "wild_exploited_sources": [],
+      "wild_exploited_by_vulncheck_kev": false,
+      "vulncheck_kev_date_added": null,
+      "vulncheck_evidence_count": null,
+      "vulncheck_exploit_repo_count": null,
+      "wild_exploited_by_cisa_kev": false,
+      "cisa_kev_date_added": null,
+      "wild_exploited_by_cisa": false,
+      "has_exploit_bulletin": false,
+      "has_exploit_reference": true,
+      "has_public_exploit_provider": false,
+      "has_github_exploit": false,
+      "top_reference_url": "https://github.com/pH7Software/pH7-Social-Dating-CMS/releases/tag/v18.6.0"
+    },
+    "ssvc": {
+      "exploitation": null,
+      "automatable": null,
+      "technical_impact": null,
+      "poc": false
+    },
+    "barriers": {
+      "attack_vector": "NETWORK",
+      "privileges_required": "NONE",
+      "user_interaction": "REQUIRED",
+      "summary": "network, privileges: NONE, user interaction: REQUIRED"
+    },
+    "weakness": {
+      "cwe_ids": [
+        "CWE-349"
+      ],
+      "cwe_primary": "CWE-349",
+      "cwe_family": null,
+      "cwe_names": {
+        "CWE-349": "Acceptance of Extraneous Untrusted Data With Trusted Data"
+      }
+    },
+    "software": {
+      "vendors": "ph7software",
+      "products": "ph7builder",
+      "cpe_uris": "cpe:2.3:a:ph7software:ph7builder:*:*:*:*:*:*:*:*",
+      "software_map": [],
+      "product_profiles": [
+        {
+          "product_id": "ph7software:ph7builder",
+          "role": "primary",
+          "card": "ph7builder by ph7software (community_project, small). application. Does: web/cms, collaboration/chat_video. Built with php (memory-safe). Frameworks: other. Deployed as on_prem_server. Typically internet_facing_by_design. Interfaces: web_ui, admin_console, rest_api, network_service. Auth: local_accounts. Built-in controls: mfa, rbac, rate_limiting. Typical compensating controls: waf, admin_interface_restriction. Profile: llm:analyst, 2026-12, high/medium.",
+          "network_position": "internet_facing_by_design",
+          "product_type": "application",
+          "languages": [
+            "php"
+          ],
+          "function": [
+            "web/cms",
+            "collaboration/chat_video"
+          ]
+        }
+      ]
+    },
+    "references": [
+      "https://github.com/pH7Software/pH7-Social-Dating-CMS/releases/tag/v18.6.0",
+      "https://www.vulncheck.com/advisories/ph7builder-14.3.6-before-18.6.0-web-cache-poisoning-via-host-header",
+      "https://github.com/pH7Software/pH7-Social-Dating-CMS/commit/8542596e47e83a33e640d621f5d2bfb197eb9ea3",
+      "https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/v18.5.1/_protected/framework/Mvc/Router/Uri.class.php#L79-L124",
+      "https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/v18.5.1/_install/data/configs/constants.php#L28-L85"
+    ],
+    "sources": {
+      "vulners_href": "https://www.cve.org/CVERecord?id=CVE-2026-160630",
+      "nvd_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160630"
+    },
+    "item_id": "CVE-2026-160630",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Consumer dating site CMS with web cache poisoning, lacks enterprise or DPI footprint.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160634",
+    "identity": {
+      "title": "CVE-2026-160634 pH7Builder before 18.2.0 Payment Bypass via Inverted 2Checkout Signature Check",
+      "published": "2026-12-27 23:15:07",
+      "modified": "2026-12-27 23:15:07",
+      "description": "pH7Builder before 18.2.0 contains an improper signature verification vulnerability in TwoCheckOut::valid() that accepts payment callbacks whose computed MD5 signature does not match the key parameter. Authenticated members can POST to /payment/main/process/2co with any incorrect key and chosen cart_order_id, even when 2Checkout is disabled, to obtain paid membership without payment."
+    },
+    "cvss": {
+      "base_score": 7.1,
+      "severity": "HIGH",
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "LOW",
+      "user_interaction": "NONE",
+      "scope": "UNCHANGED",
+      "confidentiality_impact": "NONE",
+      "integrity_impact": "HIGH",
+      "availability_impact": "NONE",
+      "band": "High"
+    },
+    "epss": {
+      "score": null,
+      "percentile": null,
+      "date": null
+    },
+    "exploitation": {
+      "wild_exploited": false,
+      "wild_exploited_sources": [],
+      "wild_exploited_by_vulncheck_kev": false,
+      "vulncheck_kev_date_added": null,
+      "vulncheck_evidence_count": null,
+      "vulncheck_exploit_repo_count": null,
+      "wild_exploited_by_cisa_kev": false,
+      "cisa_kev_date_added": null,
+      "wild_exploited_by_cisa": false,
+      "has_exploit_bulletin": false,
+      "has_exploit_reference": true,
+      "has_public_exploit_provider": false,
+      "has_github_exploit": false,
+      "top_reference_url": "https://github.com/pH7Software/pH7-Social-Dating-CMS/commit/dc2f4e8127414e745c92c1da226862746a1db29e"
+    },
+    "ssvc": {
+      "exploitation": null,
+      "automatable": null,
+      "technical_impact": null,
+      "poc": false
+    },
+    "barriers": {
+      "attack_vector": "NETWORK",
+      "privileges_required": "LOW",
+      "user_interaction": "NONE",
+      "summary": "network, privileges: LOW, user interaction: NONE"
+    },
+    "weakness": {
+      "cwe_ids": [
+        "CWE-347"
+      ],
+      "cwe_primary": "CWE-347",
+      "cwe_family": null,
+      "cwe_names": {
+        "CWE-347": "Improper Verification of Cryptographic Signature"
+      }
+    },
+    "software": {
+      "vendors": "ph7software",
+      "products": "ph7builder",
+      "cpe_uris": "cpe:2.3:a:ph7software:ph7builder:*:*:*:*:*:*:*:*",
+      "software_map": [],
+      "product_profiles": [
+        {
+          "product_id": "ph7software:ph7builder",
+          "role": "primary",
+          "card": "ph7builder by ph7software (community_project, small). application. Does: web/cms, collaboration/chat_video. Built with php (memory-safe). Frameworks: other. Deployed as on_prem_server. Typically internet_facing_by_design. Interfaces: web_ui, admin_console, rest_api, network_service. Auth: local_accounts. Built-in controls: mfa, rbac, rate_limiting. Typical compensating controls: waf, admin_interface_restriction. Profile: llm:analyst, 2026-12, high/medium.",
+          "network_position": "internet_facing_by_design",
+          "product_type": "application",
+          "languages": [
+            "php"
+          ],
+          "function": [
+            "web/cms",
+            "collaboration/chat_video"
+          ]
+        }
+      ]
+    },
+    "references": [
+      "https://github.com/pH7Software/pH7-Social-Dating-CMS/commit/dc2f4e8127414e745c92c1da226862746a1db29e",
+      "https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/v18.1.0/_protected/framework/Payment/Gateway/Api/TwoCheckOut.class.php#L94-L102",
+      "https://www.vulncheck.com/advisories/ph7builder-before-18.2.0-payment-bypass-via-inverted-2checkout-signature-check",
+      "https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/v18.1.0/_protected/app/system/modules/payment/controllers/MainController.php#L137-L139",
+      "https://github.com/pH7Software/pH7-Social-Dating-CMS/releases/tag/v18.2.0"
+    ],
+    "sources": {
+      "vulners_href": "https://www.cve.org/CVERecord?id=CVE-2026-160634",
+      "nvd_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160634"
+    },
+    "item_id": "CVE-2026-160634",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Consumer dating site CMS with payment bypass, no enterprise or financial sector footprint.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160320",
+    "identity": {
+      "title": "CVE-2026-160320",
+      "published": "2026-12-27 22:00:09",
+      "modified": "2026-12-27 22:19:01",
+      "description": "A flaw has been found in QiYou iYouInstaller 7.2.0.187. Affected by this vulnerability is the function sub_140001754 in the library JYWinRing0.sys of the component Kernel-Mode Driver. Executing a manipulation of the argument PhysicalAddress/AlignNumer/AlignSize can lead to improper access controls. It is possible to launch the attack on the local host. The vendor announced early, that they \"aim to complete remediation and publish the fixed version by November 18, 2026.\""
+    },
+    "cvss": {
+      "base_score": 8.8,
+      "severity": "HIGH",
+      "attack_vector": "LOCAL",
+      "attack_complexity": "LOW",
+      "privileges_required": "LOW",
+      "user_interaction": "NONE",
+      "scope": "CHANGED",
+      "confidentiality_impact": "HIGH",
+      "integrity_impact": "HIGH",
+      "availability_impact": "HIGH",
+      "band": "High"
+    },
+    "epss": {
+      "score": null,
+      "percentile": null,
+      "date": null
+    },
+    "exploitation": {
+      "wild_exploited": false,
+      "wild_exploited_sources": [],
+      "wild_exploited_by_vulncheck_kev": false,
+      "vulncheck_kev_date_added": null,
+      "vulncheck_evidence_count": null,
+      "vulncheck_exploit_repo_count": null,
+      "wild_exploited_by_cisa_kev": false,
+      "cisa_kev_date_added": null,
+      "wild_exploited_by_cisa": false,
+      "has_exploit_bulletin": false,
+      "has_exploit_reference": false,
+      "has_public_exploit_provider": false,
+      "has_github_exploit": false,
+      "top_reference_url": "https://vuldb.com/vuln/465587/cti"
+    },
+    "ssvc": {
+      "exploitation": null,
+      "automatable": null,
+      "technical_impact": null,
+      "poc": false
+    },
+    "barriers": {
+      "attack_vector": "LOCAL",
+      "privileges_required": "LOW",
+      "user_interaction": "NONE",
+      "summary": "local, privileges: LOW, user interaction: NONE"
+    },
+    "weakness": {
+      "cwe_ids": [
+        "CWE-266",
+        "CWE-284"
+      ],
+      "cwe_primary": "CWE-266",
+      "cwe_family": null,
+      "cwe_names": {
+        "CWE-266": "Incorrect Privilege Assignment",
+        "CWE-284": "Improper Access Control"
+      }
+    },
+    "software": {
+      "vendors": "QiYou",
+      "products": "iYouInstaller",
+      "cpe_uris": null,
+      "software_map": [],
+      "product_profiles": []
+    },
+    "references": [
+      "https://vuldb.com/vuln/465587/cti",
+      "https://vuldb.com/cve/CVE-2026-160320",
+      "https://vuldb.com/submit/1000611",
+      "https://vuldb.com/vuln/465587"
+    ],
+    "sources": {
+      "vulners_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160320",
+      "nvd_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160320"
+    },
+    "item_id": "CVE-2026-160320",
+    "_relevance": {
+      "keep": false,
+      "score": 0.0,
+      "primary_pir": "none",
+      "reason": "barrier_gate: attack vector LOCAL, no exploitation signal",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160317",
+    "identity": {
+      "title": "CVE-2026-160317",
+      "published": "2026-12-27 21:45:10",
+      "modified": "2026-12-27 22:19:00",
+      "description": "A vulnerability was detected in Tektronix Series DPO up to 2.24.4/2.26.13/2.28.19. Affected is an unknown function of the component SetSFPAdapterInfo daemon. Performing a manipulation results in os command injection. Remote exploitation of the attack is possible. Upgrading to version 2.30.14 is able to address this issue. It is advisable to upgrade the affected component."
+    },
+    "cvss": {
+      "base_score": 10.0,
+      "severity": "CRITICAL",
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE",
+      "scope": "CHANGED",
+      "confidentiality_impact": "HIGH",
+      "integrity_impact": "HIGH",
+      "availability_impact": "HIGH",
+      "band": "Critical"
+    },
+    "epss": {
+      "score": null,
+      "percentile": null,
+      "date": null
+    },
+    "exploitation": {
+      "wild_exploited": false,
+      "wild_exploited_sources": [],
+      "wild_exploited_by_vulncheck_kev": false,
+      "vulncheck_kev_date_added": null,
+      "vulncheck_evidence_count": null,
+      "vulncheck_exploit_repo_count": null,
+      "wild_exploited_by_cisa_kev": false,
+      "cisa_kev_date_added": null,
+      "wild_exploited_by_cisa": false,
+      "has_exploit_bulletin": false,
+      "has_exploit_reference": false,
+      "has_public_exploit_provider": false,
+      "has_github_exploit": false,
+      "top_reference_url": "https://vuldb.com/cve/CVE-2026-160317"
+    },
+    "ssvc": {
+      "exploitation": null,
+      "automatable": null,
+      "technical_impact": null,
+      "poc": false
+    },
+    "barriers": {
+      "attack_vector": "NETWORK",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE",
+      "summary": "network, privileges: NONE, user interaction: NONE"
+    },
+    "weakness": {
+      "cwe_ids": [
+        "CWE-77",
+        "CWE-78"
+      ],
+      "cwe_primary": "CWE-77",
+      "cwe_family": "Command Injection",
+      "cwe_names": {
+        "CWE-77": "Improper Neutralization of Special Elements used in a Command ('Command Injection')",
+        "CWE-78": "Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')"
+      }
+    },
+    "software": {
+      "vendors": "Tektronix",
+      "products": "Series DPO",
+      "cpe_uris": null,
+      "software_map": [],
+      "product_profiles": []
+    },
+    "references": [
+      "https://vuldb.com/cve/CVE-2026-160317",
+      "https://download.tek.com/document/TEK-PSA-004-122026.pdf?_gl=1*317v9o*_gcl_au*MTQxNDA3NTU4NC4xNzkwMDg3NzM5LjI4OTc2NzkwNi4xNzk3Mjc1MzA1LjE3OTcyNzUzMDQ.*_ga*OTIyNTU2NDY5LjE3NTAyODI4ODg.*_ga_1HMYS1JH9M*czE3OTczNzc1ODEkbzM2MyRnMSR0MTc5NzM3ODUzNyRqMjAkbDAkaDAk",
+      "https://vuldb.com/vuln/465586",
+      "https://vuldb.com/submit/1167428",
+      "https://www.tek.com/en/support/software/firmware/7-series-dpo-nonwindows-firmware-v23014",
+      "https://vuldb.com/vuln/465586/cti"
+    ],
+    "sources": {
+      "vulners_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160317",
+      "nvd_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160317"
+    },
+    "item_id": "CVE-2026-160317",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Industrial test equipment (oscilloscope firmware) with no enterprise IT or DPI footprint.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160314",
+    "identity": {
+      "title": "CVE-2026-160314",
+      "published": "2026-12-27 21:00:14",
+      "modified": "2026-12-27 21:18:02",
+      "description": "A security flaw has been discovered in SourceCodester Internet Cafe Management System 1.0. The impacted element is the function require_admin of the file app/login.php of the component Login Page. The manipulation of the argument username/password results in use of default credentials. The attack can be launched remotely. The exploit has been released to the public and may be used for attacks."
+    },
+    "cvss": {
+      "base_score": 7.3,
+      "severity": "HIGH",
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE",
+      "scope": "UNCHANGED",
+      "confidentiality_impact": "LOW",
+      "integrity_impact": "LOW",
+      "availability_impact": "LOW",
+      "band": "High"
+    },
+    "epss": {
+      "score": null,
+      "percentile": null,
+      "date": null
+    },
+    "exploitation": {
+      "wild_exploited": false,
+      "wild_exploited_sources": [],
+      "wild_exploited_by_vulncheck_kev": false,
+      "vulncheck_kev_date_added": null,
+      "vulncheck_evidence_count": null,
+      "vulncheck_exploit_repo_count": null,
+      "wild_exploited_by_cisa_kev": false,
+      "cisa_kev_date_added": null,
+      "wild_exploited_by_cisa": false,
+      "has_exploit_bulletin": false,
+      "has_exploit_reference": false,
+      "has_public_exploit_provider": false,
+      "has_github_exploit": false,
+      "top_reference_url": "https://www.sourcecodester.com/"
+    },
+    "ssvc": {
+      "exploitation": null,
+      "automatable": null,
+      "technical_impact": null,
+      "poc": false
+    },
+    "barriers": {
+      "attack_vector": "NETWORK",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE",
+      "summary": "network, privileges: NONE, user interaction: NONE"
+    },
+    "weakness": {
+      "cwe_ids": [
+        "CWE-1392"
+      ],
+      "cwe_primary": "CWE-1392",
+      "cwe_family": null,
+      "cwe_names": {
+        "CWE-1392": "Use of Default Credentials"
+      }
+    },
+    "software": {
+      "vendors": "SourceCodester",
+      "products": "Internet Cafe Management System",
+      "cpe_uris": "cpe:2.3:a:sourcecodester:internet_cafe_management_system:1.0:*:*:*:*:*:*:*",
+      "software_map": [],
+      "product_profiles": []
+    },
+    "references": [
+      "https://www.sourcecodester.com/",
+      "https://vuldb.com/cve/CVE-2026-160314",
+      "https://vuldb.com/vuln/465583/cti",
+      "https://vuldb.com/vuln/465583",
+      "https://vuldb.com/submit/1166081"
+    ],
+    "sources": {
+      "vulners_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160314",
+      "nvd_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160314"
+    },
+    "item_id": "CVE-2026-160314",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Niche internet cafe management software with default credentials, lacking enterprise or DPI footprint.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160591",
+    "identity": {
+      "title": "CVE-2026-160591",
+      "published": "2026-12-27 20:00:28",
+      "modified": "2026-12-27 20:19:40",
+      "description": "Vim is an open source, command line text editor. Prior to 9.2.1608, a key code (t_xx or a <key> name) can be set from a modeline or in the sandbox, even with 'modelinestrict', so a crafted file can turn the responses the terminal sends by itself into key presses and execute commands when the file is opened."
+    },
+    "cvss": {
+      "base_score": 8.5,
+      "severity": "HIGH",
+      "attack_vector": "LOCAL",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "PASSIVE",
+      "scope": null,
+      "confidentiality_impact": "HIGH",
+      "integrity_impact": "HIGH",
+      "availability_impact": "HIGH",
+      "band": "High"
+    },
+    "epss": {
+      "score": null,
+      "percentile": null,
+      "date": null
+    },
+    "exploitation": {
+      "wild_exploited": false,
+      "wild_exploited_sources": [],
+      "wild_exploited_by_vulncheck_kev": false,
+      "vulncheck_kev_date_added": null,
+      "vulncheck_evidence_count": null,
+      "vulncheck_exploit_repo_count": null,
+      "wild_exploited_by_cisa_kev": false,
+      "cisa_kev_date_added": null,
+      "wild_exploited_by_cisa": false,
+      "has_exploit_bulletin": false,
+      "has_exploit_reference": true,
+      "has_public_exploit_provider": false,
+      "has_github_exploit": false,
+      "top_reference_url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh"
+    },
+    "ssvc": {
+      "exploitation": null,
+      "automatable": null,
+      "technical_impact": null,
+      "poc": false
+    },
+    "barriers": {
+      "attack_vector": "LOCAL",
+      "privileges_required": "NONE",
+      "user_interaction": "PASSIVE",
+      "summary": "local, privileges: NONE, user interaction: PASSIVE"
+    },
+    "weakness": {
+      "cwe_ids": [
+        "CWE-78"
+      ],
+      "cwe_primary": "CWE-78",
+      "cwe_family": "Command Injection",
+      "cwe_names": {
+        "CWE-78": "Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')"
+      }
+    },
+    "software": {
+      "vendors": "Vim",
+      "products": "Vim",
+      "cpe_uris": null,
+      "software_map": [
+        {
+          "key": "vim:vim",
+          "vendor": "vim",
+          "product": "vim",
+          "source": "cna_vendor_product",
+          "sample_cpe": null,
+          "category": null,
+          "platform": null,
+          "surface": null,
+          "tags": null
+        }
+      ],
+      "product_profiles": [
+        {
+          "product_id": "vim:vim",
+          "role": "primary",
+          "card": "Vim by Vim (community_project, small). application. Does: consumer/productivity. Built with c_cpp (not memory-safe). Deployed as desktop. Typically endpoint. Interfaces: cli, network_service, file_parser. Auth: none. Runs as user. Profile: llm:analyst, 2026-12, high/medium.",
+          "network_position": "endpoint",
+          "product_type": "application",
+          "languages": [
+            "c_cpp"
+          ],
+          "function": [
+            "consumer/productivity"
+          ]
+        }
+      ]
+    },
+    "references": [
+      "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "https://github.com/vim/vim/commit/d94aed75ce6b32b93d5f76e8a748ae1fd93ef268"
+    ],
+    "sources": {
+      "vulners_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160591",
+      "nvd_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160591"
+    },
+    "item_id": "CVE-2026-160591",
+    "_relevance": {
+      "keep": false,
+      "score": 0.0,
+      "primary_pir": "none",
+      "reason": "barrier_gate: attack vector LOCAL, no exploitation signal",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160247",
+    "identity": {
+      "title": "CVE-2026-160247",
+      "published": "2026-12-27 19:00:13",
+      "modified": "2026-12-27 19:18:12",
+      "description": "A security flaw has been discovered in arajajyothibabu College-Management-System up to b6a5f5876ae3009648bd3c3a87773ad43fc4c2b4. The affected element is an unknown function of the file viewletter.php of the component Student Letter Viewer. Performing a manipulation of the argument ID results in sql injection. The attack is possible to be carried out remotely. The exploit has been released to the public and may be used for attacks. This product adopts a rolling release strategy to maintain continuous delivery. Therefore, version details for affected or updated releases cannot be specified. The project was informed of the problem early through an issue report but has not responded yet."
+    },
+    "cvss": {
+      "base_score": 7.3,
+      "severity": "HIGH",
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE",
+      "scope": "UNCHANGED",
+      "confidentiality_impact": "LOW",
+      "integrity_impact": "LOW",
+      "availability_impact": "LOW",
+      "band": "High"
+    },
+    "epss": {
+      "score": null,
+      "percentile": null,
+      "date": null
+    },
+    "exploitation": {
+      "wild_exploited": false,
+      "wild_exploited_sources": [],
+      "wild_exploited_by_vulncheck_kev": false,
+      "vulncheck_kev_date_added": null,
+      "vulncheck_evidence_count": null,
+      "vulncheck_exploit_repo_count": null,
+      "wild_exploited_by_cisa_kev": false,
+      "cisa_kev_date_added": null,
+      "wild_exploited_by_cisa": false,
+      "has_exploit_bulletin": false,
+      "has_exploit_reference": true,
+      "has_public_exploit_provider": false,
+      "has_github_exploit": false,
+      "top_reference_url": "https://github.com/arajajyothibabu/College-Management-System/issues/1"
+    },
+    "ssvc": {
+      "exploitation": null,
+      "automatable": null,
+      "technical_impact": null,
+      "poc": false
+    },
+    "barriers": {
+      "attack_vector": "NETWORK",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE",
+      "summary": "network, privileges: NONE, user interaction: NONE"
+    },
+    "weakness": {
+      "cwe_ids": [
+        "CWE-74",
+        "CWE-89"
+      ],
+      "cwe_primary": "CWE-74",
+      "cwe_family": "Injection",
+      "cwe_names": {
+        "CWE-74": "Improper Neutralization of Special Elements in Output Used by a Downstream Component ('Injection')",
+        "CWE-89": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+      }
+    },
+    "software": {
+      "vendors": "arajajyothibabu",
+      "products": "College-Management-System",
+      "cpe_uris": null,
+      "software_map": [],
+      "product_profiles": []
+    },
+    "references": [
+      "https://github.com/arajajyothibabu/College-Management-System/issues/1",
+      "https://vuldb.com/submit/1165866",
+      "https://vuldb.com/vuln/465538/cti",
+      "https://vuldb.com/cve/CVE-2026-160247",
+      "https://vuldb.com/vuln/465538",
+      "https://github.com/arajajyothibabu/College-Management-System/"
+    ],
+    "sources": {
+      "vulners_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160247",
+      "nvd_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160247"
+    },
+    "item_id": "CVE-2026-160247",
+    "_relevance": {
+      "keep": false,
+      "score": 0.3,
+      "primary_pir": "none",
+      "reason": "Niche education management system with SQL injection lacks broad enterprise or DPI footprint despite public exploit.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160246",
+    "identity": {
+      "title": "CVE-2026-160246",
+      "published": "2026-12-27 18:45:09",
+      "modified": "2026-12-27 19:18:12",
+      "description": "A vulnerability was determined in arajajyothibabu College-Management-System up to b6a5f5876ae3009648bd3c3a87773ad43fc4c2b4. This issue affects some unknown processing of the file studentlogin.php of the component Student Login Handler. This manipulation of the argument uname causes sql injection. Remote exploitation of the attack is possible. The exploit has been publicly disclosed and may be utilized. This product follows a rolling release approach for continuous delivery, so version details for affected or updated releases are not provided. The project was informed of the problem early through an issue report but has not responded yet."
+    },
+    "cvss": {
+      "base_score": 7.3,
+      "severity": "HIGH",
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE",
+      "scope": "UNCHANGED",
+      "confidentiality_impact": "LOW",
+      "integrity_impact": "LOW",
+      "availability_impact": "LOW",
+      "band": "High"
+    },
+    "epss": {
+      "score": null,
+      "percentile": null,
+      "date": null
+    },
+    "exploitation": {
+      "wild_exploited": false,
+      "wild_exploited_sources": [],
+      "wild_exploited_by_vulncheck_kev": false,
+      "vulncheck_kev_date_added": null,
+      "vulncheck_evidence_count": null,
+      "vulncheck_exploit_repo_count": null,
+      "wild_exploited_by_cisa_kev": false,
+      "cisa_kev_date_added": null,
+      "wild_exploited_by_cisa": false,
+      "has_exploit_bulletin": false,
+      "has_exploit_reference": true,
+      "has_public_exploit_provider": false,
+      "has_github_exploit": false,
+      "top_reference_url": "https://github.com/arajajyothibabu/College-Management-System/"
+    },
+    "ssvc": {
+      "exploitation": null,
+      "automatable": null,
+      "technical_impact": null,
+      "poc": false
+    },
+    "barriers": {
+      "attack_vector": "NETWORK",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE",
+      "summary": "network, privileges: NONE, user interaction: NONE"
+    },
+    "weakness": {
+      "cwe_ids": [
+        "CWE-74",
+        "CWE-89"
+      ],
+      "cwe_primary": "CWE-74",
+      "cwe_family": "Injection",
+      "cwe_names": {
+        "CWE-74": "Improper Neutralization of Special Elements in Output Used by a Downstream Component ('Injection')",
+        "CWE-89": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+      }
+    },
+    "software": {
+      "vendors": "arajajyothibabu",
+      "products": "College-Management-System",
+      "cpe_uris": null,
+      "software_map": [],
+      "product_profiles": []
+    },
+    "references": [
+      "https://vuldb.com/vuln/465536",
+      "https://github.com/arajajyothibabu/College-Management-System/",
+      "https://vuldb.com/vuln/465536/cti",
+      "https://github.com/arajajyothibabu/College-Management-System/issues/1",
+      "https://vuldb.com/submit/1165856",
+      "https://vuldb.com/cve/CVE-2026-160246"
+    ],
+    "sources": {
+      "vulners_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160246",
+      "nvd_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160246"
+    },
+    "item_id": "CVE-2026-160246",
+    "_relevance": {
+      "keep": false,
+      "score": 0.3,
+      "primary_pir": "none",
+      "reason": "Niche education management system with SQL injection in login handler lacks broad enterprise or DPI footprint despite public exploit.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-159679",
+    "identity": {
+      "title": "CVE-2026-159679",
+      "published": "2026-12-27 17:45:52",
+      "modified": "2026-12-27 18:19:23",
+      "description": "Cross-Site Request Forgery (CSRF) vulnerability in Asgaros Asgaros Forum asgaros-forum allows Cross Site Request Forgery.This issue affects Asgaros Forum: from n/a before 3.6.3."
+    },
+    "cvss": {
+      "base_score": 8.0,
+      "severity": "HIGH",
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "LOW",
+      "user_interaction": "REQUIRED",
+      "scope": "UNCHANGED",
+      "confidentiality_impact": "HIGH",
+      "integrity_impact": "HIGH",
+      "availability_impact": "HIGH",
+      "band": "High"
+    },
+    "epss": {
+      "score": null,
+      "percentile": null,
+      "date": null
+    },
+    "exploitation": {
+      "wild_exploited": false,
+      "wild_exploited_sources": [],
+      "wild_exploited_by_vulncheck_kev": false,
+      "vulncheck_kev_date_added": null,
+      "vulncheck_evidence_count": null,
+      "vulncheck_exploit_repo_count": null,
+      "wild_exploited_by_cisa_kev": false,
+      "cisa_kev_date_added": null,
+      "wild_exploited_by_cisa": false,
+      "has_exploit_bulletin": false,
+      "has_exploit_reference": false,
+      "has_public_exploit_provider": false,
+      "has_github_exploit": false,
+      "top_reference_url": "https://patchstack.com/database/wordpress/plugin/asgaros-forum/vulnerability/wordpress-asgaros-forum-plugin-3-6-3-cross-site-request-forgery-csrf-vulnerability?_s_id=cve"
+    },
+    "ssvc": {
+      "exploitation": null,
+      "automatable": null,
+      "technical_impact": null,
+      "poc": false
+    },
+    "barriers": {
+      "attack_vector": "NETWORK",
+      "privileges_required": "LOW",
+      "user_interaction": "REQUIRED",
+      "summary": "network, privileges: LOW, user interaction: REQUIRED"
+    },
+    "weakness": {
+      "cwe_ids": [
+        "CWE-352"
+      ],
+      "cwe_primary": "CWE-352",
+      "cwe_family": null,
+      "cwe_names": {
+        "CWE-352": "Cross-Site Request Forgery (CSRF)"
+      }
+    },
+    "software": {
+      "vendors": "Asgaros",
+      "products": "Asgaros Forum",
+      "cpe_uris": "cpe:2.3:a:asgaros:asgaros_forum:*:*:*:*:*:wordpress:*:*",
+      "software_map": [
+        {
+          "key": "asgaros:asgaros forum",
+          "vendor": "Asgaros",
+          "product": "Asgaros Forum",
+          "source": "cna_vendor_product",
+          "sample_cpe": null,
+          "category": null,
+          "platform": null,
+          "surface": null,
+          "tags": null
+        }
+      ],
+      "product_profiles": [
+        {
+          "product_id": "asgaros:asgaros_forum",
+          "role": "primary",
+          "card": "Asgaros Forum by Asgaros. plugin_extension. Does: web/cms. Built with php (memory-safe). Frameworks: wordpress. Typically internet_facing_by_design. Interfaces: web_ui. Ecosystem: plugin of wordpress. Profile: rules+knowledge:wordpress-plugins, 2026-12, low/medium.",
+          "network_position": "internet_facing_by_design",
+          "product_type": "plugin_extension",
+          "languages": [
+            "php"
+          ],
+          "function": [
+            "web/cms"
+          ]
+        }
+      ]
+    },
+    "references": [
+      "https://patchstack.com/database/wordpress/plugin/asgaros-forum/vulnerability/wordpress-asgaros-forum-plugin-3-6-3-cross-site-request-forgery-csrf-vulnerability?_s_id=cve"
+    ],
+    "sources": {
+      "vulners_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-159679",
+      "nvd_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-159679"
+    },
+    "item_id": "CVE-2026-159679",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "WordPress forum plugin with CSRF vulnerability falls under consumer CMS add-on exclusion with no enterprise or DPI footprint.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160242",
+    "identity": {
+      "title": "CVE-2026-160242",
+      "published": "2026-12-27 17:45:08",
+      "modified": "2026-12-27 18:19:24",
+      "description": "A security vulnerability has been detected in GoYourLife GOLiFE CARE X 2.02.05. Affected is an unknown function of the component BLE Firmware Command Handler. Such manipulation leads to out-of-bounds write. The attack needs to be initiated within the local network. The exploit has been disclosed publicly and may be used. This vulnerability only affects products that are no longer supported by the maintainer."
+    },
+    "cvss": {
+      "base_score": 9.6,
+      "severity": "CRITICAL",
+      "attack_vector": "ADJACENT",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE",
+      "scope": "CHANGED",
+      "confidentiality_impact": "HIGH",
+      "integrity_impact": "HIGH",
+      "availability_impact": "HIGH",
+      "band": "Critical"
+    },
+    "epss": {
+      "score": null,
+      "percentile": null,
+      "date": null
+    },
+    "exploitation": {
+      "wild_exploited": false,
+      "wild_exploited_sources": [],
+      "wild_exploited_by_vulncheck_kev": false,
+      "vulncheck_kev_date_added": null,
+      "vulncheck_evidence_count": null,
+      "vulncheck_exploit_repo_count": null,
+      "wild_exploited_by_cisa_kev": false,
+      "cisa_kev_date_added": null,
+      "wild_exploited_by_cisa": false,
+      "has_exploit_bulletin": false,
+      "has_exploit_reference": true,
+      "has_public_exploit_provider": false,
+      "has_github_exploit": false,
+      "top_reference_url": "https://github.com/XueDugu/golife-carex-cmd215-oob-write"
+    },
+    "ssvc": {
+      "exploitation": null,
+      "automatable": null,
+      "technical_impact": null,
+      "poc": false
+    },
+    "barriers": {
+      "attack_vector": "ADJACENT",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE",
+      "summary": "adjacent, privileges: NONE, user interaction: NONE"
+    },
+    "weakness": {
+      "cwe_ids": [
+        "CWE-119",
+        "CWE-787"
+      ],
+      "cwe_primary": "CWE-119",
+      "cwe_family": "Memory Corruption",
+      "cwe_names": {
+        "CWE-119": "Improper Restriction of Operations within the Bounds of a Memory Buffer",
+        "CWE-787": "Out-of-bounds Write"
+      }
+    },
+    "software": {
+      "vendors": "GoYourLife",
+      "products": "GOLiFE CARE X",
+      "cpe_uris": null,
+      "software_map": [],
+      "product_profiles": []
+    },
+    "references": [
+      "https://vuldb.com/vuln/465531",
+      "https://vuldb.com/submit/1165416",
+      "https://vuldb.com/cve/CVE-2026-160242",
+      "https://vuldb.com/vuln/465531/cti",
+      "https://github.com/XueDugu/golife-carex-cmd215-oob-write"
+    ],
+    "sources": {
+      "vulners_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160242",
+      "nvd_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160242"
+    },
+    "item_id": "CVE-2026-160242",
+    "_relevance": {
+      "keep": false,
+      "score": 0.0,
+      "primary_pir": "none",
+      "reason": "barrier_gate: attack vector ADJACENT, no exploitation signal",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-152575",
+    "identity": {
+      "title": "CVE-2026-152575",
+      "published": "2026-12-27 17:45:03",
+      "modified": "2026-12-27 18:19:16",
+      "description": "Cross-Site Request Forgery (CSRF) vulnerability in Liquid Web / StellarWP GiveWP give allows Cross Site Request Forgery.This issue affects GiveWP: from n/a before 4.21.1.1."
+    },
+    "cvss": {
+      "base_score": 8.0,
+      "severity": "HIGH",
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "LOW",
+      "user_interaction": "REQUIRED",
+      "scope": "UNCHANGED",
+      "confidentiality_impact": "HIGH",
+      "integrity_impact": "HIGH",
+      "availability_impact": "HIGH",
+      "band": "High"
+    },
+    "epss": {
+      "score": null,
+      "percentile": null,
+      "date": null
+    },
+    "exploitation": {
+      "wild_exploited": false,
+      "wild_exploited_sources": [],
+      "wild_exploited_by_vulncheck_kev": false,
+      "vulncheck_kev_date_added": null,
+      "vulncheck_evidence_count": null,
+      "vulncheck_exploit_repo_count": null,
+      "wild_exploited_by_cisa_kev": false,
+      "cisa_kev_date_added": null,
+      "wild_exploited_by_cisa": false,
+      "has_exploit_bulletin": false,
+      "has_exploit_reference": false,
+      "has_public_exploit_provider": false,
+      "has_github_exploit": false,
+      "top_reference_url": "https://patchstack.com/database/wordpress/plugin/give/vulnerability/wordpress-givewp-plugin-4-21-1-1-cross-site-request-forgery-csrf-vulnerability?_s_id=cve"
+    },
+    "ssvc": {
+      "exploitation": null,
+      "automatable": null,
+      "technical_impact": null,
+      "poc": false
+    },
+    "barriers": {
+      "attack_vector": "NETWORK",
+      "privileges_required": "LOW",
+      "user_interaction": "REQUIRED",
+      "summary": "network, privileges: LOW, user interaction: REQUIRED"
+    },
+    "weakness": {
+      "cwe_ids": [
+        "CWE-352"
+      ],
+      "cwe_primary": "CWE-352",
+      "cwe_family": null,
+      "cwe_names": {
+        "CWE-352": "Cross-Site Request Forgery (CSRF)"
+      }
+    },
+    "software": {
+      "vendors": "Liquid Web / StellarWP",
+      "products": "GiveWP",
+      "cpe_uris": "cpe:2.3:a:givewp:liquid_web_stellarwp:*:*:*:*:*:wordpress:*:*",
+      "software_map": [
+        {
+          "key": "liquid web / stellarwp:givewp",
+          "vendor": "Liquid Web / StellarWP",
+          "product": "GiveWP",
+          "source": "cna_vendor_product",
+          "sample_cpe": null,
+          "category": null,
+          "platform": null,
+          "surface": null,
+          "tags": null
+        }
+      ],
+      "product_profiles": [
+        {
+          "product_id": "liquid_web_stellarwp:givewp",
+          "role": "primary",
+          "card": "GiveWP by Liquid Web / StellarWP (commercial, mid, US). plugin_extension. Does: web/cms. Built with php (memory-safe). Frameworks: wordpress. Typically internet_facing_by_design. Interfaces: web_ui. Ecosystem: plugin of wordpress. Profile: rules+knowledge:wordpress-plugins, 2026-12, low/medium.",
+          "network_position": "internet_facing_by_design",
+          "product_type": "plugin_extension",
+          "languages": [
+            "php"
+          ],
+          "function": [
+            "web/cms"
+          ]
+        },
+        {
+          "product_id": "givewp:liquid_web_stellarwp",
+          "role": "affected",
+          "card": "liquid_web_stellarwp by givewp (commercial, small, US). plugin_extension. Does: web/cms. Built with php (memory-safe). Frameworks: wordpress. Typically internet_facing_by_design. Interfaces: web_ui. Ecosystem: plugin of wordpress. Profile: rules+knowledge:wordpress-plugins, 2026-12, low/medium.",
+          "network_position": "internet_facing_by_design",
+          "product_type": "plugin_extension",
+          "languages": [
+            "php"
+          ],
+          "function": [
+            "web/cms"
+          ]
+        }
+      ]
+    },
+    "references": [
+      "https://patchstack.com/database/wordpress/plugin/give/vulnerability/wordpress-givewp-plugin-4-21-1-1-cross-site-request-forgery-csrf-vulnerability?_s_id=cve"
+    ],
+    "sources": {
+      "vulners_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-152575",
+      "nvd_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-152575"
+    },
+    "item_id": "CVE-2026-152575",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "WordPress donation plugin with CSRF vulnerability falls under consumer CMS add-on exclusion with no enterprise or DPI footprint.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160556",
+    "identity": {
+      "title": "CVE-2026-160556",
+      "published": "2026-12-27 13:42:39",
+      "modified": "2026-12-27 14:19:41",
+      "description": "omxremote through 0.2.0 contains a path traversal vulnerability in httpRemoveFile() that allows unauthenticated attackers to delete files outside the media directory by injecting ../ sequences. Attackers can send a POST request to /remove with a crafted file parameter passed to os.RemoveAll() to recursively delete files and directories writable by the process."
+    },
+    "cvss": {
+      "base_score": 9.1,
+      "severity": "CRITICAL",
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE",
+      "scope": "UNCHANGED",
+      "confidentiality_impact": "NONE",
+      "integrity_impact": "HIGH",
+      "availability_impact": "HIGH",
+      "band": "Critical"
+    },
+    "epss": {
+      "score": null,
+      "percentile": null,
+      "date": null
+    },
+    "exploitation": {
+      "wild_exploited": false,
+      "wild_exploited_sources": [],
+      "wild_exploited_by_vulncheck_kev": false,
+      "vulncheck_kev_date_added": null,
+      "vulncheck_evidence_count": null,
+      "vulncheck_exploit_repo_count": null,
+      "wild_exploited_by_cisa_kev": false,
+      "cisa_kev_date_added": null,
+      "wild_exploited_by_cisa": false,
+      "has_exploit_bulletin": false,
+      "has_exploit_reference": true,
+      "has_public_exploit_provider": false,
+      "has_github_exploit": false,
+      "top_reference_url": "https://github.com/sosedoff/omxremote/blob/v0.2.0/omxremote.go#L152-L171"
+    },
+    "ssvc": {
+      "exploitation": null,
+      "automatable": null,
+      "technical_impact": null,
+      "poc": false
+    },
+    "barriers": {
+      "attack_vector": "NETWORK",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE",
+      "summary": "network, privileges: NONE, user interaction: NONE"
+    },
+    "weakness": {
+      "cwe_ids": [
+        "CWE-22"
+      ],
+      "cwe_primary": "CWE-22",
+      "cwe_family": "Path Traversal",
+      "cwe_names": {
+        "CWE-22": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')"
+      }
+    },
+    "software": {
+      "vendors": "sosedoff",
+      "products": "omxremote",
+      "cpe_uris": "cpe:2.3:a:sosedoff:omxremote:*:*:*:*:*:*:*:*",
+      "software_map": [],
+      "product_profiles": []
+    },
+    "references": [
+      "https://github.com/sosedoff/omxremote/blob/v0.2.0/omxremote.go#L152-L171",
+      "https://www.vulncheck.com/advisories/omxremote-through-0.2.0-path-traversal-via-file-parameter-in-remove",
+      "https://github.com/sosedoff/omxremote/issues/23",
+      "https://github.com/sosedoff/omxremote/releases/tag/v0.2.0"
+    ],
+    "sources": {
+      "vulners_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160556",
+      "nvd_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160556"
+    },
+    "item_id": "CVE-2026-160556",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Consumer media player remote control software with no enterprise or DPI footprint.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160560",
+    "identity": {
+      "title": "CVE-2026-160560",
+      "published": "2026-12-27 13:42:35",
+      "modified": "2026-12-27 14:19:42",
+      "description": "iot-master 0.7.0 contains a missing authorization vulnerability in the userPassword handler that allows authenticated low-privilege users to reset any account's password via POST /api/password/:id. Attackers can supply an administrator's id with a new password to replace the stored credential, then log in as admin to take over the platform."
+    },
+    "cvss": {
+      "base_score": 8.8,
+      "severity": "HIGH",
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "LOW",
+      "user_interaction": "NONE",
+      "scope": "UNCHANGED",
+      "confidentiality_impact": "HIGH",
+      "integrity_impact": "HIGH",
+      "availability_impact": "HIGH",
+      "band": "High"
+    },
+    "epss": {
+      "score": null,
+      "percentile": null,
+      "date": null
+    },
+    "exploitation": {
+      "wild_exploited": false,
+      "wild_exploited_sources": [],
+      "wild_exploited_by_vulncheck_kev": false,
+      "vulncheck_kev_date_added": null,
+      "vulncheck_evidence_count": null,
+      "vulncheck_exploit_repo_count": null,
+      "wild_exploited_by_cisa_kev": false,
+      "cisa_kev_date_added": null,
+      "wild_exploited_by_cisa": false,
+      "has_exploit_bulletin": false,
+      "has_exploit_reference": true,
+      "has_public_exploit_provider": false,
+      "has_github_exploit": false,
+      "top_reference_url": "https://github.com/god-jason/iot-master/blob/v0.7.0/apis/api.go#L28"
+    },
+    "ssvc": {
+      "exploitation": null,
+      "automatable": null,
+      "technical_impact": null,
+      "poc": false
+    },
+    "barriers": {
+      "attack_vector": "NETWORK",
+      "privileges_required": "LOW",
+      "user_interaction": "NONE",
+      "summary": "network, privileges: LOW, user interaction: NONE"
+    },
+    "weakness": {
+      "cwe_ids": [
+        "CWE-862"
+      ],
+      "cwe_primary": "CWE-862",
+      "cwe_family": null,
+      "cwe_names": {
+        "CWE-862": "Missing Authorization"
+      }
+    },
+    "software": {
+      "vendors": "god-jason",
+      "products": "iot-master",
+      "cpe_uris": "cpe:2.3:a:god-jason:iot-master:*:*:*:*:*:*:*:*",
+      "software_map": [],
+      "product_profiles": []
+    },
+    "references": [
+      "https://www.vulncheck.com/advisories/iot-master-0.7.0-missing-authorization-via-post-api-password-id",
+      "https://github.com/god-jason/iot-master/blob/v0.7.0/apis/api.go#L28",
+      "https://github.com/god-jason/iot-master/blob/v0.7.0/apis/api.go#L58-L78",
+      "https://github.com/god-jason/iot-master/blob/v0.7.0/pkg/api/api.go#L121-L151",
+      "https://github.com/god-jason/iot-master/issues/44"
+    ],
+    "sources": {
+      "vulners_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160560",
+      "nvd_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160560"
+    },
+    "item_id": "CVE-2026-160560",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Consumer/smart-home IoT management framework with no clear enterprise or DPI footprint.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160562",
+    "identity": {
+      "title": "CVE-2026-160562",
+      "published": "2026-12-27 13:42:33",
+      "modified": "2026-12-27 14:19:43",
+      "description": "SiYuan through 3.9.1 contains a stored cross-site scripting vulnerability that allows attackers to inject script by placing unescaped rollup block ids into data-id attributes rendered by renderRollup() and genAVRollupHTML(). Attackers can distribute a crafted archive whose database carries attribute-breaking rollup block ids that execute script when imported and opened, accessing local resources in the desktop app."
+    },
+    "cvss": {
+      "base_score": 8.4,
+      "severity": "HIGH",
+      "attack_vector": "LOCAL",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "REQUIRED",
+      "scope": "UNCHANGED",
+      "confidentiality_impact": "HIGH",
+      "integrity_impact": "HIGH",
+      "availability_impact": "NONE",
+      "band": "High"
+    },
+    "epss": {
+      "score": null,
+      "percentile": null,
+      "date": null
+    },
+    "exploitation": {
+      "wild_exploited": false,
+      "wild_exploited_sources": [],
+      "wild_exploited_by_vulncheck_kev": false,
+      "vulncheck_kev_date_added": null,
+      "vulncheck_evidence_count": null,
+      "vulncheck_exploit_repo_count": null,
+      "wild_exploited_by_cisa_kev": false,
+      "cisa_kev_date_added": null,
+      "wild_exploited_by_cisa": false,
+      "has_exploit_bulletin": false,
+      "has_exploit_reference": true,
+      "has_public_exploit_provider": false,
+      "has_github_exploit": false,
+      "top_reference_url": "https://github.com/siyuan-note/siyuan/blob/v3.9.1/app/src/protyle/render/av/cell.ts#L1904-L1925"
+    },
+    "ssvc": {
+      "exploitation": null,
+      "automatable": null,
+      "technical_impact": null,
+      "poc": false
+    },
+    "barriers": {
+      "attack_vector": "LOCAL",
+      "privileges_required": "NONE",
+      "user_interaction": "REQUIRED",
+      "summary": "local, privileges: NONE, user interaction: REQUIRED"
+    },
+    "weakness": {
+      "cwe_ids": [
+        "CWE-79"
+      ],
+      "cwe_primary": "CWE-79",
+      "cwe_family": "XSS",
+      "cwe_names": {
+        "CWE-79": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')"
+      }
+    },
+    "software": {
+      "vendors": "siyuan-note",
+      "products": "siyuan",
+      "cpe_uris": "cpe:2.3:a:b3log:siyuan:*:*:*:*:*:*:*:*",
+      "software_map": [
+        {
+          "key": "siyuan-note:siyuan",
+          "vendor": "siyuan-note",
+          "product": "siyuan",
+          "source": "cna_vendor_product",
+          "sample_cpe": null,
+          "category": null,
+          "platform": null,
+          "surface": null,
+          "tags": null
+        }
+      ],
+      "product_profiles": [
+        {
+          "product_id": "b3log:siyuan",
+          "role": "primary",
+          "card": "siyuan by siyuan-note (community_project, small, CN). application. Does: collaboration/document_mgmt, data/database. Built with go. Frameworks: other. Deployed as desktop, on_prem_server, container. Typically mixed. Interfaces: web_ui, rest_api, network_service, cli. Auth: local_accounts. Typical compensating controls: admin_interface_restriction, network_segmentation. Profile: llm:analyst, 2026-12, high/low/medium.",
+          "network_position": "mixed",
+          "product_type": "application",
+          "languages": [
+            "go"
+          ],
+          "function": [
+            "collaboration/document_mgmt",
+            "data/database"
+          ]
+        }
+      ]
+    },
+    "references": [
+      "https://github.com/siyuan-note/siyuan/blob/v3.9.1/app/src/protyle/render/av/cell.ts#L1904-L1925",
+      "https://github.com/siyuan-note/siyuan/security/advisories/GHSA-mx46-293j-pfpm",
+      "https://www.vulncheck.com/advisories/siyuan-through-3.9.1-stored-xss-via-database-rollup-block-identifiers",
+      "https://github.com/siyuan-note/siyuan/blob/v3.9.1/app/src/protyle/render/av/attributeValue.ts#L84-L94",
+      "https://github.com/siyuan-note/siyuan/commit/2f9e3768deea78a49a49e5c68c942ec8ae25b201"
+    ],
+    "sources": {
+      "vulners_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160562",
+      "nvd_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160562"
+    },
+    "item_id": "CVE-2026-160562",
+    "_relevance": {
+      "keep": false,
+      "score": 0.0,
+      "primary_pir": "none",
+      "reason": "barrier_gate: attack vector LOCAL, no exploitation signal",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160567",
+    "identity": {
+      "title": "CVE-2026-160567",
+      "published": "2026-12-27 13:42:27",
+      "modified": "2026-12-27 14:19:44",
+      "description": "OpenCOOP opencode-plugin before 1.15.0 contains a missing authentication vulnerability in host mode that allows remote attackers to dispatch MCP tool calls on /mcp, /sse and /messages without authenticating. Attackers reaching the 0.0.0.0 listener or public tunnel can call read_file and write_file to read and overwrite workspace files, and abuse /ui/api to read configuration and generate team invites."
+    },
+    "cvss": {
+      "base_score": 9.3,
+      "severity": "CRITICAL",
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE",
+      "scope": "UNCHANGED",
+      "confidentiality_impact": "HIGH",
+      "integrity_impact": "HIGH",
+      "availability_impact": "NONE",
+      "band": "Critical"
+    },
+    "epss": {
+      "score": null,
+      "percentile": null,
+      "date": null
+    },
+    "exploitation": {
+      "wild_exploited": false,
+      "wild_exploited_sources": [],
+      "wild_exploited_by_vulncheck_kev": false,
+      "vulncheck_kev_date_added": null,
+      "vulncheck_evidence_count": null,
+      "vulncheck_exploit_repo_count": null,
+      "wild_exploited_by_cisa_kev": false,
+      "cisa_kev_date_added": null,
+      "wild_exploited_by_cisa": false,
+      "has_exploit_bulletin": true,
+      "has_exploit_reference": true,
+      "has_public_exploit_provider": false,
+      "has_github_exploit": false,
+      "top_reference_url": "https://github.com/Pajand/opencoop/security/advisories/GHSA-8627-5r8q-pp5p"
+    },
+    "ssvc": {
+      "exploitation": null,
+      "automatable": null,
+      "technical_impact": null,
+      "poc": false
+    },
+    "barriers": {
+      "attack_vector": "NETWORK",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE",
+      "summary": "network, privileges: NONE, user interaction: NONE"
+    },
+    "weakness": {
+      "cwe_ids": [
+        "CWE-306"
+      ],
+      "cwe_primary": "CWE-306",
+      "cwe_family": null,
+      "cwe_names": {
+        "CWE-306": "Missing Authentication for Critical Function"
+      }
+    },
+    "software": {
+      "vendors": "Pajand",
+      "products": "opencoop",
+      "cpe_uris": null,
+      "software_map": [],
+      "product_profiles": []
+    },
+    "references": [
+      "https://github.com/Pajand/opencoop/security/advisories/GHSA-8627-5r8q-pp5p",
+      "https://github.com/Pajand/opencoop/commit/938f03844dec9e474d89bd2e9e047ab87c7a93e4",
+      "https://github.com/Pajand/opencoop/releases/tag/v1.15.0",
+      "https://github.com/Pajand/opencoop/blob/v1.14.2/src/server/mcp-server.ts#L782-L800",
+      "https://github.com/Pajand/opencoop/blob/v1.14.2/src/server/mcp-server.ts#L1026-L1027",
+      "https://www.vulncheck.com/advisories/opencoop-opencode-plugin-before-1.15.0-missing-authentication-via-mcp-transport"
+    ],
+    "sources": {
+      "vulners_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160567",
+      "nvd_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160567"
+    },
+    "item_id": "CVE-2026-160567",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "AI/LLM development plugin (MCP tooling) with no enterprise footprint, falls under LLM tooling exclusion.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160569",
+    "identity": {
+      "title": "CVE-2026-160569",
+      "published": "2026-12-27 13:42:25",
+      "modified": "2026-12-27 14:19:44",
+      "description": "ESPnet before 202609.post2 contains an unsafe deserialization vulnerability in ParallelWaveGANPretrainedVocoder, which parses vocoder config.yml with yaml.load() and the full yaml.Loader. Attackers can supply a crafted ParallelWaveGAN vocoder bundle containing Python object tags to execute code when victims load it through Text2Speech."
+    },
+    "cvss": {
+      "base_score": 8.8,
+      "severity": "HIGH",
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "REQUIRED",
+      "scope": "UNCHANGED",
+      "confidentiality_impact": "HIGH",
+      "integrity_impact": "HIGH",
+      "availability_impact": "HIGH",
+      "band": "High"
+    },
+    "epss": {
+      "score": null,
+      "percentile": null,
+      "date": null
+    },
+    "exploitation": {
+      "wild_exploited": false,
+      "wild_exploited_sources": [],
+      "wild_exploited_by_vulncheck_kev": false,
+      "vulncheck_kev_date_added": null,
+      "vulncheck_evidence_count": null,
+      "vulncheck_exploit_repo_count": null,
+      "wild_exploited_by_cisa_kev": false,
+      "cisa_kev_date_added": null,
+      "wild_exploited_by_cisa": false,
+      "has_exploit_bulletin": false,
+      "has_exploit_reference": true,
+      "has_public_exploit_provider": false,
+      "has_github_exploit": false,
+      "top_reference_url": "https://github.com/espnet/espnet/blob/v.202609-patch2/espnet2/tts/utils/parallel_wavegan_pretrained_vocoder.py#L33-L38"
+    },
+    "ssvc": {
+      "exploitation": null,
+      "automatable": null,
+      "technical_impact": null,
+      "poc": false
+    },
+    "barriers": {
+      "attack_vector": "NETWORK",
+      "privileges_required": "NONE",
+      "user_interaction": "REQUIRED",
+      "summary": "network, privileges: NONE, user interaction: REQUIRED"
+    },
+    "weakness": {
+      "cwe_ids": [
+        "CWE-502"
+      ],
+      "cwe_primary": "CWE-502",
+      "cwe_family": null,
+      "cwe_names": {
+        "CWE-502": "Deserialization of Untrusted Data"
+      }
+    },
+    "software": {
+      "vendors": "espnet",
+      "products": "espnet",
+      "cpe_uris": "cpe:2.3:a:espnet:espnet:*:*:*:*:*:*:*:*",
+      "software_map": [],
+      "product_profiles": [
+        {
+          "product_id": "espnet:espnet",
+          "role": "primary",
+          "card": "espnet by espnet (community_project, small). application. Does: ai_ml/ml_platform, ai_ml/model_serving. Built with python (memory-safe). Frameworks: other. Deployed as on_prem_server, container. Typically internal. Interfaces: cli, file_parser, web_ui. Runs as user. Built-in controls: sandboxing. Profile: llm:analyst, 2026-12, high/low/medium.",
+          "network_position": "internal",
+          "product_type": "application",
+          "languages": [
+            "python"
+          ],
+          "function": [
+            "ai_ml/ml_platform",
+            "ai_ml/model_serving"
+          ]
+        }
+      ]
+    },
+    "references": [
+      "https://www.vulncheck.com/advisories/espnet-before-202609-post2-rce-via-unsafe-yaml-load-of-parallelwavegan-config",
+      "https://github.com/espnet/espnet/blob/v.202609-patch2/espnet2/tts/utils/parallel_wavegan_pretrained_vocoder.py#L33-L38",
+      "https://github.com/espnet/espnet/security/advisories/GHSA-rvjf-ppg9-9rwg",
+      "https://github.com/espnet/espnet/commit/c037527bdaf108a339c35a3023692d4785c976ca"
+    ],
+    "sources": {
+      "vulners_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160569",
+      "nvd_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160569"
+    },
+    "item_id": "CVE-2026-160569",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "AI/speech processing research toolkit with no enterprise footprint, requires loading crafted local bundle.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160584",
+    "identity": {
+      "title": "CVE-2026-160584",
+      "published": "2026-12-27 13:42:08",
+      "modified": "2026-12-27 14:19:52",
+      "description": "ECC (ecc-universal) 1.10.0 before 2.2.2 contains an OS command injection vulnerability in scripts/hooks/mcp-health-check.js that allows attackers to run shell commands via unsanitized MCP server names. Attackers using prompt injection can trigger a failing MCP call whose server name contains shell metacharacters, which reconnectCommand() inserts into ECC_MCP_RECONNECT_COMMAND for spawnSync execution as the user."
+    },
+    "cvss": {
+      "base_score": 7.7,
+      "severity": "HIGH",
+      "attack_vector": "NETWORK",
+      "attack_complexity": "HIGH",
+      "privileges_required": "NONE",
+      "user_interaction": "REQUIRED",
+      "scope": "UNCHANGED",
+      "confidentiality_impact": "HIGH",
+      "integrity_impact": "HIGH",
+      "availability_impact": "HIGH",
+      "band": "High"
+    },
+    "epss": {
+      "score": null,
+      "percentile": null,
+      "date": null
+    },
+    "exploitation": {
+      "wild_exploited": false,
+      "wild_exploited_sources": [],
+      "wild_exploited_by_vulncheck_kev": false,
+      "vulncheck_kev_date_added": null,
+      "vulncheck_evidence_count": null,
+      "vulncheck_exploit_repo_count": null,
+      "wild_exploited_by_cisa_kev": false,
+      "cisa_kev_date_added": null,
+      "wild_exploited_by_cisa": false,
+      "has_exploit_bulletin": false,
+      "has_exploit_reference": true,
+      "has_public_exploit_provider": false,
+      "has_github_exploit": false,
+      "top_reference_url": "https://github.com/affaan-m/ECC/blob/v2.2.1/scripts/hooks/mcp-health-check.js#L665-L679"
+    },
+    "ssvc": {
+      "exploitation": null,
+      "automatable": null,
+      "technical_impact": null,
+      "poc": false
+    },
+    "barriers": {
+      "attack_vector": "NETWORK",
+      "privileges_required": "NONE",
+      "user_interaction": "REQUIRED",
+      "summary": "network, privileges: NONE, user interaction: REQUIRED"
+    },
+    "weakness": {
+      "cwe_ids": [
+        "CWE-78"
+      ],
+      "cwe_primary": "CWE-78",
+      "cwe_family": "Command Injection",
+      "cwe_names": {
+        "CWE-78": "Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')"
+      }
+    },
+    "software": {
+      "vendors": "affaan-m",
+      "products": "ECC",
+      "cpe_uris": null,
+      "software_map": [],
+      "product_profiles": []
+    },
+    "references": [
+      "https://github.com/affaan-m/ECC/blob/v2.2.1/scripts/hooks/mcp-health-check.js#L665-L679",
+      "https://github.com/affaan-m/ECC/blob/v2.2.1/scripts/hooks/mcp-health-check.js#L548-L576",
+      "https://www.vulncheck.com/advisories/ecc-1.10.0-before-2.2.2-os-command-injection-via-mcp-health-check-hook",
+      "https://github.com/affaan-m/ECC/commit/fc9273e5e0c2c0eca917ece7f1d599ab140dfa16",
+      "https://github.com/affaan-m/ECC/pull/3126",
+      "https://github.com/affaan-m/ECC/releases/tag/v2.2.2"
+    ],
+    "sources": {
+      "vulners_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160584",
+      "nvd_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160584"
+    },
+    "item_id": "CVE-2026-160584",
+    "_relevance": {
+      "keep": false,
+      "score": 0.3,
+      "primary_pir": "none",
+      "reason": "Developer utility script with OS command injection, no enterprise or DPI sector footprint or exploitation signal.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160180",
+    "identity": {
+      "title": "CVE-2026-160180",
+      "published": "2026-12-27 13:30:15",
+      "modified": "2026-12-27 14:19:40",
+      "description": "A security vulnerability has been detected in Linksys E5600 1.1.0.26. The impacted element is an unknown function of the component mod_session. Such manipulation leads to improper authentication. The attack may be launched remotely. The exploit has been disclosed publicly and may be used."
+    },
+    "cvss": {
+      "base_score": 10.0,
+      "severity": "CRITICAL",
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE",
+      "scope": "CHANGED",
+      "confidentiality_impact": "HIGH",
+      "integrity_impact": "HIGH",
+      "availability_impact": "HIGH",
+      "band": "Critical"
+    },
+    "epss": {
+      "score": null,
+      "percentile": null,
+      "date": null
+    },
+    "exploitation": {
+      "wild_exploited": false,
+      "wild_exploited_sources": [],
+      "wild_exploited_by_vulncheck_kev": false,
+      "vulncheck_kev_date_added": null,
+      "vulncheck_evidence_count": null,
+      "vulncheck_exploit_repo_count": null,
+      "wild_exploited_by_cisa_kev": false,
+      "cisa_kev_date_added": null,
+      "wild_exploited_by_cisa": false,
+      "has_exploit_bulletin": false,
+      "has_exploit_reference": true,
+      "has_public_exploit_provider": false,
+      "has_github_exploit": false,
+      "top_reference_url": "https://github.com/Zimo-666/cves/tree/main/linksys-e5600/01-session-exception-path-auth-bypass"
+    },
+    "ssvc": {
+      "exploitation": null,
+      "automatable": null,
+      "technical_impact": null,
+      "poc": false
+    },
+    "barriers": {
+      "attack_vector": "NETWORK",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE",
+      "summary": "network, privileges: NONE, user interaction: NONE"
+    },
+    "weakness": {
+      "cwe_ids": [
+        "CWE-287"
+      ],
+      "cwe_primary": "CWE-287",
+      "cwe_family": null,
+      "cwe_names": {
+        "CWE-287": "Improper Authentication"
+      }
+    },
+    "software": {
+      "vendors": "Linksys",
+      "products": "E5600",
+      "cpe_uris": "cpe:2.3:h:linksys:e5600:1.1.0.26:*:*:*:*:*:*:*",
+      "software_map": [
+        {
+          "key": "linksys:e5600",
+          "vendor": "Linksys",
+          "product": "E5600",
+          "source": "cna_vendor_product",
+          "sample_cpe": null,
+          "category": null,
+          "platform": null,
+          "surface": null,
+          "tags": null
+        }
+      ],
+      "product_profiles": [
+        {
+          "product_id": "linksys:e5600",
+          "role": "primary",
+          "card": "e5600 by Linksys. firmware_device. Built with c_cpp (not memory-safe). Typically mixed. Profile: rules+knowledge:soho-router-vendors,generic-embedded-firmware, 2026-12, low/medium.",
+          "network_position": "mixed",
+          "product_type": "firmware_device",
+          "languages": [
+            "c_cpp"
+          ],
+          "function": null
+        }
+      ]
+    },
+    "references": [
+      "https://www.linksys.com/",
+      "https://vuldb.com/submit/1162565",
+      "https://vuldb.com/vuln/465495/cti",
+      "https://github.com/Zimo-666/cves/tree/main/linksys-e5600/01-session-exception-path-auth-bypass",
+      "https://vuldb.com/cve/CVE-2026-160180",
+      "https://vuldb.com/vuln/465495"
+    ],
+    "sources": {
+      "vulners_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160180",
+      "nvd_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160180"
+    },
+    "item_id": "CVE-2026-160180",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Consumer home router (Linksys E5600) with improper authentication, explicitly excluded as consumer-only hardware with no enterprise/DPI footprint.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160176",
+    "identity": {
+      "title": "CVE-2026-160176",
+      "published": "2026-12-27 12:30:12",
+      "modified": "2026-12-27 13:18:01",
+      "description": "A vulnerability was found in D-Link DCS-6501LH 3.03.02. This affects the function mydlink_set_hostname of the component aoni_ipc. Performing a manipulation results in os command injection. It is possible to initiate the attack remotely. The exploit has been made public and could be used."
+    },
+    "cvss": {
+      "base_score": 10.0,
+      "severity": "CRITICAL",
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE",
+      "scope": "CHANGED",
+      "confidentiality_impact": "HIGH",
+      "integrity_impact": "HIGH",
+      "availability_impact": "HIGH",
+      "band": "Critical"
+    },
+    "epss": {
+      "score": null,
+      "percentile": null,
+      "date": null
+    },
+    "exploitation": {
+      "wild_exploited": false,
+      "wild_exploited_sources": [],
+      "wild_exploited_by_vulncheck_kev": false,
+      "vulncheck_kev_date_added": null,
+      "vulncheck_evidence_count": null,
+      "vulncheck_exploit_repo_count": null,
+      "wild_exploited_by_cisa_kev": false,
+      "cisa_kev_date_added": null,
+      "wild_exploited_by_cisa": false,
+      "has_exploit_bulletin": false,
+      "has_exploit_reference": true,
+      "has_public_exploit_provider": false,
+      "has_github_exploit": false,
+      "top_reference_url": "https://github.com/dujiaode/D-Link/tree/main/dcs-6501lh/v3.03.02/DCS6501LH-F9"
+    },
+    "ssvc": {
+      "exploitation": null,
+      "automatable": null,
+      "technical_impact": null,
+      "poc": false
+    },
+    "barriers": {
+      "attack_vector": "NETWORK",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE",
+      "summary": "network, privileges: NONE, user interaction: NONE"
+    },
+    "weakness": {
+      "cwe_ids": [
+        "CWE-77",
+        "CWE-78"
+      ],
+      "cwe_primary": "CWE-77",
+      "cwe_family": "Command Injection",
+      "cwe_names": {
+        "CWE-77": "Improper Neutralization of Special Elements used in a Command ('Command Injection')",
+        "CWE-78": "Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')"
+      }
+    },
+    "software": {
+      "vendors": "D-Link",
+      "products": "DCS-6501LH",
+      "cpe_uris": "cpe:2.3:h:dlink:dcs-6501lh:3.03.02:*:*:*:*:*:*:*",
+      "software_map": [],
+      "product_profiles": [
+        {
+          "product_id": "dlink:dcs-6501lh",
+          "role": "primary",
+          "card": "DCS-6501LH by D-Link (commercial, large_enterprise, TW). firmware_device. Built with c_cpp (not memory-safe). Typically mixed. Profile: rules+knowledge:soho-router-vendors,generic-embedded-firmware, 2026-12, low/medium.",
+          "network_position": "mixed",
+          "product_type": "firmware_device",
+          "languages": [
+            "c_cpp"
+          ],
+          "function": null
+        }
+      ]
+    },
+    "references": [
+      "https://vuldb.com/vuln/465490",
+      "https://github.com/dujiaode/D-Link/tree/main/dcs-6501lh/v3.03.02/DCS6501LH-F9",
+      "https://vuldb.com/vuln/465490/cti",
+      "https://vuldb.com/submit/1162485",
+      "https://www.dlink.com/",
+      "https://vuldb.com/cve/CVE-2026-160176"
+    ],
+    "sources": {
+      "vulners_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160176",
+      "nvd_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160176"
+    },
+    "item_id": "CVE-2026-160176",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Consumer IP camera (D-Link DCS-6501LH) with OS command injection, explicitly excluded as consumer-only hardware with no enterprise/DPI footprint.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160168",
+    "identity": {
+      "title": "CVE-2026-160168",
+      "published": "2026-12-27 10:30:14",
+      "modified": "2026-12-27 11:18:02",
+      "description": "A vulnerability was determined in lfb nodejs-koa-blog up to da843d1e6a8fbb741f559884dc19d6b293d3fc64. Impacted is an unknown function of the file .env.production of the component JWT Authentication. This manipulation causes use of hard-coded cryptographic key\r . The attack can be initiated remotely. The exploit has been publicly disclosed and may be utilized. Continious delivery with rolling releases is used by this product. Therefore, no version details of affected nor updated releases are available. The project was informed of the problem early through an issue report but has not responded yet."
+    },
+    "cvss": {
+      "base_score": 7.3,
+      "severity": "HIGH",
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE",
+      "scope": "UNCHANGED",
+      "confidentiality_impact": "LOW",
+      "integrity_impact": "LOW",
+      "availability_impact": "LOW",
+      "band": "High"
+    },
+    "epss": {
+      "score": null,
+      "percentile": null,
+      "date": null
+    },
+    "exploitation": {
+      "wild_exploited": false,
+      "wild_exploited_sources": [],
+      "wild_exploited_by_vulncheck_kev": false,
+      "vulncheck_kev_date_added": null,
+      "vulncheck_evidence_count": null,
+      "vulncheck_exploit_repo_count": null,
+      "wild_exploited_by_cisa_kev": false,
+      "cisa_kev_date_added": null,
+      "wild_exploited_by_cisa": false,
+      "has_exploit_bulletin": false,
+      "has_exploit_reference": true,
+      "has_public_exploit_provider": false,
+      "has_github_exploit": false,
+      "top_reference_url": "https://github.com/lfb/nodejs-koa-blog/"
+    },
+    "ssvc": {
+      "exploitation": null,
+      "automatable": null,
+      "technical_impact": null,
+      "poc": false
+    },
+    "barriers": {
+      "attack_vector": "NETWORK",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE",
+      "summary": "network, privileges: NONE, user interaction: NONE"
+    },
+    "weakness": {
+      "cwe_ids": [
+        "CWE-320",
+        "CWE-321"
+      ],
+      "cwe_primary": "CWE-320",
+      "cwe_family": null,
+      "cwe_names": {
+        "CWE-321": "Use of Hard-coded Cryptographic Key"
+      }
+    },
+    "software": {
+      "vendors": "lfb",
+      "products": "nodejs-koa-blog",
+      "cpe_uris": null,
+      "software_map": [],
+      "product_profiles": []
+    },
+    "references": [
+      "https://vuldb.com/submit/1161914",
+      "https://github.com/lfb/nodejs-koa-blog/",
+      "https://github.com/lfb/nodejs-koa-blog/issues/230",
+      "https://vuldb.com/cve/CVE-2026-160168",
+      "https://vuldb.com/vuln/465482",
+      "https://vuldb.com/vuln/465482/cti"
+    ],
+    "sources": {
+      "vulners_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160168",
+      "nvd_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160168"
+    },
+    "item_id": "CVE-2026-160168",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Generic Node.js blog framework with hard-coded JWT key, consumer/dev-only software with no enterprise or DPI footprint.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160167",
+    "identity": {
+      "title": "CVE-2026-160167",
+      "published": "2026-12-27 10:15:11",
+      "modified": "2026-12-27 11:18:02",
+      "description": "A vulnerability was found in TastSong CrazyCar up to 9.6.0. This issue affects some unknown processing of the file CrazyCarServer/src/main/java/com/tastsong/crazycar/utils/Util.java of the component Server. The manipulation results in use of hard-coded cryptographic key\r . It is possible to launch the attack remotely. The exploit has been made public and could be used. The reported GitHub issue was closed with the reason \"completed\". However, it was not possible to determine the PR or commit which could have fixed this issue."
+    },
+    "cvss": {
+      "base_score": 7.3,
+      "severity": "HIGH",
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE",
+      "scope": "UNCHANGED",
+      "confidentiality_impact": "LOW",
+      "integrity_impact": "LOW",
+      "availability_impact": "LOW",
+      "band": "High"
+    },
+    "epss": {
+      "score": null,
+      "percentile": null,
+      "date": null
+    },
+    "exploitation": {
+      "wild_exploited": false,
+      "wild_exploited_sources": [],
+      "wild_exploited_by_vulncheck_kev": false,
+      "vulncheck_kev_date_added": null,
+      "vulncheck_evidence_count": null,
+      "vulncheck_exploit_repo_count": null,
+      "wild_exploited_by_cisa_kev": false,
+      "cisa_kev_date_added": null,
+      "wild_exploited_by_cisa": false,
+      "has_exploit_bulletin": false,
+      "has_exploit_reference": true,
+      "has_public_exploit_provider": false,
+      "has_github_exploit": false,
+      "top_reference_url": "https://github.com/TastSong/CrazyCar/"
+    },
+    "ssvc": {
+      "exploitation": null,
+      "automatable": null,
+      "technical_impact": null,
+      "poc": false
+    },
+    "barriers": {
+      "attack_vector": "NETWORK",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE",
+      "summary": "network, privileges: NONE, user interaction: NONE"
+    },
+    "weakness": {
+      "cwe_ids": [
+        "CWE-320",
+        "CWE-321"
+      ],
+      "cwe_primary": "CWE-320",
+      "cwe_family": null,
+      "cwe_names": {
+        "CWE-321": "Use of Hard-coded Cryptographic Key"
+      }
+    },
+    "software": {
+      "vendors": "TastSong",
+      "products": "CrazyCar",
+      "cpe_uris": null,
+      "software_map": [],
+      "product_profiles": []
+    },
+    "references": [
+      "https://vuldb.com/cve/CVE-2026-160167",
+      "https://vuldb.com/vuln/465481",
+      "https://vuldb.com/vuln/465481/cti",
+      "https://github.com/TastSong/CrazyCar/",
+      "https://vuldb.com/submit/1161913",
+      "https://github.com/TastSong/CrazyCar/issues/71"
+    ],
+    "sources": {
+      "vulners_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160167",
+      "nvd_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160167"
+    },
+    "item_id": "CVE-2026-160167",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Consumer game application (TastSong CrazyCar) with hard-coded cryptographic key, explicitly excluded as consumer-only software.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-159316",
+    "identity": {
+      "title": "CVE-2026-159316",
+      "published": "2026-12-27 10:00:41",
+      "modified": "2026-12-27 10:18:01",
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Patrick Posner Simply Static simply-static allows Stored XSS.This issue affects Simply Static: from n/a before 3.9.8."
+    },
+    "cvss": {
+      "base_score": 7.1,
+      "severity": "HIGH",
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "REQUIRED",
+      "scope": "CHANGED",
+      "confidentiality_impact": "LOW",
+      "integrity_impact": "LOW",
+      "availability_impact": "LOW",
+      "band": "High"
+    },
+    "epss": {
+      "score": 0.00251,
+      "percentile": 0.17018,
+      "date": "2026-12-27"
+    },
+    "exploitation": {
+      "wild_exploited": false,
+      "wild_exploited_sources": [],
+      "wild_exploited_by_vulncheck_kev": false,
+      "vulncheck_kev_date_added": null,
+      "vulncheck_evidence_count": null,
+      "vulncheck_exploit_repo_count": null,
+      "wild_exploited_by_cisa_kev": false,
+      "cisa_kev_date_added": null,
+      "wild_exploited_by_cisa": false,
+      "has_exploit_bulletin": false,
+      "has_exploit_reference": false,
+      "has_public_exploit_provider": false,
+      "has_github_exploit": false,
+      "top_reference_url": "https://patchstack.com/database/wordpress/plugin/simply-static/vulnerability/wordpress-simply-static-plugin-3-9-8-cross-site-scripting-xss-vulnerability?_s_id=cve"
+    },
+    "ssvc": {
+      "exploitation": null,
+      "automatable": null,
+      "technical_impact": null,
+      "poc": false
+    },
+    "barriers": {
+      "attack_vector": "NETWORK",
+      "privileges_required": "NONE",
+      "user_interaction": "REQUIRED",
+      "summary": "network, privileges: NONE, user interaction: REQUIRED"
+    },
+    "weakness": {
+      "cwe_ids": [
+        "CWE-79"
+      ],
+      "cwe_primary": "CWE-79",
+      "cwe_family": "XSS",
+      "cwe_names": {
+        "CWE-79": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')"
+      }
+    },
+    "software": {
+      "vendors": "Patrick Posner",
+      "products": "Simply Static",
+      "cpe_uris": "cpe:2.3:a:patrickposner:simply_static:*:*:*:*:*:wordpress:*:*",
+      "software_map": [],
+      "product_profiles": [
+        {
+          "product_id": "patrickposner:simply_static",
+          "role": "primary",
+          "card": "Simply Static by Patrick Posner. plugin_extension. Does: web/cms. Built with php (memory-safe). Frameworks: wordpress. Typically internet_facing_by_design. Interfaces: web_ui. Ecosystem: plugin of wordpress. Profile: rules+knowledge:wordpress-plugins, 2026-12, low/medium.",
+          "network_position": "internet_facing_by_design",
+          "product_type": "plugin_extension",
+          "languages": [
+            "php"
+          ],
+          "function": [
+            "web/cms"
+          ]
+        }
+      ]
+    },
+    "references": [
+      "https://patchstack.com/database/wordpress/plugin/simply-static/vulnerability/wordpress-simply-static-plugin-3-9-8-cross-site-scripting-xss-vulnerability?_s_id=cve"
+    ],
+    "sources": {
+      "vulners_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-159316",
+      "nvd_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-159316"
+    },
+    "item_id": "CVE-2026-159316",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "WordPress plugin (Simply Static) with stored XSS, explicitly excluded as consumer CMS add-on with no enterprise/DPI footprint.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160166",
+    "identity": {
+      "title": "CVE-2026-160166",
+      "published": "2026-12-27 10:00:19",
+      "modified": "2026-12-27 10:18:02",
+      "description": "A vulnerability has been found in blackholll loonflow up to 3.2.3. This vulnerability affects unknown code of the file backend/settings/config.py.sample of the component Jwt Authentication Middleware. The manipulation leads to use of hard-coded cryptographic key\r . It is possible to initiate the attack remotely. The exploit has been disclosed to the public and may be used. The project was informed of the problem early through an issue report but has not responded yet."
+    },
+    "cvss": {
+      "base_score": 7.3,
+      "severity": "HIGH",
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE",
+      "scope": "UNCHANGED",
+      "confidentiality_impact": "LOW",
+      "integrity_impact": "LOW",
+      "availability_impact": "LOW",
+      "band": "High"
+    },
+    "epss": {
+      "score": 0.00932,
+      "percentile": 0.6254,
+      "date": "2026-12-27"
+    },
+    "exploitation": {
+      "wild_exploited": false,
+      "wild_exploited_sources": [],
+      "wild_exploited_by_vulncheck_kev": false,
+      "vulncheck_kev_date_added": null,
+      "vulncheck_evidence_count": null,
+      "vulncheck_exploit_repo_count": null,
+      "wild_exploited_by_cisa_kev": false,
+      "cisa_kev_date_added": null,
+      "wild_exploited_by_cisa": false,
+      "has_exploit_bulletin": false,
+      "has_exploit_reference": true,
+      "has_public_exploit_provider": false,
+      "has_github_exploit": false,
+      "top_reference_url": "https://github.com/blackholll/loonflow/"
+    },
+    "ssvc": {
+      "exploitation": null,
+      "automatable": null,
+      "technical_impact": null,
+      "poc": false
+    },
+    "barriers": {
+      "attack_vector": "NETWORK",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE",
+      "summary": "network, privileges: NONE, user interaction: NONE"
+    },
+    "weakness": {
+      "cwe_ids": [
+        "CWE-320",
+        "CWE-321"
+      ],
+      "cwe_primary": "CWE-320",
+      "cwe_family": null,
+      "cwe_names": {
+        "CWE-321": "Use of Hard-coded Cryptographic Key"
+      }
+    },
+    "software": {
+      "vendors": "blackholll",
+      "products": "loonflow",
+      "cpe_uris": "cpe:2.3:a:loonflow_project:loonflow:3.2.0:*:*:*:*:*:*:*,cpe:2.3:a:loonflow_project:loonflow:3.2.1:*:*:*:*:*:*:*,cpe:2.3:a:loonflow_project:loonflow:3.2.2:*:*:*:*:*:*:*,cpe:2.3:a:loonflow_project:loonflow:3.2.3:*:*:*:*:*:*:*",
+      "software_map": [],
+      "product_profiles": [
+        {
+          "product_id": "blackholll:loonflow",
+          "role": "primary",
+          "card": "loonflow by blackholll. Profile: rules, 2026-12, low.",
+          "network_position": null,
+          "product_type": null,
+          "languages": null,
+          "function": null
+        },
+        {
+          "product_id": "loonflow_project:loonflow",
+          "role": "affected",
+          "card": "loonflow by loonflow_project. application. Profile: rules, 2026-12, low/medium.",
+          "network_position": null,
+          "product_type": "application",
+          "languages": null,
+          "function": null
+        }
+      ]
+    },
+    "references": [
+      "https://vuldb.com/vuln/465480/cti",
+      "https://github.com/blackholll/loonflow/",
+      "https://github.com/blackholll/loonflow/issues/595",
+      "https://vuldb.com/cve/CVE-2026-160166",
+      "https://vuldb.com/vuln/465480",
+      "https://vuldb.com/submit/1161912"
+    ],
+    "sources": {
+      "vulners_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160166",
+      "nvd_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160166"
+    },
+    "item_id": "CVE-2026-160166",
+    "_relevance": {
+      "keep": false,
+      "score": 0.3,
+      "primary_pir": "none",
+      "reason": "Niche open-source workflow tool with hard-coded JWT key in sample config, no clear enterprise or DPI sector footprint.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160165",
+    "identity": {
+      "title": "CVE-2026-160165",
+      "published": "2026-12-27 09:45:11",
+      "modified": "2026-12-27 10:18:02",
+      "description": "A flaw has been found in fantasticit think up to d620a02623d6d3ae39ee9ee7295f8c10dad9a3e2. This affects an unknown part of the file config/dev.yaml of the component JWT Authentication. Executing a manipulation can lead to use of hard-coded cryptographic key\r . The attack may be performed from remote. The exploit has been published and may be used. This product utilizes a rolling release system for continuous delivery, and as such, version information for affected or updated releases is not disclosed. The project was informed of the problem early through an issue report but has not responded yet."
+    },
+    "cvss": {
+      "base_score": 7.3,
+      "severity": "HIGH",
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE",
+      "scope": "UNCHANGED",
+      "confidentiality_impact": "LOW",
+      "integrity_impact": "LOW",
+      "availability_impact": "LOW",
+      "band": "High"
+    },
+    "epss": {
+      "score": 0.0072,
+      "percentile": 0.55569,
+      "date": "2026-12-27"
+    },
+    "exploitation": {
+      "wild_exploited": false,
+      "wild_exploited_sources": [],
+      "wild_exploited_by_vulncheck_kev": false,
+      "vulncheck_kev_date_added": null,
+      "vulncheck_evidence_count": null,
+      "vulncheck_exploit_repo_count": null,
+      "wild_exploited_by_cisa_kev": false,
+      "cisa_kev_date_added": null,
+      "wild_exploited_by_cisa": false,
+      "has_exploit_bulletin": false,
+      "has_exploit_reference": true,
+      "has_public_exploit_provider": false,
+      "has_github_exploit": false,
+      "top_reference_url": "https://github.com/fantasticit/think/issues/297"
+    },
+    "ssvc": {
+      "exploitation": null,
+      "automatable": null,
+      "technical_impact": null,
+      "poc": false
+    },
+    "barriers": {
+      "attack_vector": "NETWORK",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE",
+      "summary": "network, privileges: NONE, user interaction: NONE"
+    },
+    "weakness": {
+      "cwe_ids": [
+        "CWE-320",
+        "CWE-321"
+      ],
+      "cwe_primary": "CWE-320",
+      "cwe_family": null,
+      "cwe_names": {
+        "CWE-321": "Use of Hard-coded Cryptographic Key"
+      }
+    },
+    "software": {
+      "vendors": "fantasticit",
+      "products": "think",
+      "cpe_uris": null,
+      "software_map": [],
+      "product_profiles": []
+    },
+    "references": [
+      "https://vuldb.com/cve/CVE-2026-160165",
+      "https://github.com/fantasticit/think/issues/297",
+      "https://vuldb.com/vuln/465479/cti",
+      "https://vuldb.com/submit/1161911",
+      "https://vuldb.com/vuln/465479",
+      "https://github.com/fantasticit/think/"
+    ],
+    "sources": {
+      "vulners_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160165",
+      "nvd_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160165"
+    },
+    "item_id": "CVE-2026-160165",
+    "_relevance": {
+      "keep": false,
+      "score": 0.25,
+      "primary_pir": "none",
+      "reason": "Generic open-source project with hard-coded JWT key in dev config, no enterprise or DPI sector footprint.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-159405",
+    "identity": {
+      "title": "CVE-2026-159405",
+      "published": "2026-12-27 09:09:56",
+      "modified": "2026-12-27 09:18:05",
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Supsystic Contact Form by Supsystic contact-form-by-supsystic allows Reflected XSS.This issue affects Contact Form by Supsystic: from n/a before 1.13.5."
+    },
+    "cvss": {
+      "base_score": 7.1,
+      "severity": "HIGH",
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "REQUIRED",
+      "scope": "CHANGED",
+      "confidentiality_impact": "LOW",
+      "integrity_impact": "LOW",
+      "availability_impact": "LOW",
+      "band": "High"
+    },
+    "epss": {
+      "score": 0.00334,
+      "percentile": 0.28004,
+      "date": "2026-12-27"
+    },
+    "exploitation": {
+      "wild_exploited": false,
+      "wild_exploited_sources": [],
+      "wild_exploited_by_vulncheck_kev": false,
+      "vulncheck_kev_date_added": null,
+      "vulncheck_evidence_count": null,
+      "vulncheck_exploit_repo_count": null,
+      "wild_exploited_by_cisa_kev": false,
+      "cisa_kev_date_added": null,
+      "wild_exploited_by_cisa": false,
+      "has_exploit_bulletin": false,
+      "has_exploit_reference": false,
+      "has_public_exploit_provider": false,
+      "has_github_exploit": false,
+      "top_reference_url": "https://patchstack.com/database/wordpress/plugin/contact-form-by-supsystic/vulnerability/wordpress-contact-form-by-supsystic-plugin-1-13-5-cross-site-scripting-xss-vulnerability?_s_id=cve"
+    },
+    "ssvc": {
+      "exploitation": null,
+      "automatable": null,
+      "technical_impact": null,
+      "poc": false
+    },
+    "barriers": {
+      "attack_vector": "NETWORK",
+      "privileges_required": "NONE",
+      "user_interaction": "REQUIRED",
+      "summary": "network, privileges: NONE, user interaction: REQUIRED"
+    },
+    "weakness": {
+      "cwe_ids": [
+        "CWE-79"
+      ],
+      "cwe_primary": "CWE-79",
+      "cwe_family": "XSS",
+      "cwe_names": {
+        "CWE-79": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')"
+      }
+    },
+    "software": {
+      "vendors": "Supsystic",
+      "products": "Contact Form by Supsystic",
+      "cpe_uris": "cpe:2.3:a:supsystic:contact_form:*:*:*:*:*:wordpress:*:*",
+      "software_map": [
+        {
+          "key": "supsystic:contact form by supsystic",
+          "vendor": "supsystic",
+          "product": "Contact Form by Supsystic",
+          "source": "cna_vendor_product",
+          "sample_cpe": null,
+          "category": null,
+          "platform": null,
+          "surface": null,
+          "tags": null
+        }
+      ],
+      "product_profiles": [
+        {
+          "product_id": "supsystic:contact_form",
+          "role": "primary",
+          "card": "Contact Form by Supsystic by supsystic (commercial, small). plugin_extension. Does: web/cms. Built with php (memory-safe). Frameworks: wordpress. Typically internet_facing_by_design. Interfaces: web_ui. Ecosystem: plugin of wordpress. Profile: rules+knowledge:wordpress-plugins, 2026-12, low/medium.",
+          "network_position": "internet_facing_by_design",
+          "product_type": "plugin_extension",
+          "languages": [
+            "php"
+          ],
+          "function": [
+            "web/cms"
+          ]
+        }
+      ]
+    },
+    "references": [
+      "https://patchstack.com/database/wordpress/plugin/contact-form-by-supsystic/vulnerability/wordpress-contact-form-by-supsystic-plugin-1-13-5-cross-site-scripting-xss-vulnerability?_s_id=cve"
+    ],
+    "sources": {
+      "vulners_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-159405",
+      "nvd_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-159405"
+    },
+    "item_id": "CVE-2026-159405",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "WordPress plugin with reflected XSS, falling under consumer-only CMS add-on exclusion.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-152549",
+    "identity": {
+      "title": "CVE-2026-152549",
+      "published": "2026-12-27 08:01:36",
+      "modified": "2026-12-27 08:18:31",
+      "description": "Cross-Site Request Forgery (CSRF) vulnerability in tychesoftwares Order Delivery Date for WooCommerce order-delivery-date-for-woocommerce allows Cross Site Request Forgery.This issue affects Order Delivery Date for WooCommerce: from n/a before 5.0.1."
+    },
+    "cvss": {
+      "base_score": 8.8,
+      "severity": "HIGH",
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "REQUIRED",
+      "scope": "UNCHANGED",
+      "confidentiality_impact": "HIGH",
+      "integrity_impact": "HIGH",
+      "availability_impact": "HIGH",
+      "band": "High"
+    },
+    "epss": {
+      "score": 0.00166,
+      "percentile": 0.05557,
+      "date": "2026-12-27"
+    },
+    "exploitation": {
+      "wild_exploited": false,
+      "wild_exploited_sources": [],
+      "wild_exploited_by_vulncheck_kev": false,
+      "vulncheck_kev_date_added": null,
+      "vulncheck_evidence_count": null,
+      "vulncheck_exploit_repo_count": null,
+      "wild_exploited_by_cisa_kev": false,
+      "cisa_kev_date_added": null,
+      "wild_exploited_by_cisa": false,
+      "has_exploit_bulletin": false,
+      "has_exploit_reference": false,
+      "has_public_exploit_provider": false,
+      "has_github_exploit": false,
+      "top_reference_url": "https://patchstack.com/database/wordpress/plugin/order-delivery-date-for-woocommerce/vulnerability/wordpress-order-delivery-date-for-woocommerce-plugin-5-0-1-cross-site-request-forgery-csrf-vulnerability?_s_id=cve"
+    },
+    "ssvc": {
+      "exploitation": null,
+      "automatable": null,
+      "technical_impact": null,
+      "poc": false
+    },
+    "barriers": {
+      "attack_vector": "NETWORK",
+      "privileges_required": "NONE",
+      "user_interaction": "REQUIRED",
+      "summary": "network, privileges: NONE, user interaction: REQUIRED"
+    },
+    "weakness": {
+      "cwe_ids": [
+        "CWE-352"
+      ],
+      "cwe_primary": "CWE-352",
+      "cwe_family": null,
+      "cwe_names": {
+        "CWE-352": "Cross-Site Request Forgery (CSRF)"
+      }
+    },
+    "software": {
+      "vendors": "tychesoftwares",
+      "products": "Order Delivery Date for WooCommerce",
+      "cpe_uris": "cpe:2.3:a:tychesoftwares:order_delivery_date_for_woocommerce:*:*:*:*:*:wordpress:*:*",
+      "software_map": [
+        {
+          "key": "tychesoftwares:order delivery date for woocommerce",
+          "vendor": "tychesoftwares",
+          "product": "Order Delivery Date for WooCommerce",
+          "source": "cna_vendor_product",
+          "sample_cpe": null,
+          "category": null,
+          "platform": null,
+          "surface": null,
+          "tags": null
+        }
+      ],
+      "product_profiles": [
+        {
+          "product_id": "tychesoftwares:order_delivery_date_for_woocommerce",
+          "role": "primary",
+          "card": "Order Delivery Date for WooCommerce by Tyche software (commercial, small, IN). plugin_extension. Does: web/cms. Built with php (memory-safe). Frameworks: wordpress. Typically internet_facing_by_design. Interfaces: web_ui. Ecosystem: plugin of wordpress. Profile: rules+knowledge:wordpress-plugins,generic-web-plugin, 2026-12, low/medium.",
+          "network_position": "internet_facing_by_design",
+          "product_type": "plugin_extension",
+          "languages": [
+            "php"
+          ],
+          "function": [
+            "web/cms"
+          ]
+        }
+      ]
+    },
+    "references": [
+      "https://patchstack.com/database/wordpress/plugin/order-delivery-date-for-woocommerce/vulnerability/wordpress-order-delivery-date-for-woocommerce-plugin-5-0-1-cross-site-request-forgery-csrf-vulnerability?_s_id=cve"
+    ],
+    "sources": {
+      "vulners_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-152549",
+      "nvd_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-152549"
+    },
+    "item_id": "CVE-2026-152549",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "WooCommerce plugin with CSRF, falling under consumer-only CMS add-on exclusion.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-159667",
+    "identity": {
+      "title": "CVE-2026-159667",
+      "published": "2026-12-27 08:01:36",
+      "modified": "2026-12-27 08:18:31",
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Themify Themify Event Post themify-event-post allows Stored XSS.This issue affects Themify Event Post: from n/a before 1.3.9."
+    },
+    "cvss": {
+      "base_score": 7.1,
+      "severity": "HIGH",
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "REQUIRED",
+      "scope": "CHANGED",
+      "confidentiality_impact": "LOW",
+      "integrity_impact": "LOW",
+      "availability_impact": "LOW",
+      "band": "High"
+    },
+    "epss": {
+      "score": 0.0019,
+      "percentile": 0.08464,
+      "date": "2026-12-27"
+    },
+    "exploitation": {
+      "wild_exploited": false,
+      "wild_exploited_sources": [],
+      "wild_exploited_by_vulncheck_kev": false,
+      "vulncheck_kev_date_added": null,
+      "vulncheck_evidence_count": null,
+      "vulncheck_exploit_repo_count": null,
+      "wild_exploited_by_cisa_kev": false,
+      "cisa_kev_date_added": null,
+      "wild_exploited_by_cisa": false,
+      "has_exploit_bulletin": false,
+      "has_exploit_reference": false,
+      "has_public_exploit_provider": false,
+      "has_github_exploit": false,
+      "top_reference_url": "https://patchstack.com/database/wordpress/plugin/themify-event-post/vulnerability/wordpress-themify-event-post-plugin-1-3-9-cross-site-scripting-xss-vulnerability?_s_id=cve"
+    },
+    "ssvc": {
+      "exploitation": null,
+      "automatable": null,
+      "technical_impact": null,
+      "poc": false
+    },
+    "barriers": {
+      "attack_vector": "NETWORK",
+      "privileges_required": "NONE",
+      "user_interaction": "REQUIRED",
+      "summary": "network, privileges: NONE, user interaction: REQUIRED"
+    },
+    "weakness": {
+      "cwe_ids": [
+        "CWE-79"
+      ],
+      "cwe_primary": "CWE-79",
+      "cwe_family": "XSS",
+      "cwe_names": {
+        "CWE-79": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')"
+      }
+    },
+    "software": {
+      "vendors": "Themify",
+      "products": "Themify Event Post",
+      "cpe_uris": "cpe:2.3:a:avecnous:event_post:*:*:*:*:*:wordpress:*:*",
+      "software_map": [],
+      "product_profiles": [
+        {
+          "product_id": "avecnous:event_post",
+          "role": "primary",
+          "card": "Event post by NOUS Ouvert Utile et Simple. plugin_extension. Does: web/cms. Built with php (memory-safe). Frameworks: wordpress. Typically internet_facing_by_design. Interfaces: web_ui. Ecosystem: plugin of wordpress. Profile: rules+knowledge:wordpress-plugins, 2026-12, low/medium.",
+          "network_position": "internet_facing_by_design",
+          "product_type": "plugin_extension",
+          "languages": [
+            "php"
+          ],
+          "function": [
+            "web/cms"
+          ]
+        }
+      ]
+    },
+    "references": [
+      "https://patchstack.com/database/wordpress/plugin/themify-event-post/vulnerability/wordpress-themify-event-post-plugin-1-3-9-cross-site-scripting-xss-vulnerability?_s_id=cve"
+    ],
+    "sources": {
+      "vulners_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-159667",
+      "nvd_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-159667"
+    },
+    "item_id": "CVE-2026-159667",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "WordPress plugin with stored XSS, falling under consumer-only CMS add-on exclusion.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-159407",
+    "identity": {
+      "title": "CVE-2026-159407",
+      "published": "2026-12-27 07:03:43",
+      "modified": "2026-12-27 07:17:22",
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Kings Plugins B2BKing b2bking-wholesale-for-woocommerce allows Reflected XSS.This issue affects B2BKing: from n/a before 5.2.90."
+    },
+    "cvss": {
+      "base_score": 7.1,
+      "severity": "HIGH",
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "REQUIRED",
+      "scope": "CHANGED",
+      "confidentiality_impact": "LOW",
+      "integrity_impact": "LOW",
+      "availability_impact": "LOW",
+      "band": "High"
+    },
+    "epss": {
+      "score": 0.00257,
+      "percentile": 0.17787,
+      "date": "2026-12-27"
+    },
+    "exploitation": {
+      "wild_exploited": false,
+      "wild_exploited_sources": [],
+      "wild_exploited_by_vulncheck_kev": false,
+      "vulncheck_kev_date_added": null,
+      "vulncheck_evidence_count": null,
+      "vulncheck_exploit_repo_count": null,
+      "wild_exploited_by_cisa_kev": false,
+      "cisa_kev_date_added": null,
+      "wild_exploited_by_cisa": false,
+      "has_exploit_bulletin": false,
+      "has_exploit_reference": false,
+      "has_public_exploit_provider": false,
+      "has_github_exploit": false,
+      "top_reference_url": "https://patchstack.com/database/wordpress/plugin/b2bking-wholesale-for-woocommerce/vulnerability/wordpress-b2bking-plugin-5-2-90-cross-site-scripting-xss-vulnerability?_s_id=cve"
+    },
+    "ssvc": {
+      "exploitation": null,
+      "automatable": null,
+      "technical_impact": null,
+      "poc": false
+    },
+    "barriers": {
+      "attack_vector": "NETWORK",
+      "privileges_required": "NONE",
+      "user_interaction": "REQUIRED",
+      "summary": "network, privileges: NONE, user interaction: REQUIRED"
+    },
+    "weakness": {
+      "cwe_ids": [
+        "CWE-79"
+      ],
+      "cwe_primary": "CWE-79",
+      "cwe_family": "XSS",
+      "cwe_names": {
+        "CWE-79": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')"
+      }
+    },
+    "software": {
+      "vendors": "Kings Plugins",
+      "products": "B2BKing",
+      "cpe_uris": "cpe:2.3:a:webwizards:b2bking:*:*:*:*:*:wordpress:*:*",
+      "software_map": [],
+      "product_profiles": [
+        {
+          "product_id": "webwizards:b2bking",
+          "role": "primary",
+          "card": "B2BKing by Kings Plugins. plugin_extension. Does: web/cms. Built with php (memory-safe). Frameworks: wordpress. Typically internet_facing_by_design. Interfaces: web_ui. Ecosystem: plugin of wordpress. Profile: rules+knowledge:wordpress-plugins, 2026-12, low/medium.",
+          "network_position": "internet_facing_by_design",
+          "product_type": "plugin_extension",
+          "languages": [
+            "php"
+          ],
+          "function": [
+            "web/cms"
+          ]
+        }
+      ]
+    },
+    "references": [
+      "https://patchstack.com/database/wordpress/plugin/b2bking-wholesale-for-woocommerce/vulnerability/wordpress-b2bking-plugin-5-2-90-cross-site-scripting-xss-vulnerability?_s_id=cve"
+    ],
+    "sources": {
+      "vulners_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-159407",
+      "nvd_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-159407"
+    },
+    "item_id": "CVE-2026-159407",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "WooCommerce plugin with reflected XSS, consumer e-commerce add-on with no DPI or enterprise identity nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-159412",
+    "identity": {
+      "title": "CVE-2026-159412",
+      "published": "2026-12-27 07:03:43",
+      "modified": "2026-12-27 07:17:22",
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in CodePeople2 Sell Downloads sell-downloads allows Reflected XSS.This issue affects Sell Downloads: from n/a before 1.2.9."
+    },
+    "cvss": {
+      "base_score": 7.1,
+      "severity": "HIGH",
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "REQUIRED",
+      "scope": "CHANGED",
+      "confidentiality_impact": "LOW",
+      "integrity_impact": "LOW",
+      "availability_impact": "LOW",
+      "band": "High"
+    },
+    "epss": {
+      "score": 0.00257,
+      "percentile": 0.17787,
+      "date": "2026-12-27"
+    },
+    "exploitation": {
+      "wild_exploited": false,
+      "wild_exploited_sources": [],
+      "wild_exploited_by_vulncheck_kev": false,
+      "vulncheck_kev_date_added": null,
+      "vulncheck_evidence_count": null,
+      "vulncheck_exploit_repo_count": null,
+      "wild_exploited_by_cisa_kev": false,
+      "cisa_kev_date_added": null,
+      "wild_exploited_by_cisa": false,
+      "has_exploit_bulletin": false,
+      "has_exploit_reference": false,
+      "has_public_exploit_provider": false,
+      "has_github_exploit": false,
+      "top_reference_url": "https://patchstack.com/database/wordpress/plugin/sell-downloads/vulnerability/wordpress-sell-downloads-plugin-1-2-9-cross-site-scripting-xss-vulnerability?_s_id=cve"
+    },
+    "ssvc": {
+      "exploitation": null,
+      "automatable": null,
+      "technical_impact": null,
+      "poc": false
+    },
+    "barriers": {
+      "attack_vector": "NETWORK",
+      "privileges_required": "NONE",
+      "user_interaction": "REQUIRED",
+      "summary": "network, privileges: NONE, user interaction: REQUIRED"
+    },
+    "weakness": {
+      "cwe_ids": [
+        "CWE-79"
+      ],
+      "cwe_primary": "CWE-79",
+      "cwe_family": "XSS",
+      "cwe_names": {
+        "CWE-79": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')"
+      }
+    },
+    "software": {
+      "vendors": "CodePeople2",
+      "products": "Sell Downloads",
+      "cpe_uris": "cpe:2.3:a:codepeople:sell_downloads:*:*:*:*:*:wordpress:*:*",
+      "software_map": [],
+      "product_profiles": [
+        {
+          "product_id": "codepeople:sell_downloads",
+          "role": "primary",
+          "card": "Sell Downloads by Codepeople (commercial, small, ES). plugin_extension. Does: web/cms. Built with php (memory-safe). Frameworks: wordpress. Typically internet_facing_by_design. Interfaces: web_ui. Ecosystem: plugin of wordpress. Profile: rules+knowledge:wordpress-plugins, 2026-12, low/medium.",
+          "network_position": "internet_facing_by_design",
+          "product_type": "plugin_extension",
+          "languages": [
+            "php"
+          ],
+          "function": [
+            "web/cms"
+          ]
+        }
+      ]
+    },
+    "references": [
+      "https://patchstack.com/database/wordpress/plugin/sell-downloads/vulnerability/wordpress-sell-downloads-plugin-1-2-9-cross-site-scripting-xss-vulnerability?_s_id=cve"
+    ],
+    "sources": {
+      "vulners_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-159412",
+      "nvd_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-159412"
+    },
+    "item_id": "CVE-2026-159412",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "WordPress plugin with reflected XSS, consumer e-commerce add-on with no DPI or enterprise identity nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160150",
+    "identity": {
+      "title": "CVE-2026-160150",
+      "published": "2026-12-27 05:15:09",
+      "modified": "2026-12-27 16:09:43",
+      "description": "A vulnerability was determined in benavlabs FastAPI-boilerplate up to 0.17.0. This impacts an unknown function of the file src/app/core/config.py of the component Config Handler. This manipulation of the argument SECRET_KEY causes use of hard-coded cryptographic key\r . The attack may be initiated remotely. The exploit has been publicly disclosed and may be utilized. The project was informed of the problem early through an issue report but has not responded yet."
+    },
+    "cvss": {
+      "base_score": 7.3,
+      "severity": "HIGH",
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE",
+      "scope": "UNCHANGED",
+      "confidentiality_impact": "LOW",
+      "integrity_impact": "LOW",
+      "availability_impact": "LOW",
+      "band": "High"
+    },
+    "epss": {
+      "score": 0.00359,
+      "percentile": 0.31031,
+      "date": "2026-12-27"
+    },
+    "exploitation": {
+      "wild_exploited": false,
+      "wild_exploited_sources": [],
+      "wild_exploited_by_vulncheck_kev": false,
+      "vulncheck_kev_date_added": null,
+      "vulncheck_evidence_count": null,
+      "vulncheck_exploit_repo_count": null,
+      "wild_exploited_by_cisa_kev": false,
+      "cisa_kev_date_added": null,
+      "wild_exploited_by_cisa": false,
+      "has_exploit_bulletin": false,
+      "has_exploit_reference": true,
+      "has_public_exploit_provider": false,
+      "has_github_exploit": false,
+      "top_reference_url": "https://github.com/benavlabs/FastAPI-boilerplate/"
+    },
+    "ssvc": {
+      "exploitation": null,
+      "automatable": null,
+      "technical_impact": null,
+      "poc": false
+    },
+    "barriers": {
+      "attack_vector": "NETWORK",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE",
+      "summary": "network, privileges: NONE, user interaction: NONE"
+    },
+    "weakness": {
+      "cwe_ids": [
+        "CWE-320",
+        "CWE-321"
+      ],
+      "cwe_primary": "CWE-320",
+      "cwe_family": null,
+      "cwe_names": {
+        "CWE-321": "Use of Hard-coded Cryptographic Key"
+      }
+    },
+    "software": {
+      "vendors": "benavlabs",
+      "products": "FastAPI-boilerplate",
+      "cpe_uris": null,
+      "software_map": [],
+      "product_profiles": []
+    },
+    "references": [
+      "https://vuldb.com/submit/1161850",
+      "https://vuldb.com/vuln/465464/cti",
+      "https://vuldb.com/cve/CVE-2026-160150",
+      "https://vuldb.com/vuln/465464",
+      "https://github.com/benavlabs/FastAPI-boilerplate/",
+      "https://github.com/benavlabs/FastAPI-boilerplate/issues/308"
+    ],
+    "sources": {
+      "vulners_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160150",
+      "nvd_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160150"
+    },
+    "item_id": "CVE-2026-160150",
+    "_relevance": {
+      "keep": false,
+      "score": 0.3,
+      "primary_pir": "none",
+      "reason": "Developer boilerplate with hard-coded cryptographic key; lacks direct enterprise or DPI infrastructure footprint.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160147",
+    "identity": {
+      "title": "CVE-2026-160147",
+      "published": "2026-12-27 04:30:12",
+      "modified": "2026-12-27 05:19:28",
+      "description": "A flaw has been found in ngzxing IntellectKindergarten_Managamenet_System up to e01c2d383d08e78a4b96a923d6e7952f16829210. The affected element is an unknown function of the file profileParentProcess.php. Executing a manipulation of the argument pIC can lead to sql injection. It is possible to launch the attack remotely. The exploit has been published and may be used. This product takes the approach of rolling releases to provide continious delivery. Therefore, version details for affected and updated releases are not available. The project was informed of the problem early through an issue report but has not responded yet."
+    },
+    "cvss": {
+      "base_score": 7.3,
+      "severity": "HIGH",
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE",
+      "scope": "UNCHANGED",
+      "confidentiality_impact": "LOW",
+      "integrity_impact": "LOW",
+      "availability_impact": "LOW",
+      "band": "High"
+    },
+    "epss": {
+      "score": 0.00263,
+      "percentile": 0.18669,
+      "date": "2026-12-27"
+    },
+    "exploitation": {
+      "wild_exploited": false,
+      "wild_exploited_sources": [],
+      "wild_exploited_by_vulncheck_kev": false,
+      "vulncheck_kev_date_added": null,
+      "vulncheck_evidence_count": null,
+      "vulncheck_exploit_repo_count": null,
+      "wild_exploited_by_cisa_kev": false,
+      "cisa_kev_date_added": null,
+      "wild_exploited_by_cisa": false,
+      "has_exploit_bulletin": false,
+      "has_exploit_reference": true,
+      "has_public_exploit_provider": false,
+      "has_github_exploit": false,
+      "top_reference_url": "https://github.com/ngzxing/IntellectKindergarten_Managamenet_System/"
+    },
+    "ssvc": {
+      "exploitation": null,
+      "automatable": null,
+      "technical_impact": null,
+      "poc": false
+    },
+    "barriers": {
+      "attack_vector": "NETWORK",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE",
+      "summary": "network, privileges: NONE, user interaction: NONE"
+    },
+    "weakness": {
+      "cwe_ids": [
+        "CWE-74",
+        "CWE-89"
+      ],
+      "cwe_primary": "CWE-74",
+      "cwe_family": "Injection",
+      "cwe_names": {
+        "CWE-74": "Improper Neutralization of Special Elements in Output Used by a Downstream Component ('Injection')",
+        "CWE-89": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+      }
+    },
+    "software": {
+      "vendors": "ngzxing",
+      "products": "IntellectKindergarten_Managamenet_System",
+      "cpe_uris": null,
+      "software_map": [],
+      "product_profiles": [
+        {
+          "product_id": "ngzxing:intellectkindergarten_managamenet_system",
+          "role": "primary",
+          "card": "IntellectKindergarten_Managamenet_System by ngzxing.",
+          "network_position": null,
+          "product_type": null,
+          "languages": null,
+          "function": null
+        }
+      ]
+    },
+    "references": [
+      "https://vuldb.com/vuln/465461/cti",
+      "https://github.com/ngzxing/IntellectKindergarten_Managamenet_System/",
+      "https://vuldb.com/cve/CVE-2026-160147",
+      "https://github.com/ngzxing/IntellectKindergarten_Managamenet_System/issues/7",
+      "https://vuldb.com/vuln/465461",
+      "https://vuldb.com/submit/1161586"
+    ],
+    "sources": {
+      "vulners_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160147",
+      "nvd_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160147"
+    },
+    "item_id": "CVE-2026-160147",
+    "_relevance": {
+      "keep": false,
+      "score": 0.25,
+      "primary_pir": "none",
+      "reason": "Education sector management system with SQL injection; lacks DPI sector nexus or enterprise infrastructure footprint.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160145",
+    "identity": {
+      "title": "CVE-2026-160145",
+      "published": "2026-12-27 04:00:17",
+      "modified": "2026-12-27 04:18:05",
+      "description": "A vulnerability has been found in doramart DoraCMS up to 1.1.1. This impacts the function updateOneByID of the file routes/users.js of the component Users Route. Such manipulation of the argument uid leads to authorization bypass. The attack can be launched remotely. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not respond in any way."
+    },
+    "cvss": {
+      "base_score": 7.3,
+      "severity": "HIGH",
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE",
+      "scope": "UNCHANGED",
+      "confidentiality_impact": "LOW",
+      "integrity_impact": "LOW",
+      "availability_impact": "LOW",
+      "band": "High"
+    },
+    "epss": {
+      "score": 0.00364,
+      "percentile": 0.31643,
+      "date": "2026-12-27"
+    },
+    "exploitation": {
+      "wild_exploited": false,
+      "wild_exploited_sources": [],
+      "wild_exploited_by_vulncheck_kev": false,
+      "vulncheck_kev_date_added": null,
+      "vulncheck_evidence_count": null,
+      "vulncheck_exploit_repo_count": null,
+      "wild_exploited_by_cisa_kev": false,
+      "cisa_kev_date_added": null,
+      "wild_exploited_by_cisa": false,
+      "has_exploit_bulletin": false,
+      "has_exploit_reference": true,
+      "has_public_exploit_provider": false,
+      "has_github_exploit": false,
+      "top_reference_url": "https://github.com/zast-ai/vulnerability-reports/blob/main/DoraCMS/AAT.md"
+    },
+    "ssvc": {
+      "exploitation": null,
+      "automatable": null,
+      "technical_impact": null,
+      "poc": false
+    },
+    "barriers": {
+      "attack_vector": "NETWORK",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE",
+      "summary": "network, privileges: NONE, user interaction: NONE"
+    },
+    "weakness": {
+      "cwe_ids": [
+        "CWE-285",
+        "CWE-639"
+      ],
+      "cwe_primary": "CWE-285",
+      "cwe_family": null,
+      "cwe_names": {
+        "CWE-285": "Improper Authorization",
+        "CWE-639": "Authorization Bypass Through User-Controlled Key"
+      }
+    },
+    "software": {
+      "vendors": "doramart",
+      "products": "DoraCMS",
+      "cpe_uris": "cpe:2.3:a:html-js:doracms:1.1.0:*:*:*:*:*:*:*,cpe:2.3:a:html-js:doracms:1.1.1:*:*:*:*:*:*:*",
+      "software_map": [],
+      "product_profiles": [
+        {
+          "product_id": "html-js:doracms",
+          "role": "primary",
+          "card": "DoraCMS by doramart (individual_developer, individual, CN). application. Does: web/cms. Built with javascript_node, typescript (memory-safe). Frameworks: node, vue, other. Deployed as on_prem_server, container. Typically internet_facing_by_design. Interfaces: web_ui, rest_api, admin_console. Auth: local_accounts, api_keys. Typical compensating controls: waf, admin_interface_restriction, disable_feature. Profile: llm:analyst, 2026-12, high/low/medium.",
+          "network_position": "internet_facing_by_design",
+          "product_type": "application",
+          "languages": [
+            "javascript_node",
+            "typescript"
+          ],
+          "function": [
+            "web/cms"
+          ]
+        }
+      ]
+    },
+    "references": [
+      "https://vuldb.com/vuln/465453",
+      "https://github.com/zast-ai/vulnerability-reports/blob/main/DoraCMS/AAT.md",
+      "https://vuldb.com/submit/1124414",
+      "https://vuldb.com/vuln/465453/cti",
+      "https://vuldb.com/cve/CVE-2026-160145"
+    ],
+    "sources": {
+      "vulners_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160145",
+      "nvd_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160145"
+    },
+    "item_id": "CVE-2026-160145",
+    "_relevance": {
+      "keep": false,
+      "score": 0.3,
+      "primary_pir": "none",
+      "reason": "Generic CMS authorization bypass; consumer/web software without enterprise or DPI infrastructure footprint.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160445",
+    "identity": {
+      "title": "CVE-2026-160445",
+      "published": "2026-12-27 03:01:55",
+      "modified": "2026-12-27 04:18:05",
+      "description": "Mouthful 1.1.1 through 1.2.0 contains an authentication bypass vulnerability in Router.Login() that ignores the disablePasswordLogin setting on OAuth-only instances. Unauthenticated attackers can send an empty or sample password to POST /v1/admin/login to obtain an administrator session and read, publish, edit, or delete comments."
+    },
+    "cvss": {
+      "base_score": 8.8,
+      "severity": "HIGH",
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE",
+      "scope": "UNCHANGED",
+      "confidentiality_impact": "LOW",
+      "integrity_impact": "HIGH",
+      "availability_impact": "NONE",
+      "band": "High"
+    },
+    "epss": {
+      "score": 0.00548,
+      "percentile": 0.47205,
+      "date": "2026-12-27"
+    },
+    "exploitation": {
+      "wild_exploited": false,
+      "wild_exploited_sources": [],
+      "wild_exploited_by_vulncheck_kev": false,
+      "vulncheck_kev_date_added": null,
+      "vulncheck_evidence_count": null,
+      "vulncheck_exploit_repo_count": null,
+      "wild_exploited_by_cisa_kev": false,
+      "cisa_kev_date_added": null,
+      "wild_exploited_by_cisa": false,
+      "has_exploit_bulletin": false,
+      "has_exploit_reference": true,
+      "has_public_exploit_provider": false,
+      "has_github_exploit": false,
+      "top_reference_url": "https://github.com/vkuznecovas/mouthful/blob/1.2.0/api/server.go#L27-L36"
+    },
+    "ssvc": {
+      "exploitation": null,
+      "automatable": null,
+      "technical_impact": null,
+      "poc": false
+    },
+    "barriers": {
+      "attack_vector": "NETWORK",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE",
+      "summary": "network, privileges: NONE, user interaction: NONE"
+    },
+    "weakness": {
+      "cwe_ids": [
+        "CWE-287"
+      ],
+      "cwe_primary": "CWE-287",
+      "cwe_family": null,
+      "cwe_names": {
+        "CWE-287": "Improper Authentication"
+      }
+    },
+    "software": {
+      "vendors": "vkuznecovas",
+      "products": "mouthful",
+      "cpe_uris": "cpe:2.3:a:vkuznecovas:mouthful:*:*:*:*:*:*:*:*",
+      "software_map": [],
+      "product_profiles": []
+    },
+    "references": [
+      "https://github.com/vkuznecovas/mouthful/blob/1.2.0/api/server.go#L27-L36",
+      "https://github.com/vkuznecovas/mouthful/blob/1.2.0/api/server.go#L150-L154",
+      "https://github.com/vkuznecovas/mouthful/issues/151",
+      "https://www.vulncheck.com/advisories/mouthful-1.1.1-through-1.2.0-authentication-bypass-via-password-login-on-oauth-only-instances",
+      "https://github.com/vkuznecovas/mouthful/blob/1.2.0/api/router.go#L416-L435"
+    ],
+    "sources": {
+      "vulners_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160445",
+      "nvd_href": "https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2026-160445"
+    },
+    "item_id": "CVE-2026-160445",
+    "_relevance": {
+      "keep": false,
+      "score": 0.35,
+      "primary_pir": "none",
+      "reason": "Web comment system authentication bypass; consumer-facing web software without enterprise or DPI infrastructure footprint.",
+      "fail_open": false
+    }
+  }
+]
