@@ -1,0 +1,242 @@
+[
+  {
+    "id": "CVE-2026-145722",
+    "published": "2026-12-28 14:44:37",
+    "cvss": 10.0,
+    "epss": null,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "Local file inclusion in Systancia CyberElements Gate (formerly IPdiva) through 8.9.1 and CyberElements Cleanroom through 4.6.1. A remote attacker could exploit it in order to execute arbitrary commands on the server. When chained with CVE-2026-145723, this leads to arbitrary command execution as root. This vulnerability has been exploited in the wild.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Enterprise email gateway LFI and privilege escalation lack the authentication or identity nexus required for this stream.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-145723",
+    "published": "2026-12-28 14:44:42",
+    "cvss": 8.5,
+    "epss": null,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "Incorrect permission assignment vulnerability in Systancia CyberElements Gate (formerly IPdiva) through 8.9.1 and CyberElements Cleanroom through 4.6.1. A script owned by the zope user is executed with root privileges by a systemd service. An attacker controlling the zope account can modify this script to insert arbitrary commands, which are then executed as root. This vulnerability can be chained with CVE-2026-145722 to achieve remote code execution as root. This vulnerability has been exploited in the wild.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Local privilege escalation in email gateway software lacks authentication or identity nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160180",
+    "published": "2026-12-27 13:30:15",
+    "cvss": 10.0,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A security vulnerability has been detected in Linksys E5600 1.1.0.26. The impacted element is an unknown function of the component mod_session. Such manipulation leads to improper authentication. The attack may be launched remotely. The exploit has been disclosed publicly and may be used.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Consumer home router with improper authentication hits the hard consumer/IoT exclusion.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160657",
+    "published": "2026-12-28 01:38:42",
+    "cvss": 9.8,
+    "epss": 0.01027,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Papercut SMTP 8.0.0 before 8.1.1 contains a missing authentication vulnerability in the PUT /api/rules handler that allows unauthenticated attackers to store Invoke Process rules. Attackers can set ProcessToRun and ProcessCommandLine values, then send one SMTP message to execute an arbitrary program as the service user.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Print management software missing authentication lacks identity/access infrastructure nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-84255",
+    "published": "2026-12-28 06:00:08",
+    "cvss": 9.8,
+    "epss": 0.00312,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "The PrivateContent Free WordPress plugin before 1.6.0, Private Content WordPress plugin before 9.11.0 do not correctly validate a token before issuing an authentication cookie for a user identifier taken from the request, allowing unauthenticated attackers to obtain a session as any user, including administrators.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "WordPress plugin token validation flaw hits the hard consumer/hobbyist exclusion despite authentication bypass.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160873",
+    "published": "2026-12-28 15:35:21",
+    "cvss": 9.8,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "PCLink before 5.2.1 contains a missing authentication vulnerability in the /ui/pairing routes that allows unauthenticated attackers to approve their own pairing requests. Attackers who can reach the PCLink port can obtain a valid API key and abuse default macros permission with command-type macro steps to execute shell commands on the host.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Peripheral management software missing authentication lacks identity/access infrastructure nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160697",
+    "published": "2026-12-28 04:33:52",
+    "cvss": 9.3,
+    "epss": 0.01107,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "LeedRSS Leed before 1.16.1 allows unauthenticated remote code execution because the installPlugin action in action.php omits an authentication check, allowing a remote user to invoke Plugin::install() in Plugin.class.php with an arbitrary archive URL that is extracted into the plugins/ directory and automatically included via common.php when declared with @type component.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Self-hosted RSS reader missing authentication lacks identity/access infrastructure nexus and leans hobbyist.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160567",
+    "published": "2026-12-27 13:42:27",
+    "cvss": 9.3,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "OpenCOOP opencode-plugin before 1.15.0 contains a missing authentication vulnerability in host mode that allows remote attackers to dispatch MCP tool calls on /mcp, /sse and /messages without authenticating. Attackers reaching the 0.0.0.0 listener or public tunnel can call read_file and write_file to read and overwrite workspace files, and abuse /ui/api to read configuration and generate team invites.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Developer tool plugin with missing authentication, no identity/access infrastructure or DPI sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160357",
+    "published": "2026-12-28 20:05:28",
+    "cvss": 9.3,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "The issue involves the HCP metadata query (MQE Search) interface. The vulnerability results from the combined exploitation of an authentication bypass and the Apache Solr CoreAdmin functionality, which may allow an unauthorized party to place and execute malicious files on the affected system without presenting valid credentials. Product Security has reproduced it in its laboratory.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Authentication bypass in Apache Solr search platform, not identity/access infrastructure or DPI sector software.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160967",
+    "published": "2026-12-28 16:45:22",
+    "cvss": 9.3,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "TestLink version 1.9.20 and prior contains an unauthenticated code injection vulnerability in install/installNewDB.php that allows remote attackers to execute arbitrary PHP code. The installer remains reachable after installation and writes the tl_loginpassword value unescaped into the DB_PASS definition in config_db.inc.php, which is included on every page. Attackers can point the installer at a database server they control and supply a password containing a single quote to inject PHP code. This is an incomplete fix of CVE-2018-7466.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Unauthenticated code injection in TestLink test management tool, no identity/access or DPI nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160861",
+    "published": "2026-12-28 15:35:35",
+    "cvss": 9.2,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Baihu Panel 1.1.17 before 1.8.2 contains a missing authentication vulnerability in TravelProxyMiddleware that allows unauthenticated attackers to proxy requests to child nodes with stored admin tokens. Attackers can set the active_interconnect_node_id cookie to a known child node ID to act as administrator, managing and running its scripts and tasks.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Missing authentication in Baihu Panel server management tool, no identity/access infrastructure or DPI sector relevance.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160445",
+    "published": "2026-12-27 03:01:55",
+    "cvss": 8.8,
+    "epss": 0.00548,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Mouthful 1.1.1 through 1.2.0 contains an authentication bypass vulnerability in Router.Login() that ignores the disablePasswordLogin setting on OAuth-only instances. Unauthenticated attackers can send an empty or sample password to POST /v1/admin/login to obtain an administrator session and read, publish, edit, or delete comments.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Authentication bypass in Mouthful comment system, niche web application with no identity/access infrastructure or DPI sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160695",
+    "published": "2026-12-28 04:22:00",
+    "cvss": 8.8,
+    "epss": 0.00473,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "The local API server in BloopAI Vibe Kanban (npm package vibe-kanban) before 0.1.47 listens on 127.0.0.1 without authentication and relied only on an Origin check, which also accepted any request whose Origin matched its Host header. A remote attacker can use DNS rebinding so that a web page visited by the user sends requests to the local server with both Host and Origin set to the attacker's domain. While Vibe Kanban is running, this lets the page use the local API as that user to read machine and configuration information, list directories, change the app config, add MCP servers with attacker-chosen commands to coding-agent configuration, and run commands on the machine through the terminal WebSocket.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Missing authentication and DNS rebinding in BloopAI Vibe Kanban developer tool, no identity/access infrastructure or DPI relevance.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-147839",
+    "published": "2026-12-28 23:52:48",
+    "cvss": 8.8,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "The GUI TLS listener requires a client certificate. It trusts Client.CaCertificate and also every CA in Client.Crypto.RootCerts. Go's TLS stack only checks proof of key possession and the chain for the leaf, PeerCertificates[0]. Any further certificates the client sends are only used as unverified intermediates. The Certs authenticator then walks every certificate in PeerCertificates and checks each one against a narrower pool that holds only Client.CaCertificate. It skips certificates that fail, and the first one that passes supplies the username (its CN). An attacker can therefore send a leaf certificate issued by a RootCerts CA, which they hold the key for, followed by any public certificate the Velociraptor CA issued to another user. The leaf passes TLS but is skipped by the authenticator. The appended victim certificate passes the authenticator's check, so the request is authenticated as the victim without the victim's private key.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.3,
+      "primary_pir": "none",
+      "reason": "Certificate authentication bypass in Velociraptor incident response tool, niche security software without clear DPI identity/access infrastructure nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160628",
+    "published": "2026-12-27 23:15:14",
+    "cvss": 8.6,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "pH7Builder 1.4.0 before 18.5.0 contains an authentication bypass vulnerability in VerificationCodeFormProcess that trusts the account type from the URL during two-factor verification. Self-registered affiliates with two-factor enabled can complete their password step, then submit an empty-key TOTP code to log in as members or administrators sharing their numeric ID.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Two-factor authentication bypass in pH7Builder dating CMS, consumer software with no DPI identity/access infrastructure nexus.",
+      "fail_open": false
+    }
+  }
+]
