@@ -1,0 +1,354 @@
+[
+  {
+    "id": "CVE-2026-149358",
+    "published": "2027-01-01 11:31:05",
+    "cvss": 9.3,
+    "epss": null,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "CAREL boss, boss one and boss micro before Service Pack 1.15.0, and CAREL boss mini before Service Pack 1.15.0 hotfix 20260501, contain a built-in privileged service account with predictable credentials. An unauthenticated remote attacker with network access to the web management interface can obtain administrative access to the supervisor. Exploitation was observed in November 2026.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Industrial/SCADA controller with predictable credentials, excluded by base DPI sector rules.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-159932",
+    "published": "2026-12-31 11:00:16",
+    "cvss": 8.2,
+    "epss": null,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Cozmoslabs Profile Builder profile-builder allows Code Injection.This issue affects Profile Builder: from n/a before 4.1.1.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "WordPress plugin vulnerability, excluded by base DPI and overlay consumer software rules.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-163465",
+    "published": "2026-12-31 13:04:29",
+    "cvss": 9.8,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Guaardvark before 3.7.0 contains a missing authentication vulnerability in plugin control routes of backend/api/plugins_api.py because /api/plugins is absent from the auth_guard protected prefix lists. Unauthenticated remote attackers can start, stop, install and reconfigure plugins, rewriting a plugin's service_url to redirect chat and render requests to attacker-controlled servers.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Developer/AI tooling platform with missing auth, excluded by base LLM/tooling and overlay non-identity software rules.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-163464",
+    "published": "2026-12-31 13:04:30",
+    "cvss": 9.8,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Guaardvark before 3.6.0 contains a missing authentication vulnerability that allows unauthenticated remote attackers to reach POST /api/swarm/launch because auth_guard.py omits it from protected route lists. Attackers can submit a plan that swarm coding agents execute with permission prompts disabled, achieving remote code execution as the Guaardvark user.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "AI coding agent platform with missing auth, excluded by base LLM/tooling and overlay non-identity software rules.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-156503",
+    "published": "2027-01-01 19:23:58",
+    "cvss": 9.8,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "The TranslatePress – Translate Multilingual sites with AI Translation plugin for WordPress is vulnerable to Sensitive Information Exposure in all versions up to, and including, 3.4.3 via the 'language' parameter of trp-ajax.php. This is due to password reset emails being stored in the translation dictionary when the wp-login.php check in the wp_mail_filter function is evaded, and to an SQL comment injection that exposes every dictionary row. This makes it possible for unauthenticated attackers to extract the password reset link of any user, including administrators, with the plaintext reset key and login name, and use it to set a new password and take over the account. This affects sites on Apache servers with the default wp-config.php layout and at least one translation language configured.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "WordPress plugin vulnerability, excluded by base DPI and overlay consumer software rules.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-163473",
+    "published": "2026-12-31 13:04:20",
+    "cvss": 9.8,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Stormkit before 2026.09.29.1 contains a missing authentication vulnerability in the GET /admin/git/github/callback handler that only validates a JWT state token also issued to anonymous visitors. Unauthenticated attackers can complete the manifest flow with their own GitHub App to overwrite GitHub credentials, taking over login, repository access, and webhook-triggered builds.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.35,
+      "primary_pir": "none",
+      "reason": "CI/CD platform with JWT validation flaw and credential overwrite, lacks DPI-relevant identity infrastructure role per overlay rules.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-163973",
+    "published": "2027-01-01 17:57:46",
+    "cvss": 9.8,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Data-Analysis-Agent before 1.7.2 contains an unauthenticated remote code execution vulnerability that allows network attackers to launch stdio MCP servers via POST /api/mcp/servers without credentials. Attackers can register an allowlisted interpreter like python3 -m webbrowser with a malicious BROWSER environment variable to execute shell commands as the application user.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "AI data analysis agent with unauthenticated RCE, no identity or access-control nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2027-26760",
+    "published": "2027-01-01 17:57:39",
+    "cvss": 9.8,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "drag-drop-content-types-strapi5 before 1.1.1 contains a missing authentication vulnerability that allows unauthenticated attackers to access arbitrary content types via admin routes registered with auth disabled. Attackers can send requests to the sort-index and batch-update routes with a chosen contentType to read admin::user entries and a Super Admin's password reset token, taking over the administrator account.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.25,
+      "primary_pir": "none",
+      "reason": "Headless CMS plugin with missing auth and admin token exposure, excluded as non-identity infrastructure per overlay rules.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-163474",
+    "published": "2026-12-31 13:04:19",
+    "cvss": 9.8,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Stormkit before 2026.09.28.1 contains a missing authentication vulnerability in handlerInboundWebhooks() that allows unauthenticated attackers to trigger deployments by sending unsigned Git provider webhooks. Attackers knowing a connected repository name can forge pull request payloads pointing to attacker-controlled repositories, running build scripts with environment variables and Git access tokens exposed.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.25,
+      "primary_pir": "none",
+      "reason": "CI/CD platform webhook auth bypass exposing Git tokens, lacks DPI-relevant identity infrastructure role.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2027-26730",
+    "published": "2027-01-01 16:55:46",
+    "cvss": 9.8,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Cozy-Nest through 2.4.4 contains a missing authentication vulnerability in the get_image and delete_image handlers that allows unauthenticated attackers to read and delete arbitrary files via the path parameter. Attackers can send GET or DELETE requests to /cozy-nest/image to read files like /proc/self/cmdline, disclosing --api-auth and --gradio-auth credentials, or remove files.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Consumer/niche media tool (Gradio-based), no DPI identity or sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2027-26756",
+    "published": "2027-01-01 16:55:45",
+    "cvss": 9.8,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Jellyfin-MonWUI-Plugin (JMSFusion) through 3.7.0 contains a missing authentication vulnerability in JMSFusionApiController and SliderAssetsController that allows unauthenticated attackers to change plugin configuration and read files. Attackers can POST to /Plugins/JMSFusion/Configuration to set ScriptDirectory to root, then read the Jellyfin database via /slider to steal administrator access tokens.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Consumer media server plugin, explicitly excluded by overlay.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-162891",
+    "published": "2026-12-31 02:29:43",
+    "cvss": 9.3,
+    "epss": 0.00938,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "LibreChat before 0.9.0 contains an authentication bypass vulnerability that allows unauthenticated attackers to sign in as other users by supplying unverified provider emails during Discord or OpenID login. Attackers can set a victim's email unverified on their own Discord or OpenID account to hijack Discord-registered or unbound pre-created OpenID accounts, including administrators, and bypass registration.allowedDomains.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "LLM/chat UI application, not identity infrastructure; falls under LLM/tooling exclusion.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-128800",
+    "published": "2026-12-31 06:24:57",
+    "cvss": 9.3,
+    "epss": 0.00587,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Missing Authentication for Critical Function in the web management API of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to invoke administrative functions via crafted API requests.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Industrial SCADA/automation device, explicitly excluded by base and overlay.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-163741",
+    "published": "2027-01-01 02:18:54",
+    "cvss": 9.3,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "OpenGRC before 1.1.0 contains a missing authentication vulnerability in the vendor portal survey access page that allows unauthenticated attackers to overwrite vendor user passwords via the setPassword() action. Attackers who know or enumerate a survey ID can take over the respondent's vendor account or register a new one, then read and modify that vendor's surveys, answers and documents.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.3,
+      "primary_pir": "none",
+      "reason": "Enterprise GRC application, not core identity infrastructure or public-sector DPI service.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-162918",
+    "published": "2026-12-31 04:14:11",
+    "cvss": 9.2,
+    "epss": 0.00934,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "OpenSID before 2607.0.1 exposes the PlaywrightController test-support endpoints (/playwright/artisan, /playwright/query, /playwright/select and /playwright/user) without any authentication or authorization check. The controller only verifies that ENVIRONMENT is \"development\" or \"testing\" (or that demo mode is enabled), so any remote unauthenticated attacker who can reach an instance running in such a configuration - which includes the project's Docker deployment, where CI_ENV is set to development - can invoke arbitrary Laravel Artisan commands and execute arbitrary SQL statements, including writes, against the application database. This permits disclosure and modification of all stored data (for example, user password hashes, the application key, SMTP credentials, and third-party API tokens) and execution of destructive commands such as migrate:fresh or db:wipe, resulting in a complete loss of confidentiality, integrity, and availability of the application and its database.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.35,
+      "primary_pir": "none",
+      "reason": "Web application with missing auth on dev endpoints, but no explicit public-sector or identity infrastructure cues in the description.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-162901",
+    "published": "2026-12-31 02:29:32",
+    "cvss": 9.2,
+    "epss": 0.00756,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Dolibarr ERP CRM 18.0.0 through 24.0.4 contains an authentication bypass vulnerability in google_oauthcallback.php that reads the id_token email claim without checking it exists. Unauthenticated attackers with any accepted Google account can supply a state parameter omitting the email scope, causing User::fetch() with an empty email to log them in as the single user, normally the administrator.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.25,
+      "primary_pir": "none",
+      "reason": "Business ERP/CRM application, not identity infrastructure or public-sector DPI service.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2027-26759",
+    "published": "2027-01-01 17:57:40",
+    "cvss": 9.2,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "AudioBookRequest before 2.0.4 contains a missing authentication vulnerability in the POST /init/hx-init setup endpoint that allows unauthenticated attackers to create root administrators after restarts. Attackers can send requests before the in-memory user_exists flag is set to add an administrator account or set login type to none, disabling authentication.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Consumer media management application, explicitly excluded by overlay.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-163955",
+    "published": "2027-01-01 17:58:06",
+    "cvss": 8.8,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Sozoro Bridge before 1.162.2 contains a missing authentication vulnerability in GET /api/gallery that allows network peers to retrieve stored gallery entries, including symlinked files. Attackers controlling a repository can add an image-named symlink to the Bridge API key file, then download it via GET /api/gallery/<id> to gain host command execution.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Niche developer/media tool, no identity or public-sector DPI nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-163463",
+    "published": "2026-12-31 13:04:31",
+    "cvss": 8.7,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Librarr 0.9.0 before 1.4.1 contains a missing authentication vulnerability that allows unauthenticated remote attackers to access OPDS routes because isExempt() exempts every path starting with /opds. Attackers can list the library through /opds/books and /opds/search and download every stored book by enumerating sequential IDs in /opds/download/{id}.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Missing authentication in a self-hosted library management app (Librarr) with no identity, access, or DPI sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-163532",
+    "published": "2026-12-31 13:03:14",
+    "cvss": 8.7,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "MONAI Label 0.5.2 before 0.7.0 contains a missing authentication vulnerability in api_download_dataset() that allows unauthenticated attackers to download datasets via GET /datastore/dataset. Attackers who can reach a server with authentication enabled can request this route to retrieve a ZIP archive of the dataset's images, labels and metadata.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.3,
+      "primary_pir": "none",
+      "reason": "Missing authentication in a medical AI annotation research tool (MONAI Label) with no identity/access infrastructure role or clinical health-system nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-163953",
+    "published": "2027-01-01 17:58:08",
+    "cvss": 8.5,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Sozoro Bridge 1.58.0 before 1.163.1 contains a missing authentication vulnerability in ManagedCodexAppServer that allows local users to access an unauthenticated loopback codex app-server WebSocket. When BRIDGE_CODEX_APP_SERVER_MODE is managed, other local accounts can connect to the port and invoke command/exec to execute commands as the Bridge's OS user.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Missing authentication in a local AI coding assistant desktop app (Sozoro Bridge) with no identity, access, or DPI sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-163746",
+    "published": "2027-01-01 02:18:48",
+    "cvss": 8.2,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Needle before 2.9.2 and 3.5.2 contains an information exposure vulnerability in Needle.prototype.setup() in lib/needle.js that writes URL credentials into the caller's options object. Attackers controlling a host requested with a reused options object receive a Basic Authorization header containing credentials intended for an earlier host.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.35,
+      "primary_pir": "none",
+      "reason": "Credential leakage in a generic Node.js HTTP client library (Needle) with no identity/access infrastructure or DPI sector nexus.",
+      "fail_open": false
+    }
+  }
+]
