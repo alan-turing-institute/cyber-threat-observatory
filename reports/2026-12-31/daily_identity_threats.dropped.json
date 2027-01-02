@@ -1,0 +1,354 @@
+[
+  {
+    "id": "CVE-2026-159389",
+    "published": "2026-12-30 09:09:57",
+    "cvss": 9.9,
+    "epss": 0.00849,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "Improper Control of Generation of Code ('Code Injection') vulnerability in ShortPixel ShortPixel Image Optimizer shortpixel-image-optimiser allows Remote Code Inclusion.This issue affects ShortPixel Image Optimizer: from n/a through 6.6.3.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "WordPress image optimizer plugin with code injection, explicitly excluded as consumer software with no identity nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-159748",
+    "published": "2026-12-30 09:09:58",
+    "cvss": 9.3,
+    "epss": 0.00674,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in plainware Locatoraid Store Locator locatoraid allows SQL Injection.This issue affects Locatoraid Store Locator: from n/a through 3.9.77.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "WordPress store locator plugin with SQL injection, explicitly excluded as consumer software with no identity nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-159932",
+    "published": "2026-12-31 11:00:16",
+    "cvss": 8.2,
+    "epss": null,
+    "wild": true,
+    "identity_nexus": false,
+    "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Cozmoslabs Profile Builder profile-builder allows Code Injection.This issue affects Profile Builder: from n/a before 4.1.1.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "WordPress profile builder plugin with XSS, explicitly excluded as consumer software with no identity nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-163474",
+    "published": "2026-12-31 13:04:19",
+    "cvss": 9.8,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Stormkit before 2026.09.28.1 contains a missing authentication vulnerability in handlerInboundWebhooks() that allows unauthenticated attackers to trigger deployments by sending unsigned Git provider webhooks. Attackers knowing a connected repository name can forge pull request payloads pointing to attacker-controlled repositories, running build scripts with environment variables and Git access tokens exposed.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.4,
+      "primary_pir": "none",
+      "reason": "CI/CD deployment platform with missing authentication on webhooks, lacks core identity/access infrastructure role per overlay.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-163464",
+    "published": "2026-12-31 13:04:30",
+    "cvss": 9.8,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Guaardvark before 3.6.0 contains a missing authentication vulnerability that allows unauthenticated remote attackers to reach POST /api/swarm/launch because auth_guard.py omits it from protected route lists. Attackers can submit a plan that swarm coding agents execute with permission prompts disabled, achieving remote code execution as the Guaardvark user.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.4,
+      "primary_pir": "none",
+      "reason": "AI coding agent platform with missing authentication on API routes, lacks core identity/access infrastructure role per overlay.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-163473",
+    "published": "2026-12-31 13:04:20",
+    "cvss": 9.8,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Stormkit before 2026.09.29.1 contains a missing authentication vulnerability in the GET /admin/git/github/callback handler that only validates a JWT state token also issued to anonymous visitors. Unauthenticated attackers can complete the manifest flow with their own GitHub App to overwrite GitHub credentials, taking over login, repository access, and webhook-triggered builds.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.4,
+      "primary_pir": "none",
+      "reason": "CI/CD platform with JWT validation flaw and credential takeover, software lacks core identity/access infrastructure role per overlay.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-163465",
+    "published": "2026-12-31 13:04:29",
+    "cvss": 9.8,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Guaardvark before 3.7.0 contains a missing authentication vulnerability in plugin control routes of backend/api/plugins_api.py because /api/plugins is absent from the auth_guard protected prefix lists. Unauthenticated remote attackers can start, stop, install and reconfigure plugins, rewriting a plugin's service_url to redirect chat and render requests to attacker-controlled servers.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.4,
+      "primary_pir": "none",
+      "reason": "AI coding agent platform with missing authentication on plugin routes, lacks core identity/access infrastructure role per overlay.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-163740",
+    "published": "2027-01-01 02:18:55",
+    "cvss": 9.8,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Dolibarr ERP CRM 8.0.0 through 24.0.4 contains an authentication bypass vulnerability in check_user_password_ldap() that allows unauthenticated attackers to log in by submitting an empty password. Attackers who know a login name, including an administrator's, can exploit directories treating empty-password binds as unauthenticated success via WebDAV, SOAP, or OpenID-enabled logins to open that user's session.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.45,
+      "primary_pir": "none",
+      "reason": "ERP software with LDAP authentication bypass, application-level flaw in non-identity infrastructure leans drop per overlay precision bias.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-162891",
+    "published": "2026-12-31 02:29:43",
+    "cvss": 9.3,
+    "epss": 0.00938,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "LibreChat before 0.9.0 contains an authentication bypass vulnerability that allows unauthenticated attackers to sign in as other users by supplying unverified provider emails during Discord or OpenID login. Attackers can set a victim's email unverified on their own Discord or OpenID account to hijack Discord-registered or unbound pre-created OpenID accounts, including administrators, and bypass registration.allowedDomains.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.45,
+      "primary_pir": "none",
+      "reason": "AI chat interface with OpenID login bypass, application-level flaw in non-identity infrastructure leans drop per overlay precision bias.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-128800",
+    "published": "2026-12-31 06:24:57",
+    "cvss": 9.3,
+    "epss": 0.00587,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Missing Authentication for Critical Function in the web management API of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to invoke administrative functions via crafted API requests.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Industrial SCADA/IIoT firmware (ICP DAS), excluded from Digital Identity sector; no DPI nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-163741",
+    "published": "2027-01-01 02:18:54",
+    "cvss": 9.3,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "OpenGRC before 1.1.0 contains a missing authentication vulnerability in the vendor portal survey access page that allows unauthenticated attackers to overwrite vendor user passwords via the setPassword() action. Attackers who know or enumerate a survey ID can take over the respondent's vendor account or register a new one, then read and modify that vendor's surveys, answers and documents.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Enterprise GRC application, not identity/access infrastructure; no DPI sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-162901",
+    "published": "2026-12-31 02:29:32",
+    "cvss": 9.2,
+    "epss": 0.00756,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Dolibarr ERP CRM 18.0.0 through 24.0.4 contains an authentication bypass vulnerability in google_oauthcallback.php that reads the id_token email claim without checking it exists. Unauthenticated attackers with any accepted Google account can supply a state parameter omitting the email scope, causing User::fetch() with an empty email to log them in as the single user, normally the administrator.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.2,
+      "primary_pir": "none",
+      "reason": "Open-source ERP/CRM software, not identity/access infrastructure; no DPI sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-162538",
+    "published": "2026-12-30 14:13:33",
+    "cvss": 8.8,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Formbricks before 4.7.0 contains a missing authentication vulnerability in the Google Sheets OAuth callback route that allows unauthenticated attackers to modify another tenant's integration via the state parameter. Attackers who know an environment id can reset the integration to delete survey-to-spreadsheet mappings or bind their own Google account to capture survey responses.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "Open-source survey platform, not identity infrastructure; no DPI sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-162528",
+    "published": "2026-12-30 14:13:49",
+    "cvss": 8.8,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "MiroTalk SFU before 3.1.93 contains a missing authentication vulnerability in the Socket.IO join handler in app/src/Server.js when HOST_USER_AUTH and HOST_USERS_FROM_DB are enabled. Unauthenticated attackers who know a room name can join without a peer_token to read participants and chat, send messages, and receive media, while authenticated users can join unassigned rooms.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "WebRTC video conferencing application, not identity/access infrastructure; no DPI sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-162875",
+    "published": "2026-12-31 01:40:06",
+    "cvss": 8.7,
+    "epss": 0.00398,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "OpenSign 2.3.2 through 3.3.3 contains a missing authentication vulnerability in the signPdf Parse cloud function that allows unauthenticated attackers to sign documents as any signer. Attackers knowing a document id can submit arbitrary PDF bytes in pdfFile to overwrite completed documents, forge audit trail entries, and obtain server-signed PKCS#7 signatures.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.3,
+      "primary_pir": "none",
+      "reason": "Open-source document signing platform, not core identity/access infrastructure; lacks explicit DPI sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-162535",
+    "published": "2026-12-30 14:13:36",
+    "cvss": 8.7,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Piflow 2.0.0 through 2.0.1 contains a missing authentication vulnerability in download_workspace_file() that allows unauthenticated attackers to read workspace files. Attackers can send GET /workspace/download requests with another user's user_id and relative path parameters to retrieve files from private workspaces.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "AI/ML data processing framework, not identity/access infrastructure; no DPI sector nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-163463",
+    "published": "2026-12-31 13:04:31",
+    "cvss": 8.7,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Librarr 0.9.0 before 1.4.1 contains a missing authentication vulnerability that allows unauthenticated remote attackers to access OPDS routes because isExempt() exempts every path starting with /opds. Attackers can list the library through /opds/books and /opds/search and download every stored book by enumerating sequential IDs in /opds/download/{id}.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.05,
+      "primary_pir": "none",
+      "reason": "Personal library management application, consumer/hobbyist software; hard exclude.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-160799",
+    "published": "2026-12-30 17:27:35",
+    "cvss": 8.5,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Krayin CRM before 2.2.9 contains a password reset poisoning vulnerability in the admin forgot-password flow that allows unauthenticated attackers to take over administrator accounts. The password reset email builds its reset link with route(), which takes the host from the client-supplied Host header of the POST /admin/forget-password request, and the application does not pin or validate the host. An attacker can request a reset for a known admin email address with a forged Host header so the victim receives a genuine reset email whose link points to an attacker-controlled host and carries a valid reset token; when the victim opens the link, the attacker obtains the token and can use it on the real site to set a new password.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "CRM software password reset poisoning lacks a DPI-relevant identity infrastructure nexus and falls under the business/consumer software exclusion.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-162394",
+    "published": "2026-12-30 08:51:16",
+    "cvss": 8.2,
+    "epss": 0.00335,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "A flaw was found in the keylime registrar. A re-registration request for an existing agent that omits the TPM identity fields is accepted, allowing the stored contact address and TLS certificate of that agent to be replaced before the TPM-based challenge-response is completed, while the original TPM keys and the active state of the entry remain unchanged. An unauthenticated network attacker who can reach the registrar's agent registration port and knows an agent's UUID can use this to redirect subsequent enrollment operations for that agent to an attacker-controlled endpoint.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.25,
+      "primary_pir": "none",
+      "reason": "Cloud/IoT remote attestation framework (Keylime) lacks a clear public-sector DPI identity or access infrastructure nexus.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-163746",
+    "published": "2027-01-01 02:18:48",
+    "cvss": 8.2,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Needle before 2.9.2 and 3.5.2 contains an information exposure vulnerability in Needle.prototype.setup() in lib/needle.js that writes URL credentials into the caller's options object. Attackers controlling a host requested with a reused options object receive a Basic Authorization header containing credentials intended for an earlier host.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Generic Node.js HTTP library credential leak is a pure information exposure flaw with no authentication or access-control impact on DPI infrastructure.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-162881",
+    "published": "2026-12-31 02:29:54",
+    "cvss": 7.7,
+    "epss": 0.00589,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "Dify-Plus before 1.21.1-plus.2 contains an improper authentication vulnerability in DingTalkService.auto_create_user() that allows DingTalk directory members to log in as existing accounts by matching email addresses. Attackers can authenticate through /console/api/ding-talk/login with a profile email or romanized display name matching an existing account, obtaining Console tokens including the super administrator's.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.15,
+      "primary_pir": "none",
+      "reason": "LLM application platform (Dify-Plus) authentication flaw triggers the explicit LLM tooling exclusion for the Digital Identity sector.",
+      "fail_open": false
+    }
+  },
+  {
+    "id": "CVE-2026-162448",
+    "published": "2026-12-30 11:38:05",
+    "cvss": 7.6,
+    "epss": null,
+    "wild": false,
+    "identity_nexus": true,
+    "description": "hostapd 2.7 through 2.12.2 with Fast BSS Transition and FT-SAE contains an authentication bypass vulnerability because (Re)Association processing in src/ap/ieee802_11.c checks only the WLAN_STA_AUTH flag. Attackers in radio range can send a spoofed SAE Commit that clears the PMK, then associate with FT-SAE using keys derived from an all-zero XXKey to impersonate the station.",
+    "_relevance": {
+      "keep": false,
+      "score": 0.1,
+      "primary_pir": "none",
+      "reason": "Wi-Fi access point daemon (hostapd) authentication bypass falls under the consumer/networking hardware exclusion and lacks a DPI identity nexus.",
+      "fail_open": false
+    }
+  }
+]
